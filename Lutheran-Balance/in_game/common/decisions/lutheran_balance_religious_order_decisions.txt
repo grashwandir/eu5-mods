@@ -12,8 +12,9 @@ found_protestant_mendicant_order_decision = {
 	allow = {
 		country_rank = country_rank:rank_empire
 		can_pay_price = price:found_religious_order_price
-		save_temporary_scope_as = actor
+
 		custom_tooltip = {
+			save_temporary_scope_as = actor
 			text = found_protestant_mendicant_order_decision_location_tt
 			OR = {
 				lutheran_balance_can_found_order_of_calling_trigger = { CALLING = protestant_preachers_calling }
@@ -57,8 +58,9 @@ found_protestant_monastic_order_decision = {
 	allow = {
 		country_rank = country_rank:rank_empire
 		can_pay_price = price:found_religious_order_price
-		save_temporary_scope_as = actor
+		
 		custom_tooltip = {
+			save_temporary_scope_as = actor
 			text = found_protestant_monastic_order_decision_location_tt
 			OR = {
 				lutheran_balance_can_found_order_of_calling_trigger = { CALLING = protestant_contemplatives_calling }

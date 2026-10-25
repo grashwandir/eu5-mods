@@ -1,0 +1,31 @@
+﻿on_religion_changed = {
+	on_actions = { lutheran_balance_on_religion_changed }
+}
+
+#root = country, scope:old_religion = old religion
+lutheran_balance_on_religion_changed = {
+	effect = {
+		# seat_of_cardinal goes through its remove_if, not on_destroyed, so the cardinal keeps the role
+		if = {
+			limit = { religion != religion:catholic }
+			every_character = {
+				limit = { religious_figure ?= religious_figure:cardinal }
+				remove_cardinal_variables = yes
+			}
+		}
+		# Holy sites are created at game start: a save started without this mod has no the_lutheran_vatican
+		if = {
+			limit = {
+				religion = religion:lutheran
+				religion:lutheran = { has_holy_sites = no }
+			}
+			create_holy_site = {
+				name = the_lutheran_vatican
+				type = lutheran_holy_site
+				importance = 5
+				location = location:rome
+				religions = { religion:lutheran }
+			}
+		}
+	}
+}
