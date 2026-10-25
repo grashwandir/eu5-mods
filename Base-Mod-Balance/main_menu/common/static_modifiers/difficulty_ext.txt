@@ -1,0 +1,38 @@
+﻿###################################
+# Hardcoded
+###################################
+
+difficulty_ai_medium = {
+	game_data = {
+		category = country
+	}
+	
+	## MILITARY
+	discipline = 0.05
+	naval_damage_done = 0.2
+	naval_damage_taken = -0.2
+	
+	## ECONOMY
+	tax_income_efficiency = 0.2
+	selling_efficiency = large_selling_efficiency_bonus
+	
+	## SOCIAL
+	research_speed_modifier = 0.15
+	global_estate_target_satisfaction = 0.2
+	global_estate_satisfaction_recovery = 0.003
+	
+	
+	global_population_growth = 0.001
+	global_pop_food_consumption = -0.1
+}
+
+medium_aggression = {
+	game_data = {
+		category = country
+	}
+	
+	ai_months_between_wars = 24
+	
+	aggressiveness_modifier = 0.5
+	carefulness_modifier = -0.15
+}

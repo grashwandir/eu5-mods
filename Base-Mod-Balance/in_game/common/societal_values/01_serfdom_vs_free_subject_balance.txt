@@ -27,8 +27,7 @@
 		
 		# addition
 		global_monthly_prosperity = 0.001
-		global_manpower_modifier = 0.1
-		global_production_efficiency = medium_production_efficiency_bonus
+		global_production_efficiency = 0.01
 		
 		# changes
 		# global_pop_demand = 0.2

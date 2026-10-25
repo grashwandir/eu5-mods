@@ -1,0 +1,60 @@
+﻿REPLACE:ai_difficulty = {
+	default = ai_normal_difficulty
+
+	ai_very_easy_difficulty = {
+		apply_modifier = ai:difficulty_ai_very_easy
+		flag = blocks_achievements
+		flag = general_rule
+	}
+
+	ai_easy_difficulty = {		
+		apply_modifier = ai:difficulty_ai_easy
+		flag = blocks_achievements
+		flag = general_rule
+	}
+
+	ai_normal_difficulty = {
+		apply_modifier = ai:difficulty_ai_normal
+		flag = general_rule
+	}
+	
+	ai_medium_difficulty = {
+		apply_modifier = ai:difficulty_ai_medium
+		flag = general_rule
+	}
+	
+	ai_hard_difficulty = {
+		apply_modifier = ai:difficulty_ai_hard
+		flag = general_rule
+	}
+
+	ai_very_hard_difficulty = {
+		apply_modifier = ai:difficulty_ai_very_hard
+		flag = general_rule
+	}
+}
+
+REPLACE:ai_aggression = {
+	default = ai_normal_aggression
+
+	ai_low_aggression = {
+		apply_modifier = ai:low_aggression
+		flag = blocks_achievements
+		flag = general_rule
+	}
+
+	ai_normal_aggression = {		
+		apply_modifier = ai:normal_aggression
+		flag = general_rule
+	}
+	
+	ai_medium_aggression = {		
+		apply_modifier = ai:medium_aggression
+		flag = general_rule
+	}
+
+	ai_high_aggression = {
+		apply_modifier = ai:high_aggression
+		flag = general_rule
+	}
+}

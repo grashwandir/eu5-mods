@@ -1,0 +1,5 @@
+﻿l_english:
+ setting_ai_medium_difficulty: "Medium"
+ setting_ai_medium_difficulty_desc: "This setting sits between Normal and Hard, AI countries will receive moderate bonuses to their economy, research and estates."
+ setting_ai_medium_aggression: "Medium Aggression"
+ setting_ai_medium_aggression_desc: "This adds some challenge, as the AI countries are more likely to start a [war|e] than on normal aggression."
