@@ -1,0 +1,4 @@
+﻿# Global multiplier on every stat factor in auto_modifiers/great_power_score.txt (1 = the 1.2.5 weights).
+# Calibrate it so the stat bonus makes up at least half of the total score: in gp_score_hook.log,
+# "bonus ... +P points" should be at least the "area points" of the same GP update.
+gp_score_stat_multiplier = 1

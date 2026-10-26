@@ -1,0 +1,7 @@
+﻿# Read by the gp_score_hook proxy DLL (version.dll): at each Great Power update it adds round(value) to the
+# country's Great Power points, before rank and Great / Regional Power status are computed
+gp_score_bonus = {
+	game_data = {
+		category = country
+	}
+}

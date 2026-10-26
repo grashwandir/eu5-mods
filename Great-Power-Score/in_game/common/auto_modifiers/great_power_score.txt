@@ -1,0 +1,151 @@
+﻿# Great Power score from country stats. The gp_score_hook proxy DLL (version.dll) adds round(gp_score_bonus)
+# to the country's Great Power points at each Great Power update, before rank and Great / Regional Power status.
+# Weights are the 1.2.5 great_power_score auto modifiers (auto_modifiers/country.txt), scaled by
+# gp_score_stat_multiplier (script_values/great_power_score_values.txt). Factors new since 1.2.5 start at 0.
+# AI countries refresh their auto modifiers only every 30-59 days, the player's country daily.
+
+#### Military
+
+gp_score_regular_army = {
+	scales_with = {
+		value = regular_army_size
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 1.25
+}
+
+gp_score_regular_navy = {
+	scales_with = {
+		value = regular_navy_size
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.5
+}
+
+gp_score_army_levies = {
+	scales_with = {
+		value = country_total_army_levy_size
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.25
+}
+
+gp_score_navy_levies = {
+	scales_with = {
+		value = country_total_navy_levy_size
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.01
+}
+
+gp_score_fort_limit = {
+	scales_with = {
+		value = used_fort_limit
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.3
+}
+
+#### Economy
+
+gp_score_tax_base = {
+	scales_with = {
+		value = country_tax_base
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.025
+}
+
+gp_score_merchant_capacity = {
+	scales_with = {
+		value = total_merchant_capacity
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.05
+}
+
+# not in 1.2.5 (1.0.10: 0.05)
+gp_score_income = {
+	scales_with = {
+		value = monthly_income_trade_and_tax
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}
+
+#### Population
+
+gp_score_population = {
+	scales_with = {
+		value = total_control_scaled_population
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0.01
+}
+
+#### Prestige and rank (not in 1.2.5)
+
+gp_score_prestige = {
+	scales_with = {
+		value = prestige
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}
+
+# rank level: county 1, duchy 2, kingdom 3, empire 4 (country_ranks/00_default.txt)
+gp_score_country_rank = {
+	scales_with = {
+		value = country_rank_level
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}
+
+#### Literacy (not in 1.2.5)
+
+gp_score_literacy = {
+	scales_with = {
+		value = average_country_literacy
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}
+
+#### Culture: the country's primary culture (not in 1.2.5)
+
+gp_score_cultural_tradition = {
+	potential_trigger = {
+		exists = culture
+	}
+	scales_with = {
+		value = culture.cultural_tradition
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}
+
+gp_score_cultural_influence = {
+	potential_trigger = {
+		exists = culture
+	}
+	scales_with = {
+		value = culture.cultural_influence
+		multiply = gp_score_stat_multiplier
+	}
+
+	gp_score_bonus = 0
+}

@@ -1,0 +1,6 @@
+﻿# The gp_score_hook DLL adds the stat bonus (auto_modifiers/great_power_score.txt) on top of the area points,
+# so both thresholds are doubled
+NDiplomacy = {
+	GREAT_POWER_POINTS_THRESHOLD = 80		# vanilla 40
+	REGIONAL_POWER_POINTS_THRESHOLD = 40	# vanilla 20
+}

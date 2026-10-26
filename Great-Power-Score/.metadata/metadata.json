@@ -1,0 +1,11 @@
+﻿{
+	"name":	"Great Power Score",
+	"id":	"grashwandir.great_power_score",
+	"version":	"0.1",
+	"supported_game_version":	"1.4.*",
+	"short_description":	"Stat-based Great Power score: the gp_score_bonus modifier, which the gp_score_hook proxy DLL adds to the area points.",
+	"tags":	["Balance"],
+	"relationships":	[],
+	"game_custom_data":	{
+	}
+}
