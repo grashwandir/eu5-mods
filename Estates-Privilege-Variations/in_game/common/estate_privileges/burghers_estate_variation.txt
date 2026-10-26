@@ -37,7 +37,17 @@ magdeburg_union = {
 	
 	potential = {
 		capital ?= {
-			region ?= region:italy_region
+			OR = {
+				area ?= area:baltic_area
+				region ?= region:north_german_region
+				region ?= region:south_german_region
+				area ?= area:alsace_area
+				area ?= area:franche_comte_area
+				area ?= area:lorraine_area
+				area ?= area:picardy_area
+				area ?= area:slovenia_area
+				area ?= area:silesia_area
+			}
 		}
 #		NOT = { is_member_of_international_organization = international_organization:hre }
 	}
