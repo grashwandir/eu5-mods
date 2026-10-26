@@ -1,0 +1,29 @@
+﻿REPLACE:NED_f = {
+	level = 3
+	required_locations_fraction = 0.6
+	rule = historical
+
+	potential = {
+		culture = { has_culture_group = culture_group:netherlandish_group }
+	}
+
+	allow = {
+	}
+	
+	name = NED
+	flag = NED
+	adjective = NED_ADJ
+	tag = NED
+	color = map_NED
+
+	areas = {
+		brabant_area
+		flanders_area
+		friesland_area
+		holland_area
+		wallonia_area
+	}
+	
+	form_effect = {
+	}
+}

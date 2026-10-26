@@ -1,0 +1,29 @@
+﻿NEF_f = {
+	level = 2
+	required_locations_fraction = 0.3
+	rule = historical
+
+	potential = {
+		culture = { has_culture_group = culture_group:netherlandish_group }
+	}
+
+	allow = {
+	}
+	
+	name = NEF
+	flag = NEF
+	adjective = NEF_ADJ
+	tag = NEF
+	color = map_NEF
+
+	areas = {
+		brabant_area
+		flanders_area
+		friesland_area
+		holland_area
+		wallonia_area
+	}
+	
+	form_effect = {
+	}
+}
