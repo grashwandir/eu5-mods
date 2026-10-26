@@ -1,7 +1,7 @@
 ﻿REPLACE:dutch_parliament = {
 	type = country
 	potential = {
-		modifier:allow_dutch_parliament = yes
+		modifier:allow_estate_parliament = yes
 		OR = {
 			culture = culture:low_franconian
 			culture = { merged_culture_group_contains_culture = culture:low_franconian }
@@ -24,19 +24,14 @@
 		
 		burghers_estate_can_participate_in_parliament = yes
 		clergy_estate_can_participate_in_parliament = yes
-#		global_estate_target_satisfaction = small_permanent_target_satisfaction
+
 		global_estate_target_satisfaction = tiny_permanent_target_satisfaction
 		
 		nobles_estate_agenda_impact = 0.10
 		clergy_estate_agenda_impact = 0.10
 		peasants_estate_agenda_impact = 0.10
 		burghers_estate_agenda_impact = 0.20
-		
-#		parliament_request_issue_support_needed = -0.05
-		
-#		has_a_parliamentary_system = yes
-#		burghers_estate_can_participate_in_parliament = yes
-#		burghers_estate_agenda_impact = 0.25
+				
 		monthly_political_influence_gain_modifier = 0.1
 	}
 }

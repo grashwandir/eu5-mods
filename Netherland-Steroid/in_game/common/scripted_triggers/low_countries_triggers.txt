@@ -1,0 +1,17 @@
+﻿# Location scope
+is_in_low_countries_trigger = {
+	OR = {
+		area = area:brabant_area
+		area = area:flanders_area
+		area = area:friesland_area
+		area = area:holland_area
+		area = area:wallonia_area
+	}
+}
+
+# Country scope
+capital_in_low_countries_trigger = {
+	capital ?= {
+		is_in_low_countries_trigger = yes
+	}
+}

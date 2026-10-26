@@ -1,6 +1,6 @@
 ﻿REPLACE:NED_f = {
 	level = 3
-	required_locations_fraction = 0.6
+	required_locations_fraction = 0.51
 	rule = historical
 
 	potential = {
@@ -25,5 +25,6 @@
 	}
 	
 	form_effect = {
+		unlock_law_effect = { type = united_netherland_law }
 	}
 }

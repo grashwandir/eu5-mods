@@ -18,6 +18,7 @@ government_reform_slots = 1
 
 diplomatic_reputation = diplomatic_reputation_mild_bonus
 monthly_prestige = 0.1
+unlock_policy = multi_lingual_court
 
 ############################
 # age_4_reformation

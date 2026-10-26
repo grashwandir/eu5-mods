@@ -10,6 +10,8 @@ lie_athens_north = {
 	}
 	research_speed_modifier = 0.05
 	global_burghers_max_literacy = 10
+	
+	unlock_building = ned_grand_council_hall
 
 	requires = legalism_advance
 }

@@ -1,0 +1,13 @@
+﻿allow_ned_studium_theologiae_town_rights = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}
+
+allow_ned_frontier_city_town_rights = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}

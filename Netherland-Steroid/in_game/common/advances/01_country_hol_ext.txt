@@ -10,9 +10,7 @@ hol_sailors = {
 		has_or_had_tag = HOL
 	}
 	global_sailors_modifier = 0.1
-	
-	### CHANGES ###
-	trade_sea_efficiency = small_trade_sea_efficiency_bonus
+	global_manpower_modifier = 0.1
 	
 	requires = legalism_advance
 }
@@ -86,6 +84,8 @@ dutch_education = { #1537
 	
 	global_max_literacy = 5
 	global_disease_resistance = 0.10
+	
+	unlock_building = ned_medical_school
 
 	requires = printing_press_advance
 }
@@ -109,10 +109,11 @@ a_fortified_border = {
 	}
 	
 	global_defensive = 0.2
-	# fort_limit_modifier = 0.2
-	
+		
 	## CHANGES ##
-	global_garrison_size_modifier = 0.2
+	global_hostile_attrition = 1
+	
+	allow_ned_frontier_city_town_rights = yes
 	
 	requires = siege_ability_revolutions
 }
@@ -130,5 +131,3 @@ monthly_war_exhaustion = -0.02
 ############################
 # age_6_revolutions
 ############################
-
-global_max_literacy = 10

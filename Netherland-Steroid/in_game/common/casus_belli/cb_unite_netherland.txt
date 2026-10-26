@@ -1,0 +1,32 @@
+﻿cb_unite_netherland = {
+	years = 20
+	
+    create_visible = {
+		
+		has_or_had_tag = HOL
+		
+		scope:target = {
+			any_owned_location = {
+				is_in_low_countries_trigger = yes
+			}
+		}
+    }
+
+	create_enabled = {
+		OR = {
+			is_neighbor_of = scope:target
+			scope:target = {
+				any_neighbor_country = {
+					is_subject_of = root
+				}
+			}
+		}
+	}
+	
+	province = {
+		is_in_low_countries_trigger = yes
+	}
+
+	war_goal_type = wg_unite_netherland
+	
+}

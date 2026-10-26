@@ -1,0 +1,92 @@
+﻿united_netherland_law = {
+	unique = yes
+	law_category = administrative
+
+	potential = {
+		has_unlocked_law_trigger = { type = united_netherland_law }
+	}
+
+	ned_direct_rule_policy = {
+		years = 2
+
+		location_modifier = {
+			potential_trigger = {
+				is_in_low_countries_trigger = yes
+			}
+			local_max_control = 0.1
+		}
+	}
+
+	ned_local_autonomy_policy = {
+		years = 2
+
+		location_modifier = {
+			potential_trigger = {
+				is_in_low_countries_trigger = yes
+			}
+			local_monthly_development_modifier = 0.2
+			local_monthly_prosperity = 0.001
+		}
+	}
+
+	ned_tribute_system_policy = {
+		years = 2
+		
+		country_modifier = {
+		}
+
+		location_modifier = {
+			potential_trigger = {
+				is_in_low_countries_trigger = yes
+			}
+			local_production_efficiency = 0.05
+			local_manpower_modifier = 0.1
+		}
+	}
+
+	ned_ordonnances_royales_policy = {
+		#unique = yes
+		years = 2
+		
+		#potential = {
+		#	OR = {
+		#		capital = { region = region:france_region }
+		#		culture = { has_culture_group = culture_group:french_group }
+		#	}
+		#}
+		
+		country_modifier = {
+			government_size = 1
+		}
+
+		location_modifier = {
+			potential_trigger = {
+				is_in_low_countries_trigger = yes
+			}
+			local_crown_estate_power = 0.5
+		}
+	}
+
+	ned_adelantamiento_policy = {
+		#unique = yes
+		years = 2
+		
+		#potential = {
+		#	OR = {
+		#		capital = { region = region:iberia_region }
+		#		culture = { has_culture_group = culture_group:iberian_group }
+		#	}
+		#}
+		
+		country_modifier = {
+			trade_income = 0.1
+		}
+
+		location_modifier = {
+			potential_trigger = {
+				is_in_low_countries_trigger = yes
+			}
+			local_distance_from_capital_speed_propagation = 0.2
+		}
+	}
+}
