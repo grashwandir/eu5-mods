@@ -1,0 +1,13 @@
+﻿INJECT:colonial_policy = {
+	no_colonial_policy = {
+		country_modifier = {
+			monthly_towards_humanist = societal_value_minor_monthly_move
+			monthly_towards_inward = societal_value_minor_monthly_move
+		}
+		estate_preferences = {
+			crown_estate
+			peasants_estate
+		}
+		years = 2
+	}
+}

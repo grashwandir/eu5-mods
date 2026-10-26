@@ -18,10 +18,12 @@
 	location_potential = {
 		counts_as_capital = yes
 	}
+	
 	allow = {
 		is_capital = yes
 		country_has_no_other_copy_of_building = { type = sergeantry }
 	}
+	
 	country_potential = {
 		# changed from only monarchy
 		OR = {
@@ -29,6 +31,7 @@
 			government_type ?= government_type:republic
 		}
 	}
+	
 	remove_if = {
 		is_no_longer_capital = yes
 	}
