@@ -8,7 +8,6 @@ REPLACE:magdeburg_rights_town_rights = {
 
 		local_pop_assimilation_speed_modifier = -0.5
 	}
-	
 	country_modifier = {
 		legislative_efficiency = -0.05
 	}
@@ -18,7 +17,6 @@ REPLACE:magdeburg_rights_town_rights = {
 			OR = {
 				region = region:north_german_region
 				region = region:south_german_region
-				region = region:italy_region
 			}
 		}
 		modifier:allow_magdeburg_rights_town_rights = yes
@@ -35,6 +33,7 @@ REPLACE:magdeburg_rights_town_rights = {
 
 	color = rgb { 189 115 99 } # tag MAG
 }
+
 
 #Magdeburg Rights South Germany
 REPLACE:nuremberg_rights_town_rights = {
@@ -56,7 +55,6 @@ REPLACE:nuremberg_rights_town_rights = {
 			OR = {
 				region = region:north_german_region
 				region = region:south_german_region
-				region = region:italy_region
 			}
 		}
 		modifier:allow_nuremberg_rights_town_rights = yes
