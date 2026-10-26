@@ -60,3 +60,14 @@ option=yes
 pausepopup=no
 message_category = society
 }
+
+# Lutheran holy site action (generic_actions/lutheran_balance_holy_site_actions.txt), same settings as PERFORM_request_cardinal_seat_ACTION
+PERFORM_proclaim_lutheran_holy_site_ACTION={
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = geopolitics
+}

@@ -1,24 +1,15 @@
 ﻿namespace = lutheran_balance
 
-#Order of the Luther Rose - a lutheran ITA founds it (same pattern as flavor_hun.410)
+#Order of the Luther Rose - a lutheran country founds it (same pattern as flavor_hun.410)
+#Rolled yearly by on_action/lutheran_balance_luther_rose_ext.txt; founded once, a refusal passes the chance to others
 lutheran_balance.1 = {
 	hide_portraits = yes
 	type = country_event
 	title = lutheran_balance.1.title
 	desc = lutheran_balance.1.desc
 	outcome = neutral
-	fire_only_once = yes
-	dynamic_historical_event = {
-		tag = ITA
-		from = 1520.1.1
-		to = 1700.1.1
-		monthly_chance = 5
-	}
 	trigger = {
-		religion = religion:lutheran
-		at_war = no
-		exists = ruler
-		has_regent = no
+		lutheran_balance_can_found_luther_rose_trigger = yes
 	}
 	illustration_tags = {
 		10 = regular
@@ -26,6 +17,11 @@ lutheran_balance.1 = {
 	}
 	immediate = {
 		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		# Pending offer: no other country is offered the order until this one answers
+		set_global_variable = {
+			name = lutheran_balance_luther_rose_offered
+			value = yes
+		}
 		save_scope_as = founder_of_order_of_the_luther_rose
 		ruler = { save_scope_as = ruler_scope }
 	}
@@ -59,6 +55,10 @@ lutheran_balance.1 = {
 			base = 10
 		}
 		add_prestige = prestige_weak_penalty
+		hidden_effect = {
+			remove_global_variable = lutheran_balance_luther_rose_offered
+			set_variable = lutheran_balance_declined_luther_rose
+		}
 	}
 }
 

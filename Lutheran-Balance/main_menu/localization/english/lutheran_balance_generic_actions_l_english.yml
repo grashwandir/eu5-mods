@@ -28,3 +28,9 @@
  protestant_break_new_ground_desc: "Have a #high $protestant_cultivators_calling$#! order's lay brothers clear the wastes around one of their granges and put the land under the plow. Stokes the order's [zeal|E]."
  protestant_break_new_ground_no_orders: "@trigger_no! No [religious_orders|e] of the #high $protestant_cultivators_calling$#! [calling|E] hold any [holdings|E] in our lands."
  choose_religious_order_for_protestant_break_new_ground: "Choose a $protestant_cultivators_calling$ order"
+
+ proclaim_lutheran_holy_site: "Proclaim a Holy Site"
+ proclaim_lutheran_holy_site_desc: "Consecrate the [ShowBuildingTypeName('cathedral')] of one of our #high $city$#! [locations|e] as a [ShowReligionAdjective('lutheran')] [holy_site|e]. Each [ShowReligionAdjective('lutheran')] [country|e] may proclaim only one, and the faith can hold no more than #high 3#!."
+ proclaim_lutheran_holy_site_location_tt: "Owns a [location|e] of rank #high $city$#! or above with a [ShowBuildingTypeName('cathedral')] that is not already a [ShowReligionAdjective('lutheran')] [holy_site|e]"
+ proclaim_lutheran_holy_site_tt: "A new [ShowReligionAdjective('lutheran')] [holy_site|e] is created in the chosen [location|e]"
+ lutheran_balance_no_holy_site_location: "@trigger_no! We own no [location|e] of rank #high $city$#! or above with a [ShowBuildingTypeName('cathedral')] that could become a [holy_site|e]."

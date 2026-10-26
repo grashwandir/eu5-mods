@@ -1,0 +1,131 @@
+﻿# Proclaim a Lutheran holy site in one of our cities with a cathedral (same pattern as vanilla request_cardinal_seat)
+# One per country (variable lutheran_balance_proclaimed_holy_site), at most 3 Lutheran holy sites in the world
+
+proclaim_lutheran_holy_site = {
+
+	icon = remove_cardinal_seat
+
+	ai_tick = monthly
+	ai_tick_frequency = 24
+	automation_tick = monthly
+	automation_tick_frequency = 6
+	player_automated_category = religiousdoctrines
+
+	type = religious
+
+	sound = UI_action_religion_generic
+
+	potential = {
+		scope:actor = {
+			religion = religion:lutheran
+			NOT = { has_variable = lutheran_balance_proclaimed_holy_site }
+			NOT = {
+				any_holy_site_in_country = {
+					is_holy_site_for = religion:lutheran
+				}
+			}
+		}
+		NOT = {
+			religion:lutheran = {
+				any_holy_site_in_religion = { count >= 3 }
+			}
+		}
+	}
+	allow = {
+		scope:actor = {
+			custom_tooltip = {
+				text = proclaim_lutheran_holy_site_location_tt
+				any_owned_location = {
+					lutheran_balance_holy_site_location_trigger = yes
+				}
+			}
+		}
+	}
+
+	price = price:found_religious_order_price
+
+	select_trigger = {
+		looking_for_a = religion
+		source = actor
+		target_flag = recipient
+		name = "choose_religion"
+		column = {
+			data = name
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = location
+		interaction_source_list = {
+			scope:actor = {
+				every_owned_location = {
+					limit = {
+						lutheran_balance_holy_site_location_trigger = yes
+					}
+					add_to_list = source
+				}
+			}
+		}
+		target_flag = target_location
+		name = "choose_location"
+		none_available_msg_key = "lutheran_balance_no_holy_site_location"
+		column = { data = name }
+		column = { data = population }
+		column = { data = rank }
+		visible = {
+			lutheran_balance_holy_site_location_trigger = yes
+		}
+	}
+
+	effect = {
+		if = {
+			limit = {
+				exists = scope:target_location
+			}
+			# One name per site: holy site names are loc keys, distinct to stay clear of duplicates
+			if = {
+				limit = {
+					NOT = { religion:lutheran = { any_holy_site_in_religion = { count >= 1 } } }
+				}
+				create_holy_site = {
+					name = lutheran_see_1
+					type = lutheran_holy_site
+					importance = 5
+					location = scope:target_location
+					religions = { religion:lutheran }
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { religion:lutheran = { any_holy_site_in_religion = { count >= 2 } } }
+				}
+				create_holy_site = {
+					name = lutheran_see_2
+					type = lutheran_holy_site
+					importance = 5
+					location = scope:target_location
+					religions = { religion:lutheran }
+				}
+			}
+			else = {
+				create_holy_site = {
+					name = lutheran_see_3
+					type = lutheran_holy_site
+					importance = 5
+					location = scope:target_location
+					religions = { religion:lutheran }
+				}
+			}
+			scope:actor = {
+				set_variable = lutheran_balance_proclaimed_holy_site
+			}
+		}
+		else = {
+			custom_tooltip = proclaim_lutheran_holy_site_tt
+		}
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+}

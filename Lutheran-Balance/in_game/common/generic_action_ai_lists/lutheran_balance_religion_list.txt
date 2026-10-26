@@ -1,0 +1,9 @@
+﻿# AI list for the Lutheran religion actions (generic_actions/lutheran_balance_holy_site_actions.txt)
+lutheran_balance_religion_list = {
+	potential = {
+		religion = religion:lutheran
+	}
+	actions = {
+		proclaim_lutheran_holy_site
+	}
+}

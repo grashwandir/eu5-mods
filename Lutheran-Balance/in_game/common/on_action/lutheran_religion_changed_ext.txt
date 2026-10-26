@@ -13,19 +13,20 @@ lutheran_balance_on_religion_changed = {
 				remove_cardinal_variables = yes
 			}
 		}
-		# Holy sites are created at game start: a save started without this mod has no the_lutheran_vatican
-		if = {
-			limit = {
-				religion = religion:lutheran
-				religion:lutheran = { has_holy_sites = no }
-			}
-			create_holy_site = {
-				name = the_lutheran_vatican
-				type = lutheran_holy_site
-				importance = 5
-				location = location:rome
-				religions = { religion:lutheran }
-			}
-		}
+		# Parked: Lutheran holy sites now come from the proclaim_lutheran_holy_site action (generic_actions/lutheran_balance_holy_site_actions.txt)
+		# # Holy sites are created at game start: a save started without this mod has no the_lutheran_vatican
+		# if = {
+		# 	limit = {
+		# 		religion = religion:lutheran
+		# 		religion:lutheran = { has_holy_sites = no }
+		# 	}
+		# 	create_holy_site = {
+		# 		name = the_lutheran_vatican
+		# 		type = lutheran_holy_site
+		# 		importance = 5
+		# 		location = location:rome
+		# 		religions = { religion:lutheran }
+		# 	}
+		# }
 	}
 }

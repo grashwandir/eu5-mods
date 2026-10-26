@@ -1,0 +1,16 @@
+﻿yearly_country_pulse = {
+	on_actions = { lutheran_balance_luther_rose_pulse }
+}
+
+# Order of the Luther Rose: each eligible Lutheran country rolls once a year until one founds it
+lutheran_balance_luther_rose_pulse = {
+	trigger = {
+		lutheran_balance_can_found_luther_rose_trigger = yes
+	}
+	effect = {
+		random = {
+			chance = lutheran_balance_luther_rose_yearly_chance
+			trigger_event_non_silently = lutheran_balance.1
+		}
+	}
+}

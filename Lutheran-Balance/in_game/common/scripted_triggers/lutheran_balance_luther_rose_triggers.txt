@@ -1,0 +1,25 @@
+﻿# Founding the Order of the Luther Rose (on_action/lutheran_balance_luther_rose_ext.txt, events/lutheran_balance_luther_rose.txt)
+
+# Country scope: may be offered lutheran_balance.1
+# lutheran_balance_luther_rose_offered is set while an offer is pending and stays set once the order is founded
+lutheran_balance_can_found_luther_rose_trigger = {
+	current_year >= 1520
+	current_year < 1700
+	NOT = { has_global_variable = lutheran_balance_luther_rose_offered }
+	# Saves where the order was founded before the global variable existed
+	NOT = {
+		any_country_with_chivalric_order = {
+			active_chivalric_order = chivalric_order:order_of_the_luther_rose
+		}
+	}
+	NOT = { has_variable = lutheran_balance_declined_luther_rose }
+	religion = religion:lutheran
+	OR = {
+		country_rank_is_kingdom = yes
+		country_rank_is_empire = yes
+	}
+	at_war = no
+	has_regent = no
+	ruler ?= { is_adult = yes }
+	has_chivalric_order = no
+}

@@ -1,0 +1,29 @@
+﻿# Yearly chance in percent for an eligible country to be offered the Order of the Luther Rose (on_action/lutheran_balance_luther_rose_ext.txt)
+# 2 for a bare kingdom, up to 24 with a Lutheran holy site, great power status and strong humanism
+lutheran_balance_luther_rose_yearly_chance = {
+	value = 2
+	if = {
+		limit = {
+			any_holy_site_in_country = {
+				is_holy_site_for = religion:lutheran
+			}
+		}
+		multiply = 3
+	}
+	if = {
+		limit = { is_great_power = yes }
+		multiply = 2
+	}
+	else_if = {
+		limit = { prestige >= 50 }
+		multiply = 1.5
+	}
+	if = {
+		limit = { societal_value:spiritualist_vs_humanist >= 50 }
+		multiply = 2
+	}
+	else_if = {
+		limit = { societal_value:spiritualist_vs_humanist > 0 }
+		multiply = 1.5
+	}
+}

@@ -1,0 +1,13 @@
+﻿# Proclaiming a Lutheran holy site (generic_actions/lutheran_balance_holy_site_actions.txt)
+
+# Location scope: a city of scope:actor with a cathedral that is not already a Lutheran holy site
+# is_city also covers towns (vanilla location_triggers.txt), so the city ranks are listed
+lutheran_balance_holy_site_location_trigger = {
+	owner ?= scope:actor
+	has_building = building_type:cathedral
+	OR = {
+		location_rank = location_rank:city
+		location_rank = location_rank:megalopolis
+	}
+	NOT = { is_location_holy_site_for = religion:lutheran }
+}
