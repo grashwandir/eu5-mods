@@ -27,6 +27,11 @@
 		apply_modifier = ai:difficulty_ai_hard
 		flag = general_rule
 	}
+	
+	ai_medium_hard_difficulty = {
+		apply_modifier = ai:difficulty_ai_medium_hard
+		flag = general_rule
+	}
 
 	ai_very_hard_difficulty = {
 		apply_modifier = ai:difficulty_ai_very_hard
