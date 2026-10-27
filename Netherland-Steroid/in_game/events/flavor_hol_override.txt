@@ -1,0 +1,39 @@
+﻿namespace = flavor_hol
+
+#Frico-Hollandic War
+flavor_hol.26 = {
+	type = country_event
+	title = flavor_hol.26.title
+	desc = flavor_hol.26.desc
+	outcome = neutral
+	fire_only_once = yes
+	dynamic_historical_event = {
+		tag = HOL
+		from = 1340
+		to = 1430
+		monthly_chance = 3
+	}
+	trigger = {
+		country_exists = c:FRI
+		religion.group = religion_group:christian
+		c:FRI = { has_reform = government_reform:frisian_freedom_reform }
+		at_war = no
+	}
+	illustration_tags = {
+		10 = armed
+		10 = exterior
+	}
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		c:FRI = { save_scope_as = target_country }
+	}
+	option = {
+		name = flavor_hol.26.a
+		historical_option = yes
+		add_casus_belli = { 
+			target = scope:target_country 
+			type = casus_belli:cb_unite_netherland
+			province = scope:target_country.capital.province
+		}
+	}
+}

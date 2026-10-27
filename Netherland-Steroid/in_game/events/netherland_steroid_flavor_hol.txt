@@ -31,6 +31,13 @@ netherland_steroid_hol.1 = {
 			modifier = glory_to_holland
 			years = 10
 		}
+		
+		add_casus_belli = {
+			type = casus_belli:cb_unite_netherland
+			target = c:UTR
+			province = location:amsterdam.province
+		}
+		
 		# Positive = toward conciliatory (right side)
 		change_societal_value = {
 			type = belligerent_vs_conciliatory

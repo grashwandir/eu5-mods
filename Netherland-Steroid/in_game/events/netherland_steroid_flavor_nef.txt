@@ -133,14 +133,14 @@ netherland_steroid_nef.3 = {
 		name = netherland_steroid_nef.3.a
 		make_subject_of = { target = c:NEF type = subject_type:vassal }
 		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.4 }
-		ai_chance = { base = 60 }
+		ai_chance = { base = 90 }
 	}
 
 	option = {
 		# refuse vassalization from NEF
 		name = netherland_steroid_nef.3.b
 		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.5 }
-		ai_chance = { base = 40 }
+		ai_chance = { base = 10 }
 	}
 
 }
@@ -222,7 +222,7 @@ netherland_steroid_nef.6 = {
 			years = 10
 		}
 		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.7 }
-		ai_chance = { base = 70 }
+		ai_chance = { base = 95 }
 	}
 
 	option = {
@@ -237,7 +237,7 @@ netherland_steroid_nef.6 = {
 			target = c:NEF
 			modifier = opinion_drawn_to_netherland_federation
 		}
-		ai_chance = { base = 30 }
+		ai_chance = { base = 5 }
 	}
 }
 
