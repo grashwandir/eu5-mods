@@ -1,0 +1,23 @@
+﻿l_english:
+ # Holland
+ netherland_steroid_hol.1.title: "Glory to Holland"
+ netherland_steroid_hol.1.desc: "The towns of $HOL$ are thriving: their ships crowd the Zuiderzee, their herring and cloth reach every market of the North, and the count's treasury has never been fuller. The burghers speak of a golden age, and the court means to make it last."
+ netherland_steroid_hol.1.a: "Let prosperity bring peace."
+
+ # Netherland Federation
+ netherland_steroid_nef.1.title: "The Federation Proclaimed"
+ netherland_steroid_nef.1.desc: "With the provinces gathered under one assembly, the deputies of the $NEF$ will suffer no foreign crown above them. The ties that bound our ruler to other realms are severed, and from now on the States govern us as a republic."
+ netherland_steroid_nef.1.a: "Long live the Federation!"
+ netherland_steroid_nef.2.title: "The Call of the Federation"
+ netherland_steroid_nef.2.desc: "Envoys of [GetCountry('NEF').GetNameWithNoTooltip] have been received at our court. They speak of the provinces of the Low Countries gathering under one assembly, of shared charters and common markets, and many of our nobles and burghers now wonder why we still answer to a foreign overlord."
+ netherland_steroid_nef.2.a: "Perhaps our future lies with our kin."
+ netherland_steroid_nef.3.title: "An Offer from the Federation"
+ netherland_steroid_nef.3.desc: "Envoys of [GetCountry('NEF').GetNameWithNoTooltip] invite us to join the Federation as a vassal. We would keep our own laws and charters, and gain the protection of the strongest power in the Low Countries, but our foreign policy would no longer be ours to decide."
+ netherland_steroid_nef.3.a: "We accept the protection of the Federation."
+ netherland_steroid_nef.3.b: "We will keep our independence."
+ netherland_steroid_nef.4.title: "A New Member of the Federation"
+ netherland_steroid_nef.4.desc: "[nef_vassal_candidate.GetName] has accepted our offer and now stands under the protection of our federation."
+ netherland_steroid_nef.4.a: "Welcome to the Federation."
+ netherland_steroid_nef.5.title: "Our Offer Refused"
+ netherland_steroid_nef.5.desc: "[nef_vassal_candidate.GetName] has refused our offer, preferring to keep its independence for now."
+ netherland_steroid_nef.5.a: "Their loss."

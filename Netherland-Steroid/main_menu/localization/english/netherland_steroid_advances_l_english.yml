@@ -1,0 +1,32 @@
+﻿l_english:
+ # Netherlandish culture
+ netherlandish_biblical_humanism: "Biblical Humanism"
+ netherlandish_biblical_humanism_desc: "Following the example of Erasmus of Rotterdam, our scholars return to the Scriptures in Latin, Greek and Hebrew, and new colleges of theology train priests who can preach from the texts themselves. A learned clergy keeps the faithful steadfast, and the voice of our theologians carries far beyond our borders."
+ netherlandish_law_of_nations: "The Law of Nations"
+ netherlandish_law_of_nations_desc: "Our jurists, Hugo Grotius foremost among them, argue that the seas belong to no one and that even war is bound by laws common to all peoples. Foreign princes find it hard to condemn a nation that can justify its every act before the courts of $europe$."
+ netherlandish_republic_of_letters: "The Republic of Letters"
+ netherlandish_republic_of_letters_desc: "The presses of $leiden$ and $amsterdam$ print what other realms forbid, and scholars, exiles and envoys from every court exchange their letters through our cities. Whoever wishes to be read in $europe$ publishes here, and whoever wishes to know what $europe$ thinks listens here."
+
+ # Holland
+ hol_water_boards: "The Water Boards"
+ hol_water_boards_desc: "For generations the #italic hoogheemraadschappen#! have kept the dikes, sluices and drains of $HOL$ in order, governed by the landholders who depend on them. Land won from the water and kept dry by common consent grows richer every year, and its people learn to settle their quarrels at the council table."
+ hol_haven_of_refuge: "A Haven of Refuge"
+ hol_haven_of_refuge_desc: "Merchants and craftsmen fleeing war in the southern provinces, Sephardic families from Iberia and Huguenots from France all take ship for the ports of $HOL$. The same sea lanes that carry them here bind our scattered harbors ever closer to the heart of the country."
+ hol_the_common_means: "The Common Means"
+ hol_the_common_means_desc: "Our revenue rests on the #italic gemene middelen#!, the 'common means': excises on beer, bread, salt and peat, collected in every town of $HOL$. Those who govern us take pride in sober households, and our court costs a fraction of what our neighbors spend on theirs."
+ hol_holland_water_line: "The Holland Water Line"
+ hol_holland_water_line_desc: "Should an enemy march on the heart of $HOL$, we will open the sluices and drown our own polders, leaving a band of knee-deep water between our fortress towns that no army can cross. A people ready to flood its own fields rather than yield them does not give up easily."
+
+ # Netherland Federation
+ nef_one_prince_many_provinces: "One Prince, Many Provinces"
+ nef_one_prince_many_provinces_desc: "Each county and duchy of our federation keeps its own laws, charters and estates, but all of them now swear allegiance to the same prince. Every title gathered under our crown adds to the dignity of the dynasty that holds the provinces together."
+ nef_states_general: "The States General"
+ nef_states_general_desc: "Deputies from the estates of every province now meet as the States General to vote taxes and settle the quarrels between them. What once took a war between neighbors now takes a session of debate."
+ nef_court_of_two_tongues: "A Court of Two Tongues"
+ nef_court_of_two_tongues_desc: "Our court speaks French and Dutch alike: $walloon$ nobles and $FLA_ADJ$ burghers, $BRB_ADJ$ knights and $HOL_ADJ$ regents all find a voice at our table. Foreign envoys leave impressed by a court at ease in the languages of its neighbors."
+ nef_veterans_of_the_revolt: "Veterans of the Revolt"
+ nef_veterans_of_the_revolt_desc: "Generations of our soldiers have fought to defend the charters of the provinces against princes who would trample them. They know what they are fighting for, and every garrison town keeps alive the memory of past sieges and victories."
+ nef_collateral_councils: "The Collateral Councils"
+ nef_collateral_councils_desc: "We govern through standing councils of state, of finance and of justice, staffed by trained jurists rather than by the great lords of the provinces. Their seats are filled quickly and cheaply, and no estate can claim them as its own."
+ nef_mills_and_forges: "Mills and Forges"
+ nef_mills_and_forges_desc: "From the cotton mills of $ghent$ to the coal pits and ironworks of the $walloon$ valleys, our provinces are among the first on the continent to take up the new machines. Country folk leave their fields by the thousands for the smoke and the wages of the towns."

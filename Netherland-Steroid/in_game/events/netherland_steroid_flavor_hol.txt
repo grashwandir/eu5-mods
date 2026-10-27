@@ -1,0 +1,41 @@
+﻿namespace = netherland_steroid_hol
+
+# Holland in the first months of the game: the city celebrates its glory.
+netherland_steroid_hol.1 = {
+	type = country_event
+	title = netherland_steroid_hol.1.title
+	desc = netherland_steroid_hol.1.desc
+	outcome = positive
+	fire_only_once = yes
+
+	# Fires at the first monthly check after game start (vanilla pattern: flavor_byz_ser.txt SER, flavor_NAV.txt NAV)
+	dynamic_historical_event = {
+		tag = HOL
+		from = 1337.1.1
+		to = 1337.12.1
+		monthly_chance = 100
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+	}
+
+	option = {
+		name = netherland_steroid_hol.1.a
+		add_country_modifier = {
+			modifier = glory_to_holland
+			years = 30
+		}
+		# Positive = toward conciliatory (right side)
+		change_societal_value = {
+			type = belligerent_vs_conciliatory
+			value = 30
+		}
+		add_gold = 1000
+	}
+}

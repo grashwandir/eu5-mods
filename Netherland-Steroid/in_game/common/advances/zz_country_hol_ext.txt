@@ -15,8 +15,17 @@ REPLACE:hol_sailors = {
 	requires = legalism_advance
 }
 
-global_monthly_development = 0.001
-stability_cost_efficiency = 0.1
+hol_water_boards = {
+	age = age_1_traditions
+	icon = extensive_canal_works
+	potential = {
+		has_or_had_tag = HOL
+	}
+	global_monthly_development = 0.001
+	stability_cost_efficiency = 0.1
+
+	requires = agriculture_advance
+}
 
 ############################
 # age_2_renaissance
@@ -48,7 +57,7 @@ REPLACE:a_trading_hub = { #1637
 	global_merchant_capacity_modifier = 0.1
 	global_trade_center_power = 0.05
 
-	requires = ???
+	requires = merchants_and_trade
 }
 
 ############################
@@ -84,15 +93,12 @@ REPLACE:dutch_education = { #1537
 	
 	unlock_building = ned_medical_school
 
-	requires = ???
+	requires = crown_power_advance_discovery
 }
 
 ############################
 # age_4_reformation
 ############################
-
-global_migration_speed_modifier = 0.1
-sea_cost_on_distance_from_capital_when_maritime = -0.5
 
 REPLACE:a_fortified_border = {
 	content_priority = 600
@@ -109,18 +115,48 @@ REPLACE:a_fortified_border = {
 	
 	allow_ned_frontier_city_town_rights = yes
 	
-	requires = ???
+	requires = bastion_advance
+}
+
+hol_haven_of_refuge = {
+	age = age_4_reformation
+	icon = pal_heaven_of_tolerance
+	potential = {
+		has_or_had_tag = HOL
+	}
+	global_migration_speed_modifier = 0.1
+	sea_cost_on_distance_from_capital_when_maritime = -0.5
+
+	requires = global_trade_routes_advance
 }
 
 ############################
 # age_5_absolutism
 ############################
 
-court_spending_efficiency = 0.1
-tax_income_efficiency = medium_tax_income_efficiency_bonus
+hol_the_common_means = {
+	age = age_5_absolutism
+	icon = zmw_merchant_taxes
+	potential = {
+		has_or_had_tag = HOL
+	}
+	court_spending_efficiency = 0.1
+	tax_income_efficiency = medium_tax_income_efficiency_bonus
 
-global_defensive = 0.1
-monthly_war_exhaustion = -0.02
+	requires = absolute_rulership
+}
+
+hol_holland_water_line = {
+	age = age_5_absolutism
+	icon = vauban_fortifications
+	potential = {
+		has_or_had_tag = HOL
+	}
+	global_defensive = 0.1
+	monthly_war_exhaustion = -0.02
+
+	requires = star_fort_advance
+}
 
 ############################
 # age_6_revolutions

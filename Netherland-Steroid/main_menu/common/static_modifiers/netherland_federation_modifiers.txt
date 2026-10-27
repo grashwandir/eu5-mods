@@ -1,0 +1,8 @@
+﻿# Subject drawn to the Netherland Federation (netherland_steroid_nef.2). Same shape as vanilla forced_us_to_use_their_court_language.
+netherland_federation_appeal = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	loyalty_to_overlord = -15
+}

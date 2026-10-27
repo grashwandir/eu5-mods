@@ -1,0 +1,13 @@
+﻿l_english:
+ united_netherland_law: "Administration of the Low Countries"
+ united_netherland_law_desc: "Defines how our government rules the provinces of the Low Countries now that they are united under a single state."
+ ned_direct_rule_policy: "Direct Rule"
+ ned_direct_rule_policy_desc: "Governors appointed by the central government are installed across the Low Countries, keeping a firm grip over towns long used to defending their own privileges."
+ ned_local_autonomy_policy: "Provincial Autonomy"
+ ned_local_autonomy_policy_desc: "Each province keeps its own States, charters and magistrates. Freed from the burden of central oversight, the towns invest in themselves and grow rich in the process."
+ ned_tribute_system_policy: "Provincial Quotas"
+ ned_tribute_system_policy_desc: "Every province is assigned a fixed share of the common burden. Its workshops run harder and its levies are raised more readily to meet the quota it owes the state."
+ ned_ordonnances_royales_policy: "Princely Ordinances"
+ ned_ordonnances_royales_policy_desc: "The crown extends its administrative reach by issuing new ordinances for the provinces, creating offices that carry its authority into every town and tightening its grip over the domain."
+ ned_adelantamiento_policy: "Governorate-General"
+ ned_adelantamiento_policy_desc: "A governor-general rules the provinces in the sovereign's name, drawing their ports into the realm's trade networks and pulling them ever closer into the orbit of the capital."

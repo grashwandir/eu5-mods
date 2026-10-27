@@ -1,0 +1,5 @@
+﻿l_english:
+ ned_studium_theologiae: "Studium Theologiae"
+ ned_studium_theologiae_desc: "This [location|e] hosts a faculty of theology, where the [ShowEstateTypeName('clergy_estate')] train priests and doctors of divinity. Such learning advances [literacy|e] and [institution|e] spread, but the clergy's hold over the town grows at the expense of the [ShowEstateTypeName('burghers_estate')] and the [ShowEstateTypeName('nobles_estate')]."
+ ned_frontier_city: "Frontier City"
+ ned_frontier_city_desc: "This [location|e] guards our borders: its granaries are kept full and its walls garrisoned, so that it can hold out through the longest siege. Few newcomers settle in a town that lives on a war footing."

@@ -1,0 +1,20 @@
+﻿## event to vassalize low countries
+
+netherland_federation_trigger = {
+	country_exists = c:NEF
+	c:NEF = { 
+		at_war = no
+		is_subject = no
+		OR = {
+			country_rank_is_duchy = yes
+			country_rank_is_kingdom = yes
+			country_rank_is_empire = yes
+		}
+	}
+	NOT = { tag = NEF }
+	culture = { has_culture_group = culture_group:netherlandish_group }
+	at_war = no
+	opinion = { target = c:NEF value >= 100 }
+
+	NOT = { is_subject_of = c:NEF }
+}

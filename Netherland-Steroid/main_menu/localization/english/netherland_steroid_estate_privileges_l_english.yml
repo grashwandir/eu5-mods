@@ -1,0 +1,3 @@
+﻿l_english:
+ noble_fortification_management: "Fortification Management"
+ noble_fortification_management_desc: "The [ShowEstateTypeName('nobles_estate')] take charge of the upkeep and garrisoning of our strongholds. Fewer forts are raised, but those that stand are better kept and much harder to take."

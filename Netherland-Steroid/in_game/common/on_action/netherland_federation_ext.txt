@@ -1,0 +1,21 @@
+﻿monthly_country_pulse = {
+	on_actions = { netherland_federation_pulse }
+}
+
+netherland_federation_pulse = {
+	trigger = {
+		netherland_federation_trigger = yes
+	}
+	effect = {
+		random = {
+			chance = netherland_federation_monthly_chance
+			if = {
+				limit = { is_subject = yes }
+				trigger_event_non_silently = netherland_steroid_nef.2
+			}
+			else = {
+				trigger_event_non_silently = netherland_steroid_nef.3
+			}
+		}
+	}
+}

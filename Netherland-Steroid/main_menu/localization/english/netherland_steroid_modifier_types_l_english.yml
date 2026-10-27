@@ -1,0 +1,5 @@
+﻿l_english:
+ MODIFIER_TYPE_NAME_allow_ned_studium_theologiae_town_rights: "Allows [ShowTownRightsName('ned_studium_theologiae')]"
+ MODIFIER_TYPE_DESC_allow_ned_studium_theologiae_town_rights: "This allows us to grant the [ShowTownRightsName('ned_studium_theologiae')] [town_rights|e] to our [locations|e]."
+ MODIFIER_TYPE_NAME_allow_ned_frontier_city_town_rights: "Allows [ShowTownRightsName('ned_frontier_city')]"
+ MODIFIER_TYPE_DESC_allow_ned_frontier_city_town_rights: "This allows us to grant the [ShowTownRightsName('ned_frontier_city')] [town_rights|e] to our [locations|e]."

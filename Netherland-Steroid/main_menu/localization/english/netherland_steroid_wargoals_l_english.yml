@@ -1,0 +1,3 @@
+﻿l_english:
+ war_goal_wg_unite_netherland: "Unite [PROVINCE.GetNameWithNoTooltip]"
+ war_goal_wg_unite_netherland_desc: "[war_goal|e] is to take [PROVINCE.GetName] and unite it with the rest of the Low Countries. We will receive a ticking [war_score|e] from occupying and holding every [location|e] in the [province|e]."

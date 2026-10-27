@@ -1,0 +1,11 @@
+﻿NEF = { # Netherland Federation - copy of vanilla NED_lion_holland (Generality lion, 16th/17th c. colours)
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "blue"
+
+	textured_emblem = {
+		texture = "te_lion_united_provinces_holland.dds"
+		instance = { position = { 0.495 0.5 } scale = { 0.95 0.95 } }
+	}
+}

@@ -1,0 +1,17 @@
+﻿# Custom country modifier.
+
+glory_to_holland = {
+	game_data = {
+		category = country
+	}
+	global_crown_estate_power = 0.2
+	diplomatic_reputation = 2.0
+	monthly_prestige = 1.0
+	legislative_efficiency = 0.5
+	country_cabinet_efficiency = 0.2
+	stability_investment = 0.5 # same type as the Stabilize Country cabinet action (0.05)
+	monthly_political_influence = 0.5
+	monthly_political_influence_gain_modifier = 0.2
+	
+	spy_network_construction = 2.0
+}

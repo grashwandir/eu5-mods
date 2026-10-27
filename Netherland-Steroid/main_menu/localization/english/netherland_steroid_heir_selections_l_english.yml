@@ -1,0 +1,3 @@
+﻿l_english:
+ council_selective: "Council Selection"
+ council_selective_desc: "It is a type of [heir_selection|e] of a [ShowGovernmentTypeName('republic')] in which a council of the [ShowEstateTypeName('nobles_estate')] and the [ShowEstateTypeName('burghers_estate')] elects the next [ruler|e] from up to three candidates, preferring the young, the able and the even-tempered. The chosen [ruler|e] governs for life."

@@ -1,0 +1,5 @@
+﻿# Subject's opinion of NEF (netherland_steroid_nef.2). Same shape as vanilla opinion_supported_primas_germaniae.
+opinion_drawn_to_netherland_federation = {
+	value = 50
+	yearly_decay = 2
+}

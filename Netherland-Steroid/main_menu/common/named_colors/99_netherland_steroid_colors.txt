@@ -1,0 +1,3 @@
+﻿colors = {
+	map_NEF = rgb { 225 200 45 }
+}

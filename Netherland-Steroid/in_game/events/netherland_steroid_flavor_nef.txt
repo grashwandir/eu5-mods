@@ -1,0 +1,186 @@
+﻿namespace = netherland_steroid_nef
+
+# Padua in the first months of the game: the city celebrates its glory.
+
+# Fired by NEF_f form_effect: break all personal unions, and switch to republic
+netherland_steroid_nef.1 = {
+	type = country_event
+	title = netherland_steroid_nef.1.title
+	desc = netherland_steroid_nef.1.desc
+	outcome = neutral
+
+	trigger = {
+		OR = {
+			exists = union
+			NOT = { government_type = government_type:republic }
+		}
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+		# Leaving a union = getting a ruler of our own (vanilla break_subject_union / kritarchy_events.1 pattern)
+		if = {
+			limit = { exists = union }
+			ordered_cabinet_character = {
+				limit = {
+					is_ruler = no
+					is_adult = yes
+				}
+				order_by = adm
+				position = 1
+				save_scope_as = nef_new_ruler
+			}
+			if = {
+				limit = { NOT = { exists = scope:nef_new_ruler } }
+				random_character = {
+					limit = {
+						is_ruler = no
+						is_adult = yes
+						culture = root.culture
+					}
+					save_scope_as = nef_new_ruler
+				}
+			}
+			if = {
+				limit = { NOT = { exists = scope:nef_new_ruler } }
+				create_character = {
+					save_scope_as = nef_new_ruler
+				}
+			}
+		}
+	}
+
+	option = {
+		name = netherland_steroid_nef.1.a
+		if = {
+			limit = { exists = scope:nef_new_ruler }
+			set_new_ruler = scope:nef_new_ruler
+		}
+		# Vanilla monarchy_to_republic requires being out of any union first
+		if = {
+			limit = { NOT = { government_type = government_type:republic } }
+			change_government_type = government_type:republic
+			set_to_default_heir_selection = yes
+		}
+	}
+}
+
+netherland_steroid_nef.2 = {
+    type = country_event
+    title = netherland_steroid_nef.2.title
+    desc = netherland_steroid_nef.2.desc
+    outcome = neutral
+    
+    trigger = {
+		netherland_federation_trigger = yes
+		is_subject = yes
+		NOT = { has_country_modifier = netherland_federation_appeal }
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = netherland_steroid_nef.2.a
+		add_country_modifier = {
+			modifier = netherland_federation_appeal
+			years = modifier_duration_years_normal
+			mode = replace
+		}
+		add_opinion = {
+			target = c:NEF
+			modifier = opinion_drawn_to_netherland_federation
+		}
+	}
+
+}
+
+netherland_steroid_nef.3 = {
+    type = country_event
+    title = netherland_steroid_nef.3.title
+    desc = netherland_steroid_nef.3.desc
+    outcome = neutral
+
+    trigger = {
+		netherland_federation_trigger = yes
+		is_subject = no
+	}
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		save_scope_as = nef_vassal_candidate
+	}
+
+	option = {
+		# accept vassalization from NEF
+		name = netherland_steroid_nef.3.a
+		make_subject_of = { target = c:NEF type = subject_type:vassal }
+		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.4 }
+		ai_chance = { base = 60 }
+	}
+
+	option = {
+		# refuse vassalization from NEF
+		name = netherland_steroid_nef.3.b
+		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.5 }
+		ai_chance = { base = 40 }
+	}
+
+}
+
+# NEF feedback: the offer was accepted
+netherland_steroid_nef.4 = {
+	type = country_event
+	title = netherland_steroid_nef.4.title
+	desc = netherland_steroid_nef.4.desc
+	outcome = positive
+
+	illustration_tags = {
+		10 = happy
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = netherland_steroid_nef.4.a
+	}
+}
+
+# NEF feedback: the offer was refused
+netherland_steroid_nef.5 = {
+	type = country_event
+	title = netherland_steroid_nef.5.title
+	desc = netherland_steroid_nef.5.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+	}
+
+	option = {
+		name = netherland_steroid_nef.5.a
+	}
+}

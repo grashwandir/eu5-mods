@@ -25,5 +25,6 @@
 	}
 	
 	form_effect = {
+		trigger_event_non_silently = netherland_steroid_nef.1
 	}
 }
