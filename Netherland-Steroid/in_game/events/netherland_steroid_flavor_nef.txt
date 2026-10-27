@@ -249,7 +249,10 @@ netherland_steroid_nef.7 = {
 	outcome = neutral
 
 	trigger = {
-		c:FLA ?= { is_subject = yes }
+		c:FLA ?= {
+			is_subject = yes
+			NOT = { is_subject_of = root }
+		}
 	}
 
 	illustration_tags = {
@@ -262,17 +265,17 @@ netherland_steroid_nef.7 = {
 	}
 
 	option = {
-		# accept: free Flanders, ally it, and take the overlord's war on ourselves
+		# accept: Flanders becomes our vassal, and its former overlord attacks us
 		name = netherland_steroid_nef.7.a
-		# 1. Flanders breaks free (vanilla navarre_decisions.txt pattern)
-		scope:fla_overlord = { cancel_subject = c:FLA }
-		# 2. Alliance (vanilla decline_of_mali.txt pattern)
-		create_relation = {
-			type = relation_type:alliance
-			first = root
-			second = c:FLA
+		# 1. Flanders switches overlord (vanilla hundred_years_war.230 pattern: no cancel_subject needed)
+		c:FLA = {
+			make_subject_of = {
+				target = root
+				type = subject_type:vassal
+			}
 		}
-		# 3. The overlord attacks us: we are the defender war leader, so we can call our allies and the HRE emperor
+		# 2. The former overlord attacks us: we lead the defense, Flanders joins as our vassal (vassal join_defensive_wars_always),
+		#    and we can call our allies and the HRE emperor
 		if = {
 			limit = {
 				scope:fla_overlord = { can_declare_legal_war_on = { target = root } }
@@ -284,28 +287,12 @@ netherland_steroid_nef.7 = {
 				}
 			}
 		}
-		custom_tooltip = netherland_steroid_nef.7.a.tt
-		hidden_effect = {
-			"war_with_country(scope:fla_overlord)" ?= { save_scope_as = nef_flanders_war }
-			if = {
-				limit = { exists = scope:nef_flanders_war }
-				# Flanders joins on our side (vanilla rise_of_the_ottomans.txt join_war_with pattern)
-				c:FLA = {
-					join_war_with = {
-						war = scope:nef_flanders_war
-						target = root
-						call_in_subjects = yes
-						ignore_rules = yes
-					}
-				}
-			}
-			else = {
-				# No war possible (truce, allied in a war...): the overlord keeps a claim on Flanders (vanilla flavor_grm.1 fallback)
-				scope:fla_overlord = {
-					add_casus_belli = {
-						target = c:FLA
-						type = casus_belli:cb_subject_broke_free
-					}
+		else = {
+			# No war possible (truce, allied in a war...): the former overlord keeps a claim on us (vanilla flavor_grm.1 fallback)
+			scope:fla_overlord = {
+				add_casus_belli = {
+					target = root
+					type = casus_belli:cb_subject_broke_free
 				}
 			}
 		}
