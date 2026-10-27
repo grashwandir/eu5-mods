@@ -2,7 +2,7 @@
 # age_1_traditions
 ############################
 
-flemish_cloth_making = {
+REPLACE:flemish_cloth_making = {
 	age = age_1_traditions
 	icon = flemish_cloth_making
 	potential = {
@@ -17,7 +17,7 @@ flemish_cloth_making = {
 	requires = distribution_of_power_advance
 }
 
-netherlandish_protoindustry = {
+REPLACE:netherlandish_protoindustry = {
 	age = age_1_traditions
 	icon = netherlandish_protoindustry
 	potential = {
@@ -35,7 +35,7 @@ netherlandish_protoindustry = {
 # age_2_renaissance
 ############################
 
-polders_advance = {
+REPLACE:polders_advance = {
 	age = age_2_renaissance
 	potential = {
 		culture = { has_culture_group = culture_group:netherlandish_group }
@@ -49,7 +49,7 @@ polders_advance = {
 	requires = pop_promotion_speed_age_2
 }
 
-a_dynamic_society = { #1337
+REPLACE:a_dynamic_society = { #1337
 	age = age_2_renaissance
 	icon = a_dynamic_society
 	potential = {
@@ -67,7 +67,7 @@ a_dynamic_society = { #1337
 # age_3_discovery
 ############################
 
-an_early_urbanization = { #1437
+REPLACE:an_early_urbanization = { #1437
 	age = age_3_discovery
 	icon = an_early_urbanization
 	potential = {
@@ -89,7 +89,7 @@ allow_ned_studium_theologiae_town_rights = yes
 # age_4_reformation
 ############################
 
-netherlandish_ship_building = {
+REPLACE:netherlandish_ship_building = {
 	age = age_4_reformation
 	potential = {
 		culture = { has_culture_group = culture_group:netherlandish_group }

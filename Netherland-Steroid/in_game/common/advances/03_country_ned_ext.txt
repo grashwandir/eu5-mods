@@ -2,11 +2,14 @@
 # age_1_traditions
 ############################
 
-lie_athens_north = {
+REPLACE:lie_athens_north = {
 	age = age_1_traditions
 	icon = lie_athens_north
 	potential = {
-		has_or_had_tag = LIE
+		OR = {
+			has_or_had_tag = LIE
+			has_or_had_tag = NED
+		}
 	}
 	research_speed_modifier = 0.05
 	global_burghers_max_literacy = 10
@@ -20,11 +23,14 @@ lie_athens_north = {
 # age_2_renaissance
 ############################
 
-brb_brabantine_rights = {
+REPLACE:brb_brabantine_rights = {
 	age = age_2_renaissance
 	icon = brb_brabantine_rights
 	potential = {
-		has_or_had_tag = BRB
+		OR = {
+			has_or_had_tag = BRB
+			has_or_had_tag = NED
+		}
 	}
 	
 	monthly_legitimacy = 0.1
@@ -44,12 +50,15 @@ brb_brabantine_rights = {
 # age_3_discovery
 ############################
 
-fla_prospering_agriculture = {
+REPLACE:fla_prospering_agriculture = {
 	content_priority = 300
 	age = age_3_discovery
 	icon = fla_prospering_agriculture
 	potential = {
-		has_or_had_tag = FLA
+		OR = {
+			has_or_had_tag = FLA
+			has_or_had_tag = NED
+		}
 	}
 	global_monthly_food_modifier = monthly_food_productivity_mild_bonus
 	
@@ -63,15 +72,12 @@ fla_prospering_agriculture = {
 # age_4_reformation
 ############################
 
-platoon_fire = {
+REPLACE:platoon_fire = {
 	content_priority = 1100
 	age = age_4_reformation
 	icon = military_revolution_advance
 	potential = {
-		OR = {
-			has_or_had_tag = HOL
-			has_or_had_tag = NED
-		}
+		has_or_had_tag = NED
 	}
 	correct_box_chance = 0.05
 	combat_speed_modifier = 0.10
@@ -88,15 +94,12 @@ platoon_fire = {
 # age_5_absolutism
 ############################
 
-dutch_golden_age_art = {
+REPLACE:dutch_golden_age_art = {
 	content_priority = 500
 	age = age_5_absolutism
 	icon = dutch_golden_age_art
 	potential = {
-		OR = {
-			has_or_had_tag = HOL
-			has_or_had_tag = NED
-		}
+		has_or_had_tag = NED
 	}
 	num_possible_artists = 1
 	global_monthly_art_start_chance = 0.1
@@ -108,15 +111,12 @@ dutch_golden_age_art = {
 # age_6_revolutions
 ############################
 
-concentration_power = { #1737
+REPLACE:concentration_power = { #1737
 	content_priority = 400
 	age = age_6_revolutions
 	icon = concentration_power
 	potential = {
-		OR = {
-			has_or_had_tag = HOL
-			has_or_had_tag = NED
-		}
+		has_or_had_tag = NED
 	}
 	global_crown_estate_power = 0.10
 	parliament_base_support = 0.1
