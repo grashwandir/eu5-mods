@@ -32,7 +32,7 @@ REPLACE:garrison_system = {
 
 fortress_country = {
 	age = age_3_discovery
-	icon = fortress_country
+	icon = garrison_system
 	
 	potential = {
 		OR = {

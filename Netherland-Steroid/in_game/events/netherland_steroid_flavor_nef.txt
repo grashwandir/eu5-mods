@@ -113,6 +113,8 @@ netherland_steroid_nef.3 = {
     trigger = {
 		netherland_federation_trigger = yes
 		is_subject = no
+		# Once per country, whatever the choice
+		NOT = { has_variable = nef_vassalization_offered }
 	}
 
 	illustration_tags = {
@@ -123,6 +125,7 @@ netherland_steroid_nef.3 = {
 	immediate = {
 		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
 		save_scope_as = nef_vassal_candidate
+		set_variable = nef_vassalization_offered
 	}
 
 	option = {

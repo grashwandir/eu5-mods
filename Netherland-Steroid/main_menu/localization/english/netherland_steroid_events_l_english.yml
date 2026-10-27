@@ -3,6 +3,7 @@
  netherland_steroid_hol.1.title: "Glory to Holland"
  netherland_steroid_hol.1.desc: "The towns of $HOL$ are thriving: their ships crowd the Zuiderzee, their herring and cloth reach every market of the North, and the count's treasury has never been fuller. The burghers speak of a golden age, and the court means to make it last."
  netherland_steroid_hol.1.a: "Let prosperity bring peace."
+ netherland_steroid_hol.1.entry: "$netherland_steroid_hol.1.title$"
 
  # Netherland Federation
  netherland_steroid_nef.1.title: "The Federation Proclaimed"

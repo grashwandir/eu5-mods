@@ -1,3 +1,5 @@
 ﻿l_english:
  ned_military_industry: "Dutch Military Industry"
  ned_military_industry_desc: "Since the reforms of Maurice of Nassau, war has become a trade like any other in our provinces. The cannon foundries and powder mills of $amsterdam$ supply our own regiments first and sell the rest to every army in $europe$, and the recruiting sergeants never lack for willing men or for muskets to put in their hands."
+ fortress_country: "Fortress Country"
+ fortress_country_desc: "Our provinces are a chain of walled towns behind rivers, dikes and marshes. Every city keeps a strong garrison, and when an enemy marches in, we open the sluices and let the water drown his camps and his supply lines, so that every siege costs him more than it can gain."
