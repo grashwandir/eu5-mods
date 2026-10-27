@@ -5,9 +5,11 @@ REPLACE:magdeburg_rights_town_rights = {
 	location_modifier = {
 		local_migration_attraction = 0.2
 		local_merchant_capacity_modifier = 0.25
+		local_trades_per_burgher = 0.25
 
 		local_pop_assimilation_speed_modifier = -0.5
 	}
+	
 	country_modifier = {
 		legislative_efficiency = -0.05
 	}
@@ -42,6 +44,9 @@ REPLACE:nuremberg_rights_town_rights = {
 	location_modifier = {
 		local_migration_attraction = 0.2
 		local_production_efficiency = small_production_efficiency_bonus
+		
+		local_peasant_enfranchisment = 0.05
+		local_market_access = 0.05
 
 		local_pop_assimilation_speed_modifier = -0.5
 	}
