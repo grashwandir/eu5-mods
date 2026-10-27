@@ -10,6 +10,7 @@ nef_one_prince_many_provinces = {
 	}
 	global_crown_estate_power = 0.1
 	monthly_legitimacy = 0.05
+	monthly_republican_tradition = 0.05
 
 	requires = feudalism_advance
 }
@@ -24,7 +25,7 @@ nef_states_general = {
 	potential = {
 		has_or_had_tag = NEF
 	}
-	stability_cost_efficiency = 0.1
+	research_speed_modifier = 0.05
 	government_reform_slots = 1
 
 	requires = renaissance_thought

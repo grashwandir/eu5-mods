@@ -1,0 +1,19 @@
+﻿REPLACE:ned_shipbuilding_industry = {
+	unique = yes
+	age = age_4_reformation
+	content_priority = 700
+	potential = {
+		has_variable = ned_shipbuilding_industry
+		OR = {
+			has_or_had_tag = HOL
+			has_or_had_tag = NED
+		}
+	}
+	country_modifier = {
+		navy_maintenance_efficiency = 0.1
+		global_sailors_modifier = 0.1
+		ship_build_speed = 0.33
+		monthly_towards_naval = societal_value_monthly_move
+	}
+	years = 1
+}

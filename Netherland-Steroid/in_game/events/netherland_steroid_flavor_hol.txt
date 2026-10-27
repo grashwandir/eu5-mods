@@ -29,7 +29,7 @@ netherland_steroid_hol.1 = {
 		name = netherland_steroid_hol.1.a
 		add_country_modifier = {
 			modifier = glory_to_holland
-			years = 30
+			years = 10
 		}
 		# Positive = toward conciliatory (right side)
 		change_societal_value = {

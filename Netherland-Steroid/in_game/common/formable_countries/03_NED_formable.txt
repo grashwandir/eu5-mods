@@ -26,5 +26,12 @@
 	
 	form_effect = {
 		unlock_law_effect = { type = united_netherland_law }
+
+		# Kingdom rank even inside the HRE: set_country_rank ignores block_from_change_to_kingdom_rank
+		# (vanilla hre.txt request_kingdom_title does the same on HRE members)
+		if = {
+			limit = { country_rank_level < 3 }
+			set_country_rank_effect = { rank = country_rank:rank_kingdom }
+		}
 	}
 }

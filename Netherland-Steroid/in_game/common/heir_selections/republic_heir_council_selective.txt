@@ -8,11 +8,11 @@
 	}
 	
 	potential = {
-		has_reform = government_reform:italian_merchant_republic
+		has_reform = government_reform:dutch_republic_reform
 	}
 	
 	locked = {
-		has_reform = government_reform:italian_merchant_republic
+		has_reform = government_reform:dutch_republic_reform
 	}
 	
 	calc = {

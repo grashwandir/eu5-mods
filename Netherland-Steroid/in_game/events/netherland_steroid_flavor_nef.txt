@@ -1,7 +1,5 @@
 ﻿namespace = netherland_steroid_nef
 
-# Padua in the first months of the game: the city celebrates its glory.
-
 # Fired by NEF_f form_effect: break all personal unions, and switch to republic
 netherland_steroid_nef.1 = {
 	type = country_event

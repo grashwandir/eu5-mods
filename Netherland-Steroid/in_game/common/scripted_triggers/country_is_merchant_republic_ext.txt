@@ -6,6 +6,6 @@
 		has_reform = government_reform:signoria_of_venice
 		has_reform = government_reform:council_of_forty
 		# added
-		has_reform = government_reform:dutch_republic
+		has_reform = government_reform:dutch_republic_reform
 	}
 }

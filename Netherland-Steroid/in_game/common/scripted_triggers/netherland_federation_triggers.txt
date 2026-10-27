@@ -14,7 +14,7 @@ netherland_federation_trigger = {
 	NOT = { tag = NEF }
 	culture = { has_culture_group = culture_group:netherlandish_group }
 	at_war = no
-	opinion = { target = c:NEF value >= 100 }
+	opinion = { target = c:NEF value >= 50 }
 
 	NOT = { is_subject_of = c:NEF }
 }

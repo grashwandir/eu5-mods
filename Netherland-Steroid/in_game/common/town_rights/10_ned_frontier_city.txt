@@ -46,7 +46,7 @@
 		fort_maintenance_efficiency = -0.025
 	}
 
-	color = map_TUS
+	color = map_NEF
 }
 
 ######################################################################

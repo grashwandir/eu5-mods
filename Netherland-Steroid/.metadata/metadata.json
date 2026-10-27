@@ -2,7 +2,7 @@
 	"name":	"Netherland Steroid",
 	"id":	"grashwandir.netherland_steroid",
 	"version":	"0.1",
-	"supported_game_version":	"1.3.11",
+	"supported_game_version":	"1.4.*",
 	"short_description":	"Share some advances from netherlandish countries, boost dutch parliament, and make the unique major reform actually good.",
 	"tags":	["Advancements", "Balance", "Fixes", "Gameplay", "Government and Estates", "Overhaul"],
 	"relationships":	[],
