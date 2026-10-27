@@ -1,0 +1,31 @@
+﻿ned_military_industry = {
+	unique = yes
+	age = age_4_reformation
+	content_priority = 700
+	icon = local_army_organization
+	
+	potential = {
+		has_variable = ned_shipbuilding_industry
+		OR = {
+			has_or_had_tag = HOL
+			has_or_had_tag = NED
+		}
+	}
+	
+	allow = {
+		NOT = { has_reform = government_reform:ned_shipbuilding_industry }
+	}
+	
+	country_modifier = {
+		army_maintenance_efficiency = 0.1
+		global_manpower_modifier = 0.1
+		
+		army_heavy_infantry_build_cost_modifier = -0.1
+		army_heavy_cavalry_build_cost_modifier = -0.1
+		
+		regiment_reinforcement_speed = 0.1
+		
+		monthly_towards_land = societal_value_monthly_move
+	}
+	years = 1
+}

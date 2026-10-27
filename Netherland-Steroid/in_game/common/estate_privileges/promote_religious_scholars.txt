@@ -1,0 +1,18 @@
+﻿# Custom privileges for clergy
+
+promote_religious_scholars = {
+	estate = clergy_estate
+	potential = {
+		OR = {
+			religion ?= religion:lutheran
+			religion ?= religion:calvinist
+		}
+	}
+	country_modifier = {
+		clergy_estate_target_satisfaction = small_privilege_target_satisfaction
+		global_clergy_estate_power = 0.25
+		global_clergy_max_literacy = 10
+		monthly_towards_innovative = societal_value_minor_monthly_move
+		research_speed_modifier = 0.05
+	}
+}

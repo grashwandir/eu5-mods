@@ -7,6 +7,7 @@ REPLACE:national_assemblies = {
 		OR = {
 			parliament_type = parliament_type:estate_parliament
 			parliament_type = parliament_type:constitutional_parliament
+			parliament_type = parliament_type:dutch_parliament
 			parliament_type = parliament_type:common_parliament # ECP
 		}
 		OR = {

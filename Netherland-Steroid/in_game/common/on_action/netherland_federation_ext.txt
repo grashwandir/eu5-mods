@@ -9,7 +9,16 @@ netherland_federation_pulse = {
 	effect = {
 		random = {
 			chance = netherland_federation_monthly_chance
+			# Subject Flanders gets its own event: ask NEF to back its independence
 			if = {
+				limit = {
+					tag = FLA
+					is_subject = yes
+					NOT = { has_variable = nef_flanders_asked_support }
+				}
+				trigger_event_non_silently = netherland_steroid_nef.6
+			}
+			else_if = {
 				limit = { is_subject = yes }
 				trigger_event_non_silently = netherland_steroid_nef.2
 			}

@@ -21,3 +21,17 @@
  netherland_steroid_nef.5.title: "Our Offer Refused"
  netherland_steroid_nef.5.desc: "[nef_vassal_candidate.GetName] has refused our offer, preferring to keep its independence for now."
  netherland_steroid_nef.5.a: "Their loss."
+
+ # Flanders and the Federation
+ netherland_steroid_nef.6.title: "The Federation and Flanders"
+ netherland_steroid_nef.6.desc: "Envoys of [GetCountry('NEF').GetNameWithNoTooltip] have quietly been received in $ghent$ and $bruges$. They speak of the provinces of the Low Countries gathering under one assembly, and hint that the Federation would not stand idle if $FLA$ threw off the yoke of [fla_overlord.GetName]. Our weavers and burghers have suffered enough from foreign tax collectors."
+ netherland_steroid_nef.6.a: "Ask the Federation to back our independence."
+ netherland_steroid_nef.6.b: "Perhaps our future lies with our kin."
+ netherland_steroid_nef.7.title: "Flanders Asks for Our Protection"
+ netherland_steroid_nef.7.desc: "Envoys from $FLA$ have arrived with an extraordinary request. The Flemish towns are ready to renounce their allegiance to [fla_overlord.GetName] and stand with us as allies, if only we will shield them from their former master. [fla_overlord.GetName] will not accept such an insult: whoever takes up the cause of $FLA$ will have to face its armies."
+ netherland_steroid_nef.7.a: "The Federation will stand with Flanders!"
+ netherland_steroid_nef.7.a.tt: "$FLA$ joins the war on our side."
+ netherland_steroid_nef.7.b: "We cannot risk such a war."
+ netherland_steroid_nef.8.title: "The Federation Hesitates"
+ netherland_steroid_nef.8.desc: "The envoys of [GetCountry('NEF').GetNameWithNoTooltip] have returned with polite words and nothing more. The Federation will not risk a war on our behalf, and the towns of $FLA$ must bide their time under their overlord."
+ netherland_steroid_nef.8.a: "We will remember this."

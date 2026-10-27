@@ -182,3 +182,157 @@ netherland_steroid_nef.5 = {
 		name = netherland_steroid_nef.5.a
 	}
 }
+
+# Subject Flanders: the Federation's envoys arrive. Flanders may ask NEF to back its independence.
+netherland_steroid_nef.6 = {
+	type = country_event
+	title = netherland_steroid_nef.6.title
+	desc = netherland_steroid_nef.6.desc
+	outcome = neutral
+
+	trigger = {
+		tag = FLA
+		netherland_federation_trigger = yes
+		is_subject = yes
+		NOT = { has_country_modifier = netherland_federation_appeal }
+		NOT = { has_variable = nef_flanders_asked_support }
+	}
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+		overlord = { save_scope_as = fla_overlord }
+	}
+
+	option = {
+		# ask NEF to back a war of independence
+		name = netherland_steroid_nef.6.a
+		trigger = {
+			scope:fla_overlord = { can_declare_legal_war_on = { target = c:NEF } }
+		}
+		set_variable = {
+			name = nef_flanders_asked_support
+			value = 1
+			years = 10
+		}
+		c:NEF = { trigger_event_non_silently = netherland_steroid_nef.7 }
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		# same as netherland_steroid_nef.2.a
+		name = netherland_steroid_nef.6.b
+		add_country_modifier = {
+			modifier = netherland_federation_appeal
+			years = modifier_duration_years_normal
+			mode = replace
+		}
+		add_opinion = {
+			target = c:NEF
+			modifier = opinion_drawn_to_netherland_federation
+		}
+		ai_chance = { base = 30 }
+	}
+}
+
+# NEF: Flanders asks us to back its independence
+netherland_steroid_nef.7 = {
+	type = country_event
+	title = netherland_steroid_nef.7.title
+	desc = netherland_steroid_nef.7.desc
+	outcome = neutral
+
+	trigger = {
+		c:FLA ?= { is_subject = yes }
+	}
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
+		c:FLA.overlord = { save_scope_as = fla_overlord }
+	}
+
+	option = {
+		# accept: free Flanders, ally it, and take the overlord's war on ourselves
+		name = netherland_steroid_nef.7.a
+		# 1. Flanders breaks free (vanilla navarre_decisions.txt pattern)
+		scope:fla_overlord = { cancel_subject = c:FLA }
+		# 2. Alliance (vanilla decline_of_mali.txt pattern)
+		create_relation = {
+			type = relation_type:alliance
+			first = root
+			second = c:FLA
+		}
+		# 3. The overlord attacks us: we are the defender war leader, so we can call our allies and the HRE emperor
+		if = {
+			limit = {
+				scope:fla_overlord = { can_declare_legal_war_on = { target = root } }
+			}
+			scope:fla_overlord = {
+				declare_war_with_cb = {
+					target = root
+					type = casus_belli:cb_subject_broke_free
+				}
+			}
+		}
+		custom_tooltip = netherland_steroid_nef.7.a.tt
+		hidden_effect = {
+			"war_with_country(scope:fla_overlord)" ?= { save_scope_as = nef_flanders_war }
+			if = {
+				limit = { exists = scope:nef_flanders_war }
+				# Flanders joins on our side (vanilla rise_of_the_ottomans.txt join_war_with pattern)
+				c:FLA = {
+					join_war_with = {
+						war = scope:nef_flanders_war
+						target = root
+						call_in_subjects = yes
+						ignore_rules = yes
+					}
+				}
+			}
+			else = {
+				# No war possible (truce, allied in a war...): the overlord keeps a claim on Flanders (vanilla flavor_grm.1 fallback)
+				scope:fla_overlord = {
+					add_casus_belli = {
+						target = c:FLA
+						type = casus_belli:cb_subject_broke_free
+					}
+				}
+			}
+		}
+		ai_chance = { base = 40 }
+	}
+
+	option = {
+		# refuse
+		name = netherland_steroid_nef.7.b
+		c:FLA = { trigger_event_non_silently = netherland_steroid_nef.8 }
+		ai_chance = { base = 60 }
+	}
+}
+
+# Flanders feedback: NEF refused to back our independence
+netherland_steroid_nef.8 = {
+	type = country_event
+	title = netherland_steroid_nef.8.title
+	desc = netherland_steroid_nef.8.desc
+	outcome = negative
+
+	illustration_tags = {
+		10 = exterior
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+	}
+
+	option = {
+		name = netherland_steroid_nef.8.a
+	}
+}

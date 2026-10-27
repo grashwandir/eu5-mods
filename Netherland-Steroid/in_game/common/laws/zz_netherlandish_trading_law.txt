@@ -1,0 +1,47 @@
+﻿# Trading law for Netherlandish cultures. Estate preferences follow vanilla precious_metal_distribution_law (01_common.txt).
+netherlandish_trading_law = {
+	law_category = socioeconomic
+
+	potential = {
+		culture = { has_culture_group = culture_group:netherlandish_group }
+		# the slider exists from age_4_reformation (societal_values/00_default.txt)
+		has_societal_value = societal_value_type:mercantilism_vs_free_trade
+	}
+
+	netherlandish_neutral_trade_policy = {
+		country_modifier = {
+			# same as vanilla's middle policy regulated_gold_export (01_common.txt)
+			selling_efficiency = tiny_selling_efficiency_bonus
+		}
+		estate_preferences = {
+			crown_estate
+		}
+		years = 2
+	}
+
+	netherlandish_mercantilism_policy = {
+		country_modifier = {
+			monthly_towards_mercantilism = societal_value_monthly_move
+			# vanilla pairs it with mercantilism only (03_estate_laws.txt increased_trade_regulations, 01_common.txt gold_export_ban)
+			export_impact_on_demand = 0.05
+		}
+		estate_preferences = {
+			nobles_estate
+		}
+		years = 2
+	}
+
+	netherlandish_free_trade_policy = {
+		country_modifier = {
+			monthly_towards_free_trade = societal_value_monthly_move
+			# vanilla pairs it with free trade only (01_common.txt free_trade_policy, unlimited_gold_export)
+			global_merchant_power = 0.1
+			# vanilla free_trade advance (4_choices_dip.txt) and free-trade reforms
+			global_merchant_capacity_modifier = 0.05
+		}
+		estate_preferences = {
+			burghers_estate
+		}
+		years = 2
+	}
+}

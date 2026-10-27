@@ -85,7 +85,7 @@ REPLACE:platoon_fire = {
 	unlock_unit = a_mauricians
 	
 	### CHANGES ###
-	
+	discipline = 0.05
 
 	requires = maurician_infantry
 }

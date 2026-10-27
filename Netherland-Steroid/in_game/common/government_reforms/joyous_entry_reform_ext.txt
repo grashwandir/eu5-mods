@@ -1,0 +1,24 @@
+﻿REPLACE:joyous_entry_reform = {
+	age = age_2_renaissance
+	
+#	government = monarchy
+	
+	potential = {
+		OR = {
+			has_or_had_tag = BRB
+			has_or_had_tag = NED
+		}
+	}
+	allow = {
+		has_embraced_institution = institution:legalism
+		has_advance = brb_brabantine_rights
+	}
+	
+	country_modifier = {
+		global_nobles_estate_power = 0.2
+		global_estate_target_satisfaction = small_permanent_target_satisfaction
+		monthly_towards_free_subjects = societal_value_monthly_move
+	}
+	
+	years = 2
+}

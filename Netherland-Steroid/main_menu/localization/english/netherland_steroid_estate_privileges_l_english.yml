@@ -1,3 +1,5 @@
 ﻿l_english:
  noble_fortification_management: "Fortification Management"
  noble_fortification_management_desc: "The [ShowEstateTypeName('nobles_estate')] take charge of the upkeep and garrisoning of our strongholds. Fewer forts are raised, but those that stand are better kept and much harder to take."
+ promote_religious_scholars: "Promote Religious Scholars"
+ promote_religious_scholars_desc: "Freed from the old doctrines, our [ShowEstateTypeName('clergy_estate')] are encouraged to read scripture for themselves, preach in the common tongue and teach in our schools and universities. Learned ministers carry new ideas from the pulpit to the lectern."

@@ -112,6 +112,7 @@ REPLACE:a_fortified_border = {
 		
 	## CHANGES ##
 	global_hostile_attrition = 1
+	global_garrison_size_modifier = 0.1
 	
 	allow_ned_frontier_city_town_rights = yes
 	
