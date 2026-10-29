@@ -138,7 +138,7 @@
 		competing_power = -200
 		tax_base = -0.25
 		
-		relative_tax_base = 20 # added: (our - their) / (our + their) tax base, range -20..+20
+		relative_tax_base = 15 # added: (our - their) / (our + their) tax base
 		
 		reject_subjugation_reasons = -1
 		accept_subjugation_reasons = 1
