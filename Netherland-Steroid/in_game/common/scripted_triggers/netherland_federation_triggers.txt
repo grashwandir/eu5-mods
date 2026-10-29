@@ -1,6 +1,7 @@
 ﻿## event to vassalize low countries
 
 netherland_federation_trigger = {
+	current_date < 1410.1.1
 	country_exists = c:NEF
 	c:NEF = { 
 		at_war = no
@@ -12,9 +13,23 @@ netherland_federation_trigger = {
 		}
 	}
 	NOT = { tag = NEF }
-	culture = { has_culture_group = culture_group:netherlandish_group }
+	
+	OR = {
+		culture = { has_culture_group = culture_group:netherlandish_group }
+		culture = { has_culture_group = culture_group:german_group }
+	}
+	
+	# Capital in the Low Countries: the NEF_f areas (vanilla hyw_defect_action pattern)
+	OR = {
+		capital.area = area:brabant_area
+		capital.area = area:flanders_area
+		capital.area = area:friesland_area
+		capital.area = area:holland_area
+		capital.area = area:wallonia_area
+	}
 	at_war = no
 	opinion = { target = c:NEF value >= 50 }
 
-	NOT = { is_subject_of = c:NEF }
+	# Not a subject of NEF, nor a subject of one of its subjects (vanilla high_kingship_election.txt pattern)
+	NOT = { top_overlord ?= c:NEF }
 }

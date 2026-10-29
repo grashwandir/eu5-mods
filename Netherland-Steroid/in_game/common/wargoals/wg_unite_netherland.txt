@@ -5,7 +5,7 @@
 		conquer_cost = 0.75
 		subjugate_cost = 0.75
 		
-		antagonism = 0.5
+		antagonism = 0.75
 	}
 	
 	defender = {

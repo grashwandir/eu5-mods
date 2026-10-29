@@ -1,2 +1,2 @@
 ﻿# Monthly chance (%) that netherland_federation_pulse fires a Netherland Federation event
-netherland_federation_monthly_chance = 2
+netherland_federation_monthly_chance = 20
