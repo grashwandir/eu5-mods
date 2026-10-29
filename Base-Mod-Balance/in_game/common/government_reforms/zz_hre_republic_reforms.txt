@@ -1,0 +1,48 @@
+﻿# Granted by the Emperor through grant/request_republic_privileges (country_interactions/zz_hre_republic_privileges.txt)
+# Republic counterparts of vanilla margraviate / landgraviate
+# The engine re-checks allow once a month per country and removes the reform when it fails
+
+bench_of_cities_reform = {
+	age = age_1_traditions
+	government = republic
+	potential = {
+		has_reform = government_reform:bench_of_cities_reform
+	}
+	allow = {
+		NOT = { has_reform = government_reform:landfriede_guardian_reform }
+		is_member_of_international_organization = international_organization:hre
+		is_subject = no
+	}
+	country_modifier = {
+		diplomatic_reputation = diplomatic_reputation_mild_bonus
+		monthly_republican_tradition = 0.05
+		monthly_towards_conciliatory = societal_value_monthly_move
+		government_reform_slots = 1
+		is_hre_elector = yes
+	}
+	years = 2
+}
+
+landfriede_guardian_reform = {
+	age = age_1_traditions
+	government = republic
+	potential = {
+		has_reform = government_reform:landfriede_guardian_reform
+	}
+	allow = {
+		NOT = { has_reform = government_reform:bench_of_cities_reform }
+		is_member_of_international_organization = international_organization:hre
+		is_subject = no
+		international_organization:hre ?= {
+			exists = leader_country
+			leader_country = { modifier:allow_landfriede = yes }
+		}
+	}
+	country_modifier = {
+		army_maintenance_efficiency = 0.1
+		monthly_towards_defensive = societal_value_monthly_move
+		reject_subjugation_reasons = 50
+		government_reform_slots = 1
+	}
+	years = 2
+}

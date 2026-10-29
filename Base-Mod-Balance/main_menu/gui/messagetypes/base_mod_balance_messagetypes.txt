@@ -1,0 +1,36 @@
+﻿WE_PERFORM_grant_republic_privileges_ACTION = {
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = diplomacy
+}
+ACTION_grant_republic_privileges_PERFORMED_ON_US = {
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = diplomacy
+}
+WE_PERFORM_request_republic_privileges_ACTION = {
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = diplomacy
+}
+ACTION_request_republic_privileges_PERFORMED_ON_US = {
+log=yes
+onmap=no
+popup=yes
+idle=no
+option=yes
+pausepopup=no
+message_category = diplomacy
+}

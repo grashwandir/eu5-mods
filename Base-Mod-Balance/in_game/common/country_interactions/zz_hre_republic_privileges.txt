@@ -1,0 +1,273 @@
+﻿# Republic counterparts of vanilla request/grant_county_privileges (country_interactions/hre.txt)
+# Reforms in government_reforms/zz_hre_republic_reforms.txt
+
+request_republic_privileges = {
+	type = diplomacy
+	category = CATEGORY_HRE_ACTIONS
+	ai_limit_per_check = 1
+	potential = {
+		scope:actor = {
+			NOT = { has_reform = government_reform:bench_of_cities_reform }
+			NOT = { has_reform = government_reform:landfriede_guardian_reform }
+			government_type = government_type:republic
+		}
+	}
+	allow = {
+		scope:actor = {
+			gold >= {
+				value = grant_county_privileges_cost
+				multiply = 4
+			}
+		}
+	}
+	select_trigger = {
+		looking_for_a = country
+		target_flag = recipient
+		name = "choose_country"
+		default_sort = will
+		column = {
+			data = country_diplomacy_info
+		}
+		visible = {
+			is_emperor = yes
+		}
+		enabled = {
+		}
+	}
+	select_trigger = {
+		looking_for_a = government_reform
+		interaction_source_list = {
+			government_reform:bench_of_cities_reform = {
+				add_to_list = source
+			}
+			government_reform:landfriede_guardian_reform = {
+				add_to_list = source
+			}
+		}
+		cache_interaction_source_list = yes
+		target_flag = target
+		name = "choose_government_reform"
+		column = {
+			data = name
+		}
+		visible = {
+		}
+		enabled = {
+			is_allowed_for = scope:actor
+		}
+	}
+	effect = {
+		scope:actor = {
+			hre_set_ai_diplo_action_cooldown = yes
+			transfer_gold_to_org_country_effect = {
+				international_organization = international_organization:hre
+				country = scope:recipient
+				value = grant_county_privileges_cost
+			}
+			add_opinion = {
+				target = scope:recipient
+				modifier = opinion_granted_country_privileges
+			}
+			if = {
+				limit = { exists = scope:target }
+				add_reform = scope:target
+			}
+		}
+	}
+	reject_effect = {
+		scope:actor = {
+			hre_set_ai_diplo_action_cooldown = yes
+		}
+	}
+	ai_will_do = {
+		scope:actor = { add = ai_spam_protection }
+		#how useful is this sect?
+		add = {
+			desc = "USEFULNESS_OF_GOVERNMENT_REFORM"
+			value = "scope:target.modifier_utility(scope:actor)"
+		}
+		#do we have the gold for it?
+		add = {
+			desc = "[gold|e]"
+			value = scope:actor.gold
+			subtract = {
+				value = grant_county_privileges_cost
+				multiply = 5
+			}
+		}
+		add = {
+			desc = "TARGET_ACCEPTANCE"
+			value = "scope:actor.country_interaction_acceptance(country_interaction:request_republic_privileges|scope:recipient)"
+		}
+		if = {
+			limit = {
+				exists = scope:actor
+				scope:actor = { has_cooldown = hre_did_diplo_request_already }
+			}
+			subtract = {
+				desc = "We do not want to annoy the Emperor now, do we"
+				value = 1000
+			}
+		}
+	}
+	accept = {
+		subtract = {
+			desc = "VOTE_BASE_VALUE"
+			value = 100
+		}
+		add = {
+			desc = "THEIR_OPINION_TOOLTIP"
+			value = "scope:recipient.opinion(scope:actor)"
+			if = {
+				limit = {
+					scope:recipient = {
+						"opinion(scope:actor)" > 0
+					}
+				}
+				divide = 4
+			}
+			else = {
+				divide = 2
+			}
+		}
+		add = {
+			desc = "DIPLOMATIC_REPUTATION"
+			value = {
+				value = scope:actor.modifier:diplomatic_reputation
+				multiply = 3
+			}
+		}
+		if = {
+			limit = {
+				scope:recipient = {
+					is_allied_with = { target = scope:actor }
+				}
+			}
+			add = {
+				desc = "HAS_ALLIANCE"
+				value = 25
+			}
+		}
+		if = {
+			limit = {
+				scope:recipient = { is_rival_of = scope:actor }
+			}
+			add = {
+				desc = "game_concept_rival"
+				value = -1000
+			}
+		}
+		if = {
+			limit = {
+				scope:recipient = { is_enemy_of = scope:actor }
+			}
+			add = {
+				desc = "game_concept_rival_enemy"
+				value = -100
+			}
+		}
+		add = {
+			desc = "game_concept_trust"
+			scope:recipient = {
+				value = "trust(scope:actor)"
+				divide = 5
+			}
+		}
+		if = {
+			limit = {
+				scope:recipient = {
+					at_war = yes
+				}
+			}
+			add = {
+				desc = "IS_AT_WAR"
+				value = -1000
+			}
+		}
+	}
+}
+grant_republic_privileges = {
+	type = diplomacy
+	category = CATEGORY_HRE_ACTIONS
+	ai_limit_per_check = 1
+	potential = {
+		scope:actor = {
+			is_emperor = yes
+		}
+	}
+	allow = {
+		has_gold_org_country_trigger = {
+			international_organization = international_organization:hre
+			country = scope:actor
+			value = grant_county_privileges_cost
+		}
+	}
+	select_trigger = {
+		looking_for_a = country
+		target_flag = recipient
+		name = "choose_country"
+		default_sort = will
+		column = {
+			data = country_diplomacy_info
+		}
+		visible = {
+			is_member_of_international_organization = international_organization:hre
+			NOT = { has_reform = government_reform:bench_of_cities_reform }
+			NOT = { has_reform = government_reform:landfriede_guardian_reform }
+			government_type = government_type:republic
+		}
+		enabled = {
+		}
+	}
+	select_trigger = {
+		looking_for_a = government_reform
+		interaction_source_list = {
+			government_reform:bench_of_cities_reform = {
+				add_to_list = source
+			}
+			government_reform:landfriede_guardian_reform = {
+				add_to_list = source
+			}
+		}
+		cache_interaction_source_list = yes
+		target_flag = target
+		name = "choose_government_reform"
+		column = {
+			data = name
+		}
+		visible = {
+		}
+		enabled = {
+			is_allowed_for = scope:recipient
+		}
+	}
+	effect = {
+		pay_gold_org_country_effect = {
+			international_organization = international_organization:hre
+			country = scope:actor
+			value = grant_county_privileges_cost
+		}
+		scope:recipient = {
+			add_opinion = {
+				target = scope:actor
+				modifier = opinion_granted_country_privileges
+			}
+		}
+		scope:recipient = {
+			if = {
+				limit = { exists = scope:target }
+				add_reform = scope:target
+			}
+		}
+	}
+	ai_will_do = {
+		subtract = {
+			desc = "VOTE_BASE_VALUE"
+			value = 20
+		}
+		add = {
+			desc = "ACTOR_ACCEPTANCE"
+			value = "scope:actor.reverse_country_interaction_acceptance(country_interaction:request_republic_privileges|scope:recipient)"
+		}
+	}
+}

@@ -1,3 +1,7 @@
 ﻿l_english:
  civil_service_reform: "Civil Service"
  civil_service_reform_desc: "Rather than compelling our people to serve, we entrust free subjects and their communities with the upkeep of the $grain_house$ network. Paid officials oversee the harvest stores, and a population that works for itself grows larger and more productive."
+ bench_of_cities_reform: "Bench of Cities"
+ bench_of_cities_reform_desc: "By privilege of the [hre_emperor|e], our republic holds a seat on the Bench of Cities in the Imperial Diet of the [GetUniqueInternationalOrganization('hre').GetName]. Our envoys speak for the burghers and councils of the Empire, and princes and prelates alike must reckon with the voice of the cities."
+ landfriede_guardian_reform: "Guardian of the Landfriede"
+ landfriede_guardian_reform_desc: "The [hre_emperor|e] has entrusted our republic with upholding the #italic Landfriede#! in our part of the [GetUniqueInternationalOrganization('hre').GetName]. Our militia keeps the roads safe and the feuds of our neighbours in check, and those who would make us their vassal must answer to the imperial peace."
