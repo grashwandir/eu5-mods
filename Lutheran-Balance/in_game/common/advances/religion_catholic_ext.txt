@@ -53,6 +53,37 @@ REPLACE:crusading_knights = {
 
 ##Age 2 Renaissance
 
+REPLACE:inquisition_advance = {
+	age = age_2_renaissance
+	
+	potential = { 
+		OR = {
+			religion = religion:catholic
+			religion = religion:lutheran
+			religion = religion:calvinist
+		}
+	}
+	
+	unlock_law = inquisition_law
+	requires = global_clergy_max_literacy_advance
+}
+
+REPLACE:denounce_heretics = {
+	age = age_2_renaissance
+	
+	potential = { 
+		OR = {
+			religion = religion:catholic
+			religion = religion:lutheran
+			religion = religion:calvinist
+		}
+	}
+	
+	monthly_prestige = 0.05
+
+	requires = inquisition_advance
+}
+
 REPLACE:preaching_friars = {
 	age = age_2_renaissance
 	
