@@ -33,6 +33,7 @@
 		burghers_estate_agenda_impact = 0.20
 				
 		monthly_political_influence_gain_modifier = 0.1
+		parliament_request_issue_support_needed = -0.05
 	}
 }
 
