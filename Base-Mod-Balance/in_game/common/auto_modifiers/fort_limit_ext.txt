@@ -1,0 +1,9 @@
+﻿# Vanilla over_fort_limit scales its push with (used fort limit - 1), so at 110% the
+# defensive drift is only 0.01/month. Flat push while above the limit, on top of vanilla.
+over_fort_limit_defensive = {
+	potential_trigger = {
+		used_fort_limit_percentage > 1.0
+	}
+
+	monthly_towards_defensive = societal_value_monthly_move
+}
