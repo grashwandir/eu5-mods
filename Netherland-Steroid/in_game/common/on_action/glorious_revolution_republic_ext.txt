@@ -1,0 +1,40 @@
+﻿on_new_ruler = {
+	on_actions = { ned_republic_union_sync }
+}
+
+# A republican NED keeps one shared ruler with GBR/ENG, like vanilla unionevents.98
+# does for republic members. Skipped when a monarchy member is the active senior
+# partner (has_active_senior_partner counts monarchies only): GBR keeps its own king
+ned_republic_union_sync = {
+	trigger = {
+		OR = {
+			tag = NED
+			tag = GBR
+			tag = ENG
+		}
+	}
+	effect = {
+		c:NED ?= {
+			if = {
+				limit = {
+					government_type = government_type:republic
+					has_ruler = yes
+					union ?= { has_active_senior_partner = no }
+				}
+				every_union_partner = {
+					limit = {
+						OR = {
+							tag = GBR
+							tag = ENG
+						}
+						OR = {
+							has_ruler = no
+							ruler != c:NED.ruler
+						}
+					}
+					set_new_foreign_ruler = c:NED.ruler
+				}
+			}
+		}
+	}
+}
