@@ -17,6 +17,7 @@
 	no_inquisition = {
 		potential = {
 			OR = {
+				religion = religion:catholic
 				religion = religion:lutheran
 				religion = religion:calvinist
 			}

@@ -1,0 +1,11 @@
+﻿protestant_capital_holy_site = {
+	potential_trigger = {
+		religion = religion:lutheran
+		
+		capital ?= {
+			is_location_holy_site_for = religion:lutheran
+		}
+	}
+
+	global_max_bureaucracy_slots = 1
+}

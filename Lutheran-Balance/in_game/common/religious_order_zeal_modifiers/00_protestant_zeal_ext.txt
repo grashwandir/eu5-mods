@@ -66,13 +66,6 @@
 #	}
 #	value = 1
 #}
-#
-#zeal_worldly_host = {
-#	country_trigger = {
-#		societal_value:spiritualist_vs_humanist > 25
-#	}
-#	value = -6
-#}
 
 ##############################################################################
 #				Null zeal sources for lutheran
@@ -105,6 +98,100 @@
 #}
 
 ##############################################################################
+#				Lutheran Changes
+##############################################################################
+
+REPLACE:zeal_worldly_host = {
+	order_trigger = {
+		religion = religion:catholic
+	}
+	country_trigger = {
+		societal_value:spiritualist_vs_humanist > 25
+	}
+	value = -6
+}
+
+zeal_humanist_host = {
+	# Religion is checked on the host country, not with order_trigger: an order_trigger makes the engine ignore country_scale (tested in-game).
+	# Holdings are removed when the owner's religion differs from the order's, so a lutheran host means a lutheran order.
+	country_trigger = {
+		religion = religion:lutheran
+		societal_value:spiritualist_vs_humanist > 25
+	}
+	country_scale = {
+		value = societal_value:spiritualist_vs_humanist
+		divide = 5
+		max = 20
+	}
+	value = 1
+}
+
+zeal_tolerant_host = {
+	country_trigger = {
+		religion = religion:lutheran
+		modifier:tolerance_heretic > 0
+	}
+	country_scale = {
+		value = modifier:tolerance_heretic
+		max = 10
+	}
+	value = 5
+}
+
+zeal_tolerant_heathen_host = {
+	country_trigger = {
+		religion = religion:lutheran
+		modifier:tolerance_heathen > 0
+	}
+	country_scale = {
+		value = modifier:tolerance_heathen
+		max = 10
+	}
+	value = 5
+}
+
+zeal_innovative_host = {
+	country_trigger = {
+		religion = religion:lutheran
+		societal_value:traditionalist_vs_innovative > 25
+	}
+	country_scale = {
+		value = societal_value:traditionalist_vs_innovative
+		divide = 5
+		max = 20
+	}
+	value = 1
+}
+
+#REPLACE:zeal_holding_prosperity = {
+#	order_trigger = {
+#		religion = religion:catholic
+#		any_location_in_religious_order = { count > 0 }
+#	}
+#	order_scale = {
+#		value = religious_order_average_holding_prosperity
+#		multiply = 20
+#		min = -20
+#		max = 20
+#	}
+#	value = 1
+#}
+#
+#zeal_holding_prosperity_lutheran = {
+#	order_trigger = {
+#		religion = religion:lutheran
+#		any_location_in_religious_order = { count > 0 }
+#	}
+#	order_scale = {
+#		value = religious_order_average_holding_prosperity
+#		multiply = 25
+#		min = -25
+#		max = 25
+#	}
+#	value = 1
+#}
+
+##############################################################################
 #				Fixes
 ##############################################################################
 
@@ -129,7 +216,7 @@ zeal_church_power_alignment = {
 	}
 	country_scale = {
 		value = religious_influence_percentage
-		multiply = 20
+		multiply = 50
 	}
 	value = 1
 }

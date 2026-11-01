@@ -1,7 +1,11 @@
 ﻿protestant_preachers_calling = {
 	valid_for_types = { protestant_mendicant_order_type }
 	holding_goods_demand = preachers_holding_demand
-	preferred_societal_values = { spiritualist_focus traditionalist_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus traditionalist_focus }
+	preferred_societal_values = { humanist_focus traditionalist_focus }
+	#################
 	location_revenue_modifier = 0.5
 	location_trigger = {
 		trigger_if = {
@@ -34,14 +38,25 @@
 		add = {
 			value = "scope:actor.modifier:bias_for_administrative_policies"
 		}
-		subtract = {
+		#### CHANGES ####
+		# Humanist AI wants it: bias_for_tolerant_policies is the humanist side of spiritualist_vs_humanist (societal_values/00_default.txt)
+		#subtract = {
+		#	value = "scope:actor.modifier:bias_for_tolerant_policies"
+		#	multiply = 1.25
+		#}
+		#add = {
+		#	value = "scope:actor.modifier:bias_for_spiritualist_policies"
+		#	multiply = 2.5
+		#}
+		add = {
 			value = "scope:actor.modifier:bias_for_tolerant_policies"
 			multiply = 1.25
 		}
-		add = {
+		subtract = {
 			value = "scope:actor.modifier:bias_for_spiritualist_policies"
 			multiply = 2.5
 		}
+		#################
 		add = {
 			value = "scope:actor.societal_value:traditionalist_vs_innovative"
 			multiply = 2
@@ -57,7 +72,11 @@
 protestant_almoners_calling = {
 	valid_for_types = { protestant_mendicant_order_type }
 	holding_goods_demand = almoners_holding_demand
-	preferred_societal_values = { spiritualist_focus communalism_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus communalism_focus }
+	preferred_societal_values = { humanist_focus communalism_focus }
+	#################
 	location_revenue_modifier = 0.5
 	location_trigger = {
 		trigger_if = {
@@ -90,14 +109,25 @@ protestant_almoners_calling = {
 		add = {
 			value = "scope:actor.modifier:bias_for_administrative_policies"
 		}
-		subtract = {
+		#### CHANGES ####
+		# Humanist AI wants it: bias_for_tolerant_policies is the humanist side of spiritualist_vs_humanist (societal_values/00_default.txt)
+		#subtract = {
+		#	value = "scope:actor.modifier:bias_for_tolerant_policies"
+		#	multiply = 0.75
+		#}
+		#add = {
+		#	value = "scope:actor.modifier:bias_for_spiritualist_policies"
+		#	multiply = 2.5
+		#}
+		add = {
 			value = "scope:actor.modifier:bias_for_tolerant_policies"
 			multiply = 0.75
 		}
-		add = {
+		subtract = {
 			value = "scope:actor.modifier:bias_for_spiritualist_policies"
 			multiply = 2.5
 		}
+		#################
 		add = {
 			value = "scope:actor.societal_value:traditionalist_vs_innovative"
 			multiply = 0.5
@@ -120,7 +150,11 @@ protestant_almoners_calling = {
 protestant_confessors_calling = {
 	valid_for_types = { protestant_mendicant_order_type }
 	holding_goods_demand = confessors_holding_demand
-	preferred_societal_values = { spiritualist_focus conciliatory_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus conciliatory_focus }
+	preferred_societal_values = { humanist_focus conciliatory_focus }
+	#################
 	location_revenue_modifier = 0.5
 	location_trigger = {
 		trigger_if = {
@@ -152,14 +186,25 @@ protestant_confessors_calling = {
 		add = {
 			value = "scope:actor.modifier:bias_for_administrative_policies"
 		}
-		subtract = {
+		#### CHANGES ####
+		# Humanist AI wants it: bias_for_tolerant_policies is the humanist side of spiritualist_vs_humanist (societal_values/00_default.txt)
+		#subtract = {
+		#	value = "scope:actor.modifier:bias_for_tolerant_policies"
+		#	multiply = 0.75
+		#}
+		#add = {
+		#	value = "scope:actor.modifier:bias_for_spiritualist_policies"
+		#	multiply = 1
+		#}
+		add = {
 			value = "scope:actor.modifier:bias_for_tolerant_policies"
 			multiply = 0.75
 		}
-		add = {
+		subtract = {
 			value = "scope:actor.modifier:bias_for_spiritualist_policies"
 			multiply = 1
 		}
+		#################
 		if = {
 			limit = { exists = scope:location }
 			add = {

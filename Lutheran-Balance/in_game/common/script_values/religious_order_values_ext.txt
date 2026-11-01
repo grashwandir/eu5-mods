@@ -1,0 +1,24 @@
+﻿# REPLACE of vanilla 1.4.6 script_values/religious_order_values.txt
+# Only the lines under #### CHANGES #### differ from vanilla
+
+REPLACE:ai_invite_order_holdings_cap = {
+	value = num_locations
+	multiply = {
+		value = 100
+		#### CHANGES ####
+		# Lutheran orders favour humanism: a humanist lutheran AI invites more holdings, a spiritualist one fewer
+		#subtract = societal_value:spiritualist_vs_humanist
+		if = {
+			limit = { religion = religion:lutheran }
+			add = societal_value:spiritualist_vs_humanist
+		}
+		else = {
+			subtract = societal_value:spiritualist_vs_humanist
+		}
+		#################
+		min = 0
+		max = 200
+	}
+	divide = 1000
+	floor = yes
+}

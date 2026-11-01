@@ -1,7 +1,11 @@
 ﻿protestant_contemplatives_calling = {
 	valid_for_types = { protestant_monastic_order_type }
 	holding_goods_demand = contemplatives_holding_demand
-	preferred_societal_values = { spiritualist_focus conciliatory_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus conciliatory_focus }
+	preferred_societal_values = { humanist_focus conciliatory_focus }
+	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
 		dominant_religion = religion:lutheran
@@ -44,7 +48,11 @@
 protestant_scholars_calling = {
 	valid_for_types = { protestant_monastic_order_type }
 	holding_goods_demand = scholars_holding_demand
-	preferred_societal_values = { spiritualist_focus traditionalist_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus traditionalist_focus }
+	preferred_societal_values = { humanist_focus traditionalist_focus }
+	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
 		dominant_religion = religion:lutheran
@@ -78,14 +86,25 @@ protestant_scholars_calling = {
 			value = "scope:actor.modifier:bias_for_administrative_policies"
 			multiply = 0.75
 		}
-		subtract = {
+		#### CHANGES ####
+		# Humanist AI wants it: bias_for_tolerant_policies and spiritualist_vs_humanist are positive on the humanist side (societal_values/00_default.txt)
+		#subtract = {
+		#	value = "scope:actor.modifier:bias_for_tolerant_policies"
+		#	multiply = 0.5
+		#}
+		#add = {
+		#	value = "scope:actor.societal_value:spiritualist_vs_humanist"
+		#	multiply = -1.25
+		#}
+		add = {
 			value = "scope:actor.modifier:bias_for_tolerant_policies"
 			multiply = 0.5
 		}
 		add = {
 			value = "scope:actor.societal_value:spiritualist_vs_humanist"
-			multiply = -1.25
+			multiply = 1.25
 		}
+		#################
 		add = {
 			value = "scope:actor.modifier:bias_for_scholar_policies"
 			multiply = 2
@@ -106,12 +125,21 @@ protestant_scholars_calling = {
 protestant_cultivators_calling = {
 	valid_for_types = { protestant_monastic_order_type }
 	holding_goods_demand = cultivators_holding_demand
-	preferred_societal_values = { spiritualist_focus traditional_economy_focus }
+	#### CHANGES ####
+	# Lutheran orders favour humanism instead of spiritualism
+	#preferred_societal_values = { spiritualist_focus traditional_economy_focus }
+	preferred_societal_values = { humanist_focus communalism_focus }
+	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
 		dominant_religion = religion:lutheran
-		has_building_with_at_least_one_level = monastery
-		is_city = no
+		
+		OR = {
+			has_building_with_at_least_one_level = monastery
+			has_building_with_at_least_one_level = cathedral
+		}
+		
+#		is_city = no
 	}
 	location_modifier = {
 		local_clergy_estate_power = 8.0
@@ -137,13 +165,24 @@ protestant_cultivators_calling = {
 			value = "scope:actor.modifier:bias_for_administrative_policies"
 			multiply = 1
 		}
+		#### CHANGES ####
+		# Humanist AI wants it: spiritualist_vs_humanist is positive on the humanist side
+		#add = {
+		#	value = "scope:actor.societal_value:spiritualist_vs_humanist"
+		#	multiply = -1.25
+		#}
 		add = {
 			value = "scope:actor.societal_value:spiritualist_vs_humanist"
-			multiply = -1.25
+			multiply = 1.25
 		}
+		#################
+		#add = {
+		#	value = "scope:actor.societal_value:capital_economy_vs_traditional_economy"
+		#	multiply = 2
+		#}
 		add = {
-			value = "scope:actor.societal_value:capital_economy_vs_traditional_economy"
-			multiply = 2
+			value = "scope:actor.societal_value:individualism_vs_communalism"
+			multiply = -0.75
 		}
 		if = {
 			limit = { exists = scope:location }
