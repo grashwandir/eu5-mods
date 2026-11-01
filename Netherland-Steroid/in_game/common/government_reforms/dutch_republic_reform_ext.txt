@@ -43,11 +43,6 @@
 		annexation_speed_modifier = -0.20
 		global_burghers_estate_power = 0.1
 		global_integration_speed_modifier = -0.25
-		
-		## TMP
-		exploration_maintenance_efficiency = 0.25
-		exploration_mission_speed = 0.5
-		exploration_mission_speed_modifier = 0.3
 	}
 	
 	years = 2
