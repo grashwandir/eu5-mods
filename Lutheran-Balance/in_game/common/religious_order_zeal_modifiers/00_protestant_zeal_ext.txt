@@ -158,7 +158,7 @@ zeal_innovative_host = {
 	country_scale = {
 		value = societal_value:traditionalist_vs_innovative
 		divide = 5
-		max = 20
+		max = 15
 	}
 	value = 1
 }

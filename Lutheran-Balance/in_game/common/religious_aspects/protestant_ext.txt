@@ -9,7 +9,7 @@
 	}
 
 	modifier = {
-		global_population_growth = 0.0002	#theotokos, worship_freya_god, worship_inti_god
+		global_population_growth = 0.002	#theotokos, worship_freya_god, worship_inti_god
 		global_life_expectancy = 2	#vanilla pairing on fertility aspects (worship_inti_god, worship_coatlicue_god)
 		monthly_towards_humanist = societal_value_monthly_move
 	}

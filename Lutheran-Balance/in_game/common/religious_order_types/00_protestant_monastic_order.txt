@@ -17,7 +17,10 @@
 	}
 	default_founding_location_allow = {
 		owner ?= scope:actor
-		has_building_with_at_least_one_level = monastery
+		OR = {
+			has_building_with_at_least_one_level = monastery
+			has_building_with_at_least_one_level = cathedral
+		}
 	}
 
 	on_leader_death = {

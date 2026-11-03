@@ -15,3 +15,15 @@ lutheran_balance_can_found_order_of_calling_trigger = {
 		lutheran_balance_order_founding_location_trigger = { CALLING = $CALLING$ }
 	}
 }
+
+# Any scope: fewer than 3 Lutheran orders of type $TYPE$ exist
+lutheran_balance_order_type_below_cap_trigger = {
+	religion:lutheran = {
+		NOT = {
+			any_religious_order_in_religion = {
+				count >= 3
+				order_type ?= religious_order_type:$TYPE$
+			}
+		}
+	}
+}

@@ -1,5 +1,6 @@
 ﻿# Found a Lutheran religious order: one decision per order type, the calling is chosen in lutheran_balance.10 / .11
 # Only one order per country (variable lutheran_balance_founded_religious_order), Empire rank, vanilla found price (250 RI)
+# At most 3 Lutheran orders of each type at the same time (lutheran_balance_order_type_below_cap_trigger)
 
 found_protestant_mendicant_order_decision = {
 	decision_category = religious_decisions
@@ -12,6 +13,11 @@ found_protestant_mendicant_order_decision = {
 	allow = {
 		country_rank = country_rank:rank_empire
 		can_pay_price = price:found_religious_order_price
+
+		custom_tooltip = {
+			text = found_protestant_mendicant_order_decision_cap_tt
+			lutheran_balance_order_type_below_cap_trigger = { TYPE = protestant_mendicant_order_type }
+		}
 
 		custom_tooltip = {
 			save_temporary_scope_as = actor
@@ -58,7 +64,12 @@ found_protestant_monastic_order_decision = {
 	allow = {
 		country_rank = country_rank:rank_empire
 		can_pay_price = price:found_religious_order_price
-		
+
+		custom_tooltip = {
+			text = found_protestant_monastic_order_decision_cap_tt
+			lutheran_balance_order_type_below_cap_trigger = { TYPE = protestant_monastic_order_type }
+		}
+
 		custom_tooltip = {
 			save_temporary_scope_as = actor
 			text = found_protestant_monastic_order_decision_location_tt
