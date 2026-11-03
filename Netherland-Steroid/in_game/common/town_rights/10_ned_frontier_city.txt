@@ -10,12 +10,12 @@
 	allow = {
 		scope:target = {
 			# Defensive topography only (defender > 0), no flatland
-			OR = {
-				topography = hills
-				topography = mountains
-				topography = plateau
-				topography = wetlands
-			}
+			#OR = {
+			#	topography = hills
+			#	topography = mountains
+			#	topography = plateau
+			#	topography = wetlands
+			#}
 			NOT = { has_town_rights = town_rights_type:imperial_breadbasket_rights }
 			NOT = { has_town_rights = town_rights_type:granary_town }
 			NOT = { has_town_rights = town_rights_type:fortress_town }

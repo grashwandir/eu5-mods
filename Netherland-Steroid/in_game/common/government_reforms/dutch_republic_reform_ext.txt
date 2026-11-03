@@ -38,6 +38,7 @@
 		
 		## OTHER BONUS
 		government_reform_slots = 1
+		global_population_capacity_modifier = 0.2
 		
 		## MALUS
 		annexation_speed_modifier = -0.20
