@@ -24,14 +24,14 @@
 
 	#neutral
 	neutral_modifier = {
-		global_monthly_food_modifier = monthly_food_productivity_extreme_bonus
+		# global_monthly_food_modifier = monthly_food_productivity_extreme_bonus
+		monthly_towards_traditional_economy = 0.1
 	}
 
 	#positive
 	positive_modifier = {
 		scale = { value = scope:maintenance }
-		global_raw_material_output = 0.075
-		monthly_towards_traditional_economy = 0.15
+		global_raw_material_output = 0.025
 	}
 
 	#negative

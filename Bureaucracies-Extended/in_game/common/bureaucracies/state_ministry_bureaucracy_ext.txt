@@ -36,7 +36,7 @@ state_ministry_bureaucracy = {
 	#positive
 	positive_modifier = {
 		scale = { value = scope:maintenance }
-		global_crown_estate_power = 0.15
+		global_crown_estate_power = 0.075
 		monthly_towards_centralization = societal_value_minor_monthly_move
 	}
 
