@@ -1,0 +1,27 @@
+﻿INJECT:capitalistic_cities = {
+	country_modifier = {
+		monthly_towards_capital_economy = societal_value_monthly_move
+	}
+}
+
+#capitalistic_cities = {
+#	age = age_4_reformation
+#	
+#	
+#	potential = {
+#		num_of_non_rural > 0 
+#	}
+#
+#
+#	societal_values = {
+#		capital_economy_focus
+#	}
+#
+#	country_modifier = {
+#		global_laborers_pop_growth = 0.1
+#		global_burghers_pop_growth = 0.1
+#		global_non_rural_monthly_prosperity = 0.002
+#	}
+#
+#	years = 2
+#}

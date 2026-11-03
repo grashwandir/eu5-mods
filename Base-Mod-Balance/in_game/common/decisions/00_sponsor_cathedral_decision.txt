@@ -6,6 +6,7 @@ REPLACE:sponsor_a_cathedral_decision = {
 		OR = {
 			current_age = age_2_renaissance
 			current_age = age_3_discovery
+			current_age = age_4_reformation
 		}
 		religion.group = religion_group:christian
 	}
@@ -14,6 +15,7 @@ REPLACE:sponsor_a_cathedral_decision = {
 		OR = {
 			current_age = age_2_renaissance
 			current_age = age_3_discovery
+			current_age = age_4_reformation
 		}
 		
 		has_ruler = yes

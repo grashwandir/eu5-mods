@@ -25,12 +25,10 @@
 		control_importance_modifier = -0.05
 		court_language_is_common_language_importance_modifier = 0.75
 		
+		global_pop_demand = 0.2
+		
 		# addition
 		global_monthly_prosperity = 0.001
-		global_production_efficiency = 0.01
-		
-		# changes
-		# global_pop_demand = 0.2
-		global_pop_demand = 0.1
+		global_production_efficiency = 0.025
 	}
 }
