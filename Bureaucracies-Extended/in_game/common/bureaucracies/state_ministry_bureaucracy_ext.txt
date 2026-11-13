@@ -35,7 +35,12 @@ state_ministry_bureaucracy = {
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_crown_estate_power = 0.075
 		monthly_towards_centralization = societal_value_minor_monthly_move
 	}
@@ -43,8 +48,14 @@ state_ministry_bureaucracy = {
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = BASE_VALUE
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
 		}
 		global_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty
 		monthly_rebel_growth = 0.0025

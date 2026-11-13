@@ -30,15 +30,26 @@
 
 	#positive
 	positive_modifier = {
-		scale = { value = scope:maintenance }
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+		}
 		global_raw_material_output = 0.025
 	}
 
 	#negative
 	negative_modifier = {
 		scale = {
-			value = 1
-			subtract = scope:maintenance
+			value = {
+				add = 1
+				desc = BASE_VALUE
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
 		}
 		peasants_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty
 		global_monthly_prosperity = -0.001
