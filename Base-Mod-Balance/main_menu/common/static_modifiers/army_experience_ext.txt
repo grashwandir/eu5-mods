@@ -1,0 +1,8 @@
+﻿REPLACE:army_experience = {
+	game_data = {
+		category = country
+	}
+	monthly_army_tradition = 0.2
+	# monthly_towards_quality = societal_value_large_monthly_move
+	monthly_towards_quality = 0.3
+}

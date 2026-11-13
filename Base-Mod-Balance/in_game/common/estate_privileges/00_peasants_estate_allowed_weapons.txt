@@ -1,0 +1,50 @@
+﻿REPLACE:peasants_allowed_weapons_privilege = {
+	estate = peasants_estate
+
+	potential = {
+	}
+	allow = {
+		NOT = {	has_estate_privilege =  estate_privilege:tur_banned_weaponry_for_peasants }
+		NOT = {	has_estate_privilege =  estate_privilege:peasants_allowed_weapons_trained_privilege }
+	}
+	can_revoke = {
+	}
+
+	country_modifier = {
+		allow_peasants_training_grounds = yes
+		peasants_estate_levy_size = 0.2
+		levy_combat_efficiency_modifier = 0.10
+		levy_recovery_modifier = 0.1
+		monthly_towards_quantity = societal_value_minor_monthly_move
+		global_peasants_estate_power = 0.5
+		global_peasant_enfranchisment = 0.05
+		peasants_estate_target_satisfaction = medium_privilege_target_satisfaction
+	}
+}
+
+peasants_allowed_weapons_trained_privilege = {
+	estate = peasants_estate
+	icon = peasants_allowed_weapons_privilege
+
+	potential = {
+	}
+	allow = {
+		NOT = {	has_estate_privilege =  estate_privilege:tur_banned_weaponry_for_peasants }
+		NOT = {	has_estate_privilege =  estate_privilege:peasants_allowed_weapons_privilege }
+	}
+	can_revoke = {
+	}
+
+	country_modifier = {
+		peasants_estate_target_satisfaction = medium_privilege_target_satisfaction
+		global_peasants_estate_power = 0.5
+		global_peasant_enfranchisment = 0.05
+		allow_peasants_training_grounds = yes
+		
+		# peasants_estate_levy_size = 0.2
+		levy_combat_efficiency_modifier = 0.2
+		levy_recovery_modifier = 0.05
+		
+		monthly_towards_quality = societal_value_minor_monthly_move
+	}
+}
