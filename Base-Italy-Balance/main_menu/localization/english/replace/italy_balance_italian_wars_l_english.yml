@@ -8,3 +8,6 @@
  italian_league_1_200_tt: "The [GetUniqueInternationalOrganization('italian_league_1').GetName] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"
  italian_league_2_200_tt: "The [GetUniqueInternationalOrganization('italian_league_2').GetName] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"
  italian_league_3_200_tt: "The [GetUniqueInternationalOrganization('italian_league_3').GetName] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"
+ IO_OWNED_LOCATIONS: "[locations|e] owned in [ShowRegionName('italy_region')] by this League.\nTo succeed in the [ShowSituationName('italian_wars')], the League needs at least #Y 179#!"
+ IW_PIE_SLICE_TT: "Controls #bold [ItalianWarsLeaguePieSlice.GetLocationCount] / 179#! [locations|e] in Italy\n#weak A league must control 179 Italian [locations|e] to win the Italian Wars.#!"
+ IW_PIE_LOCATION_COUNT: "#yellow_titles [ItalianWarsLeaguePieSlice.GetLocationCount]/179 #!"

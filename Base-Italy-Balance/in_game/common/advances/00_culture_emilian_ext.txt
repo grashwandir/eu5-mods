@@ -88,7 +88,7 @@ REPLACE:emilian_the_tera_cruda = {
 #	global_fort_build_buildings_efficiency = 0.20
 
 	# added
-	fort_maintenance_efficiency = 0.10
+#	fort_maintenance_efficiency = 0.10
 	global_hostile_attrition = 1
 
 	requires = bastion_advance

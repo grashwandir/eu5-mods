@@ -20,9 +20,10 @@ REPLACE:tus_il_catasto = {
 	requires = banking_advance
 }
 
-INJECT:porto_franco = {
-	allow_italy_mercanzia_rights_town_rights = yes
-}
+# disabled: town right italy_mercanzia_rights is .disabled
+#INJECT:porto_franco = {
+#	allow_italy_mercanzia_rights_town_rights = yes
+#}
 
 REPLACE:tuscan_uffizi = {
 	age = age_4_reformation
