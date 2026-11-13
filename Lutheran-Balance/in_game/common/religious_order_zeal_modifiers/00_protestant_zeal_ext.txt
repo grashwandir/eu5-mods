@@ -111,20 +111,23 @@ REPLACE:zeal_worldly_host = {
 	value = -6
 }
 
-zeal_humanist_host = {
-	# Religion is checked on the host country, not with order_trigger: an order_trigger makes the engine ignore country_scale (tested in-game).
-	# Holdings are removed when the owner's religion differs from the order's, so a lutheran host means a lutheran order.
-	country_trigger = {
-		religion = religion:lutheran
-		societal_value:spiritualist_vs_humanist > 25
-	}
-	country_scale = {
-		value = societal_value:spiritualist_vs_humanist
-		divide = 5
-		max = 20
-	}
-	value = 1
-}
+# Commented 2026-11-13: since 1.4.8 the engine adds up to +6 zeal target from each calling's preferred
+# humanist_focus (define RELIGIOUS_ORDER_SOCIETAL_VALUE_ZEAL_MAX = 6), so with this block humanism counted
+# twice (+26 at full humanist vs Catholic +6 at full spiritualist).
+#zeal_humanist_host = {
+#	# Religion is checked on the host country, not with order_trigger: an order_trigger makes the engine ignore country_scale (tested in-game).
+#	# Holdings are removed when the owner's religion differs from the order's, so a lutheran host means a lutheran order.
+#	country_trigger = {
+#		religion = religion:lutheran
+#		societal_value:spiritualist_vs_humanist > 25
+#	}
+#	country_scale = {
+#		value = societal_value:spiritualist_vs_humanist
+#		divide = 5
+#		max = 20
+#	}
+#	value = 1
+#}
 
 zeal_tolerant_host = {
 	country_trigger = {

@@ -21,5 +21,7 @@ lutheran_balance_can_found_luther_rose_trigger = {
 	at_war = no
 	has_regent = no
 	ruler ?= { is_adult = yes }
-	has_chivalric_order = no
+	# Off (2026-11-13): like vanilla flavor_hun.410, a country that already has an order may found it and replace
+	# its order (lutheran_balance.1.a shows the replace tooltip; AI holders decline and pass the offer on)
+#	has_chivalric_order = no
 }
