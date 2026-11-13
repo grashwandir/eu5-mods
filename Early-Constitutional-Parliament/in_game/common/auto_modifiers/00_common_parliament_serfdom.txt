@@ -11,6 +11,7 @@
 		value = 50
 		subtract = societal_value:serfdom_vs_free_subjects
 		multiply = 0.01
+		max = 1	# full at -50 and below (was x1.5 at -100)
 	}
 
 	global_estate_target_satisfaction = large_permanent_target_satisfaction_penalty
