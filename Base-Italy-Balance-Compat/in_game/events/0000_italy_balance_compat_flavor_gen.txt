@@ -1,10 +1,107 @@
-﻿# Overrides of vanilla in_game/events/DHE/flavor_GEN.txt (1.4.x) events .3 .25 .26 .37.
+﻿# Overrides of vanilla in_game/events/DHE/flavor_GEN.txt (1.4.x) events .1 .3 .25 .26 .37.
 # Method: wiki Event_modding - copy the events into a file loaded earlier; the first
 # definition of an event id wins. error.log then shows one harmless
 # "Duplicated event ID" line per event; its New Location must be this file.
 # Re-check these copies against vanilla after each game update.
 
 namespace = flavor_gen
+
+#Founding of the Merchant Republic
+flavor_gen.1 = {
+	hide_portraits = yes
+	type = country_event
+	title = flavor_gen.1.title
+	desc = flavor_gen.1.desc
+	outcome = neutral
+	
+	fire_only_once = yes
+	dynamic_historical_event = {
+		tag = GEN
+		from = 1339.1.1
+		to = 1363.3.14
+		monthly_chance = 25	#We want this to happen almost guaranteed
+	}
+	
+	trigger = {
+		has_reform = government_reform:diarchy_republic
+	}
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	immediate = {
+		event_illustration_estate_effect = { foreground = estate_type:burghers_estate background = estate_type:burghers_estate }
+		if = {
+			limit = {
+				exists = character:gen_simone_boccanegra
+				character:gen_simone_boccanegra = {
+					owner = root
+					is_alive = yes
+				}
+			}
+			character:gen_simone_boccanegra = { save_scope_as = target_character }
+		}
+		else = {
+			create_character = {
+				estate = estate_type:burghers_estate
+				adm = { 50 70 }
+				dip = { 50 70 }
+				mil = { 50 70 }
+				birth_location = location:genoa
+				culture = root.culture
+				religion = root.religion
+				save_scope_as = target_character
+			}
+		}
+	}
+
+	option = {
+		name = flavor_gen.1.a
+		historical_option = yes
+		add_government_power = government_power_mild_bonus
+		remove_current_major_government_reform = yes
+		# Base-Italy-Balance-Compat: the Italian Merchant Republic when its potential is met
+		if = {
+			limit = {
+				capital.region = region:italy_region
+				OR = {
+					court_language = language:north_italian_language
+					court_language = language:south_italian_language
+				}
+			}
+			add_reform = government_reform:italian_merchant_republic
+			change_heir_selection = heir_selection:council_selective
+		}
+		else = {
+			add_reform = government_reform:merchant_republic
+			change_heir_selection = heir_selection:doge_election
+		}
+		set_new_ruler = scope:target_character
+		ai_chance = {
+			factor = 95
+		}
+	}
+	option = {
+		name = flavor_gen.1.b
+		add_government_power = government_power_mild_penalty
+		ai_chance = {
+			factor = 5
+		}
+		if = {
+			limit = {
+				character:gen_simone_boccanegra ?= {
+					OR = {
+						owner != root
+						is_alive = no
+					}
+				}
+			}
+			kill_character_silently = scope:target_character
+		}
+	}
+}
 
 flavor_gen.3 = {
 	type = country_event

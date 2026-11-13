@@ -1,0 +1,44 @@
+﻿# Vanilla in_game/common/building_types/foreign_buildings.txt (1.4.8) merchant_guild_chapel
+# with the merchant_republic check widened.
+
+REPLACE:merchant_guild_chapel = {
+	audio_tier = 1
+	is_foreign = yes
+	need_good_relation = yes
+	want_foreign_pop_created = no
+	pop_type = clergy
+
+	max_levels = 1
+	expensive = yes
+	category = colonial_category
+
+	employment_size = religious_building_employment
+	
+	pop_size_created = religious_building_employment
+
+	price = merchant_guild_chapel_price
+	
+	rural_settlement = setup_only
+	town = setup_only
+	city = yes
+	megalopolis = yes
+
+	country_potential = {
+		country_type = building
+		# Base-Italy-Balance-Compat: also accept italian_merchant_republic
+		OR = {
+			has_reform = government_reform:merchant_republic
+			has_reform = government_reform:italian_merchant_republic
+		}
+	}
+	
+	possible_production_methods = { merchant_guild_chapel_requirements }
+	construction_demand = merchant_guild_chapel_construction
+
+	
+	build_time = generic_town_build_time
+	
+	modifier = { local_max_literacy = 2 }
+
+	capital_country_modifier = { monthly_religious_influence = 0.2 }
+}
