@@ -11,7 +11,7 @@
 		local_food_capacity_modifier = 0.5	#WAD, decision by johan
 		
 		# local_migration_attraction = -0.25
-		local_migration_attraction = -0.1
+		local_migration_attraction = -0.15
 		local_migration_speed_modifier = -0.25
 	}
 
