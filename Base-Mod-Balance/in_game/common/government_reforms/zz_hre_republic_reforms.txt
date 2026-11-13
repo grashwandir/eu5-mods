@@ -3,6 +3,7 @@
 # The engine re-checks allow once a month per country and removes the reform when it fails
 
 bench_of_cities_reform = {
+	icon = landgraviate	# republic counterpart of vanilla landgraviate
 	age = age_1_traditions
 	government = republic
 	potential = {
@@ -24,6 +25,7 @@ bench_of_cities_reform = {
 }
 
 landfriede_guardian_reform = {
+	icon = margraviate	# republic counterpart of vanilla margraviate
 	age = age_1_traditions
 	government = republic
 	potential = {

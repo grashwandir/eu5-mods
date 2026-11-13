@@ -49,7 +49,7 @@ REPLACE:sponsor_a_cathedral_decision = {
 					}
 					
 					#### CHANGES ####
-					political_influence >= 60
+					political_influence >= 80
 				}
 				add = 50
 			}

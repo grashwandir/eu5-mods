@@ -19,16 +19,17 @@
 
 		peasants_estate_target_satisfaction = large_permanent_target_satisfaction
 
+		# global_pop_demand = 0.2
+		global_pop_demand = 0.1
+
 		peasants_estate_levy_size = -0.25
 		global_peasant_enfranchisment = 0.33
 		
 		control_importance_modifier = -0.05
 		court_language_is_common_language_importance_modifier = 0.75
 		
-		global_pop_demand = 0.2
-		
 		# addition
 		global_monthly_prosperity = 0.001
-		global_production_efficiency = 0.025
+		global_production_efficiency = 0.01
 	}
 }

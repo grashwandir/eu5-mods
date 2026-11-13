@@ -1,0 +1,15 @@
+﻿# REPLACE of vanilla main_menu/common/static_modifiers/difficulty.txt (1.4.8).
+# eu5.exe builds these names itself (difficulty_ai_%s, %s_aggression), so extra game-rule
+# levels never get their modifier: only the vanilla keys can be retuned.
+# Normal = former BMB "Medium Aggression" level: vanilla Normal + aggressiveness 0.5, carefulness -0.15.
+
+REPLACE:normal_aggression = {
+	game_data = {
+		category = country
+	}
+	
+	ai_months_between_wars = 24
+	
+	aggressiveness_modifier = 0.5
+	carefulness_modifier = -0.15
+}

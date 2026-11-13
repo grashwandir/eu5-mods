@@ -1,0 +1,28 @@
+﻿# REPLACE of vanilla main_menu/common/static_modifiers/difficulty.txt (1.4.8).
+# eu5.exe builds these names itself (difficulty_ai_%s, %s_aggression), so extra game-rule
+# levels never get their modifier: only the vanilla keys can be retuned.
+# Hard = former BMB "Medium" level: vanilla Hard with discipline 0.05 (vanilla 0.1).
+
+REPLACE:difficulty_ai_hard = {
+	game_data = {
+		category = country
+	}
+	
+	## MILITARY
+	discipline = 0.05
+	naval_damage_done = 0.1
+	naval_damage_taken = -0.1
+	
+	## ECONOMY
+	tax_income_efficiency = large_tax_income_efficiency_bonus
+	selling_efficiency = medium_selling_efficiency_bonus
+	
+	## SOCIAL
+	research_speed_modifier = 0.1
+	global_estate_target_satisfaction = 0.1
+	global_estate_satisfaction_recovery = 0.002
+	
+	
+	global_population_growth = 0.0005
+	global_pop_food_consumption = -0.1
+}

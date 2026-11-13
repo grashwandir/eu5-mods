@@ -19,7 +19,7 @@
 		global_clergy_estate_power = 0.5
 		
 		clergy_estate_max_tax = -0.1
-#		monthly_political_influence_gain_modifier = -0.05
+		monthly_political_influence_gain_modifier = -0.1
 		
 		stability_investment = 0.02
 #		stability_decay = -0.00025
