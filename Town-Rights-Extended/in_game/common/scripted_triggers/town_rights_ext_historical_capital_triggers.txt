@@ -1,0 +1,37 @@
+﻿# Location scope. True when this location is a historical capital (not the current capital)
+# and its owner's capital_possible_town_rights equals the level (level 4 = 4 or more).
+
+town_rights_ext_historical_capital_level_1_trigger = {
+	is_historical_capital = yes
+	is_capital = no
+	owner = {
+		modifier:capital_possible_town_rights >= 1
+		modifier:capital_possible_town_rights < 2
+	}
+}
+
+town_rights_ext_historical_capital_level_2_trigger = {
+	is_historical_capital = yes
+	is_capital = no
+	owner = {
+		modifier:capital_possible_town_rights >= 2
+		modifier:capital_possible_town_rights < 3
+	}
+}
+
+town_rights_ext_historical_capital_level_3_trigger = {
+	is_historical_capital = yes
+	is_capital = no
+	owner = {
+		modifier:capital_possible_town_rights >= 3
+		modifier:capital_possible_town_rights < 4
+	}
+}
+
+town_rights_ext_historical_capital_level_4_trigger = {
+	is_historical_capital = yes
+	is_capital = no
+	owner = {
+		modifier:capital_possible_town_rights >= 4
+	}
+}

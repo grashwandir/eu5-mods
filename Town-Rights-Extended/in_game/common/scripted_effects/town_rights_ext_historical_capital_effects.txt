@@ -1,0 +1,76 @@
+﻿# Country scope. Syncs the town_rights_ext_historical_capital_N modifiers on owned locations:
+# the matching level is added first, then any stale level is removed, so the slot cap never dips mid-update.
+
+town_rights_ext_refresh_historical_capital_effect = {
+	every_owned_location = {
+		limit = {
+			OR = {
+				is_historical_capital = yes
+				has_location_modifier = town_rights_ext_historical_capital_1
+				has_location_modifier = town_rights_ext_historical_capital_2
+				has_location_modifier = town_rights_ext_historical_capital_3
+				has_location_modifier = town_rights_ext_historical_capital_4
+			}
+		}
+
+		# Add the matching level
+		if = {
+			limit = {
+				town_rights_ext_historical_capital_level_1_trigger = yes
+				NOT = { has_location_modifier = town_rights_ext_historical_capital_1 }
+			}
+			add_location_modifier = { modifier = town_rights_ext_historical_capital_1 years = -1 }
+		}
+		if = {
+			limit = {
+				town_rights_ext_historical_capital_level_2_trigger = yes
+				NOT = { has_location_modifier = town_rights_ext_historical_capital_2 }
+			}
+			add_location_modifier = { modifier = town_rights_ext_historical_capital_2 years = -1 }
+		}
+		if = {
+			limit = {
+				town_rights_ext_historical_capital_level_3_trigger = yes
+				NOT = { has_location_modifier = town_rights_ext_historical_capital_3 }
+			}
+			add_location_modifier = { modifier = town_rights_ext_historical_capital_3 years = -1 }
+		}
+		if = {
+			limit = {
+				town_rights_ext_historical_capital_level_4_trigger = yes
+				NOT = { has_location_modifier = town_rights_ext_historical_capital_4 }
+			}
+			add_location_modifier = { modifier = town_rights_ext_historical_capital_4 years = -1 }
+		}
+
+		# Remove stale levels
+		if = {
+			limit = {
+				has_location_modifier = town_rights_ext_historical_capital_1
+				NOT = { town_rights_ext_historical_capital_level_1_trigger = yes }
+			}
+			remove_location_modifier = town_rights_ext_historical_capital_1
+		}
+		if = {
+			limit = {
+				has_location_modifier = town_rights_ext_historical_capital_2
+				NOT = { town_rights_ext_historical_capital_level_2_trigger = yes }
+			}
+			remove_location_modifier = town_rights_ext_historical_capital_2
+		}
+		if = {
+			limit = {
+				has_location_modifier = town_rights_ext_historical_capital_3
+				NOT = { town_rights_ext_historical_capital_level_3_trigger = yes }
+			}
+			remove_location_modifier = town_rights_ext_historical_capital_3
+		}
+		if = {
+			limit = {
+				has_location_modifier = town_rights_ext_historical_capital_4
+				NOT = { town_rights_ext_historical_capital_level_4_trigger = yes }
+			}
+			remove_location_modifier = town_rights_ext_historical_capital_4
+		}
+	}
+}

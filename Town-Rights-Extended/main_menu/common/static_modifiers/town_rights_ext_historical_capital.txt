@@ -1,0 +1,31 @@
+﻿# Historical capital share of the capital town-right slots.
+# The engine applies capital_possible_town_rights (country, +1 per town_rights_*_advance) to the capital only.
+# One level per value; the scripted effect keeps exactly one of these on each historical capital.
+
+town_rights_ext_historical_capital_1 = {
+	game_data = {
+		category = location
+	}
+	local_possible_town_rights = 1
+}
+
+town_rights_ext_historical_capital_2 = {
+	game_data = {
+		category = location
+	}
+	local_possible_town_rights = 2
+}
+
+town_rights_ext_historical_capital_3 = {
+	game_data = {
+		category = location
+	}
+	local_possible_town_rights = 3
+}
+
+town_rights_ext_historical_capital_4 = {
+	game_data = {
+		category = location
+	}
+	local_possible_town_rights = 4
+}

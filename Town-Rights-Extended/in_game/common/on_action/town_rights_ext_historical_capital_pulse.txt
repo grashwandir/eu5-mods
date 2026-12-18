@@ -1,0 +1,16 @@
+﻿# Historical capitals get the same extra town-right slots as the capital.
+# Yearly sync catches advances, conquests and status loss; on_capital_moved reacts at once.
+
+yearly_country_pulse = {
+	on_actions = { town_rights_ext_historical_capital_pulse }
+}
+
+on_capital_moved = {
+	on_actions = { town_rights_ext_historical_capital_pulse }
+}
+
+town_rights_ext_historical_capital_pulse = {
+	effect = {
+		town_rights_ext_refresh_historical_capital_effect = yes
+	}
+}
