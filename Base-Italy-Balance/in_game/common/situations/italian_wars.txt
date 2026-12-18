@@ -7,7 +7,7 @@
 		current_year > 1440
 
 		OR = {
-			current_year > 1450
+			current_year > 1455
 			any_great_power = {
 				any_enemy_war_leader = { capital.region = region:italy_region }
 			}
@@ -18,7 +18,7 @@
 		name = "italian_wars_italian_league_triumph"
 		desc = "italian_wars_italian_league_triumph_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 40 }
+			situation:italian_wars = { years_since_situation_start > 30 }
 			has_italian_league_won_the_italian_wars = yes
 		}
 		immediate = {
@@ -41,7 +41,7 @@
 		name = "italian_wars_foreign_league_triumph"
 		desc = "italian_wars_foreign_league_triumph_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 40 }
+			situation:italian_wars = { years_since_situation_start > 30 }
 			has_foreign_league_won_the_italian_wars = yes
 		}
 		immediate = {
@@ -68,7 +68,7 @@
 		name = "italian_wars_exhausted_peninsula"
 		desc = "italian_wars_exhausted_peninsula_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 40 }
+			situation:italian_wars = { years_since_situation_start > 30 }
 		}
 		immediate = {
 			#Stalemate
@@ -419,8 +419,8 @@
 		
 		#### CHANGES ####
 		iw_increase_tension_effect = { 
-			value = iw_tension_gain_low
-		#	value = 4
+		#	value = iw_tension_gain_low
+			value = 4
 		}
 		#################
 		

@@ -300,10 +300,10 @@
 				################## CHANGES !!!! ##############
 				change_variable = {
 					name = guelphs_progress
-					# add = local_var:guelphs_total_tax
 					add = {
 						value = local_var:guelphs_total_tax
 						multiply = 2.0
+#						multiply = 0.75
 					}
 				}
 				change_variable = {
@@ -311,6 +311,7 @@
 					add = {
 						value = local_var:guelphs_total_tax
 						multiply = 2.0
+#						multiply = 0.75
 					}
 				}
 				##############################################
