@@ -9,7 +9,7 @@ Every feature of the 9 mods used by the Base-Playset and Netherland playsets, wi
 
 Paths are relative to `in_game/common/` unless they start with `in_game/`, `main_menu/` or `loading_screen/`. A file marked * is shared by several features.
 
-On the `rebuild` branch, every listed file starts with an extra `.disabled` extension. To enable a feature, remove that extension from all of its files, test, tick the box and commit. The `master` branch and the `pre-1.4.10-rebuild` tag keep the full mods.
+On the `rebuild` branch, every listed file starts with an extra `.disabled` extension. Mods with nothing enabled are in `_disabled/`: move the mod's folder back next to this file first. To enable a feature, remove that extension from all of its files, test, tick the box and commit. The `master` branch and the `pre-1.4.10-rebuild` tag keep the full mods.
 
 ## Base-Mod-Balance
 
