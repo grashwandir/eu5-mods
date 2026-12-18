@@ -41,7 +41,8 @@ state_ministry_bureaucracy = {
 				desc = "[bureaucracy_maintenance|e]"
 			}
 		}
-		global_crown_estate_power = 0.075
+#		global_crown_estate_power = 0.075
+		global_estate_target_satisfaction = 0.0125
 		monthly_towards_centralization = societal_value_minor_monthly_move
 	}
 
