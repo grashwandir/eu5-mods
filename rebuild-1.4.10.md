@@ -1,0 +1,382 @@
+# Rebuild list for EU5 1.4.10
+
+Every feature of the 9 mods used by the Base-Playset and Netherland playsets, with the files it needs: 106 features in 194 files. Compared with the installed 1.4.10 files on 2026-12-19. Nothing was tested in-game.
+
+- **No label:** still changes something in 1.4.10, and the copied vanilla code is up to date.
+- **[UPDATE]:** the copied vanilla code is outdated. Fix it before enabling.
+- **[CHECK]:** partly covered by vanilla, or part of it may not work as intended.
+- **[DROP]:** does nothing.
+
+Paths are relative to `in_game/common/` unless they start with `in_game/`, `main_menu/` or `loading_screen/`. A file marked * is shared by several features.
+
+On the `rebuild` branch, every listed file starts with an extra `.disabled` extension. To enable a feature, remove that extension from all of its files, test, tick the box and commit. The `master` branch and the `pre-1.4.10-rebuild` tag keep the full mods.
+
+## Base-Mod-Balance
+
+- [ ] **Republican Privileges from the Emperor**
+  - `country_interactions/zz_hre_republic_privileges.txt`
+  - `government_reforms/zz_hre_republic_reforms.txt`
+  - `main_menu/gui/messagetypes/base_mod_balance_messagetypes.txt`
+- [ ] **Great Republican Assembly**
+  - `building_types/zz_great_republican_assembly.txt`
+  - `advances/01_plutocracy_ext.txt`
+- [ ] **Levy Law for republics**
+  - `laws/01_medieval_levy_law.txt`
+- [ ] **Sergeantry for republics**
+  - `building_types/01_sergeantry_ext.txt`
+- [ ] **Political influence from government power**
+  - `auto_modifiers/devotion_ext.txt`
+  - `auto_modifiers/legitimacy_ext.txt`
+  - `auto_modifiers/republican_tradition_ext.txt`
+- [ ] **Civil Service reform and Grain House**
+  - `government_reforms/02_civil_service_reform.txt`
+  - `building_types/01_grain_house_ext.txt`
+- [ ] **Regulate Trade Routes policy**
+  - `laws/01_maritime_law.txt`
+- [ ] **No Colonial Policy**
+  - `laws/01_common_colonial_policy.txt`
+- [ ] **Foreign Cultural Law pushes to Humanist**
+  - `laws/01_foreign_cultural_law.txt`
+- [ ] **Precious Metal Distribution: stronger drift**
+  - `laws/01_precious_metal_distribution_law.txt`
+- [ ] **Force Slave Conversion without restriction**
+  - `laws/00_slave_conversion_law.txt`
+- [ ] **Mandatory Training and Primacy of Nobility**
+  - `estate_privileges/00_primacy_of_nobility.txt`
+- [ ] **Natural Philosophy privilege**
+  - `estate_privileges/01_clergy_scientific_privilege.txt`
+- [ ] **Trained Militias privilege**
+  - `estate_privileges/00_peasants_estate_allowed_weapons.txt`
+- [ ] **Peasant privileges push to Traditional Economy**
+  - `estate_privileges/00_peasants_estate_changes.txt`
+- [ ] **Clergy gives religious influence**
+  - `estates/00_clergy_satisfaction_ext.txt`
+- [ ] **Production Quota Bureaus earlier**
+  - `government_reforms/01_production_quota_bureaus.txt`
+- [ ] **Exchange of Ideas pushes to Humanist**
+  - `government_reforms/01_exchange_of_ideas.txt`
+- [ ] **Statute of Monopolies pushes to Mercantilism**
+  - `government_reforms/01_statute_of_monopolies.txt`
+- [ ] **Fueling Economies pushes to Capital Economy**
+  - `government_reforms/01_capitalistic_cities.txt`
+- [ ] **Capital Economy balance**
+  - `societal_values/01_capital_economy_vs_traditional_economy_balance.txt`
+- [ ] **Free Subjects balance**
+  - `societal_values/01_serfdom_vs_free_subject_balance.txt`
+- [ ] **Slower drift to Quantity from soldiers**
+  - `auto_modifiers/soldier_percentage_in_country_ext.txt`
+- [ ] **Stronger drift to Quality from army experience**
+  - `main_menu/common/static_modifiers/army_experience_ext.txt`
+- [ ] **Slower drift to Free Trade from merchants**
+  - `main_menu/common/static_modifiers/num_of_foreign_markets_with_merchants_ext.txt`
+- [ ] **Drift to Defensive above the fort limit** **[CHECK]**
+  - Vanilla already does this, scaled by how far you are over the limit (`over_fort_limit`). Yours adds a flat push on top.
+  - `auto_modifiers/fort_limit_ext.txt`
+- [ ] **Town Smelter**
+  - `building_types/02_town_smelters.txt`
+  - `advances/01_local_smelter_advance_ext.txt`
+- [ ] **Metalworking industry**
+  - `industry_types/zz_metal_industry_ext.txt`
+- [ ] **Port Authority harbour suitability**
+  - `building_types/01_port_authority_ext.txt`
+- [ ] **Trading Hub assimilation**
+  - `building_types/01_trading_hub_ext.txt`
+- [ ] **Fortress Church for Italian cultures**
+  - `advances/00_fortress_church_advance_ext.txt`
+- [ ] **Sponsor a Cathedral until the Reformation**
+  - `decisions/00_sponsor_cathedral_decision.txt`
+- [ ] **More population growth from stored food**
+  - `loading_screen/common/defines/base_mod_balance_defines.txt`
+- [ ] **More disease resistance from Alchemy and Anatomy**
+  - `advances/00_disease_resistance.txt`
+- [ ] **Measles**
+  - `diseases/00_measles_ext.txt`
+- [ ] **March changes** **[UPDATE]**
+  - 1.4.10 fixed marches not joining their overlord's defensive wars. Your older copy brings the bug back. Copy the new `join_defensive_wars_always` block from vanilla `march.txt`.
+  - `subject_types/00_march_ext.txt`
+- [ ] **Vassal acceptance**
+  - `subject_types/00_vassal_ext.txt`
+- [ ] **State bank loyalty**
+  - `auto_modifiers/state_bank_connectivity_ext.txt`
+- [ ] **Hegemons less disliked**
+  - `biases/00_opinion_hegemon_ext.txt`
+- [ ] **Hard and Very Hard AI values**
+  - `main_menu/common/static_modifiers/difficulty_ai_hard_ext.txt`
+  - `main_menu/common/static_modifiers/difficulty_ai_very_hard_ext.txt`
+- [ ] **AI difficulty game rule** **[CHECK]**
+  - Its only change points Hard at the Very Hard modifier. The game seems to pick the modifier from the level name, so this probably does nothing. If it does work, Hard equals Very Hard.
+  - `main_menu/common/game_rules/game_rules_ext_hard.txt` (was `game_rules_ext.txt`; that name is taken by your older parked draft)
+- [ ] **Normal AI aggression**
+  - `main_menu/common/static_modifiers/normal_aggression_ext.txt`
+
+## Age-Focus-Shared
+
+- [ ] **Administrative advances for all**
+  - `advances/choices_adm_ext.txt`
+- [ ] **Diplomatic advances for all**
+  - `advances/choices_dip_ext.txt`
+- [ ] **Military advances for all**
+  - `advances/choices_mil_ext.txt`
+
+## Base-Italy-Balance
+
+- [ ] **Padua: advances and both capital buildings** **[CHECK]**
+  - Works, except `unlock_policy = multi_lingual_court` in The University of Padua, which probably does nothing (the same line had no effect for the Netherland Federation). Remove that line.
+  - `advances/00_country_PAD_ext.txt`
+  - `building_types/10_italy_loggia_del_consiglio.txt`
+  - `building_types/10_italy_palazzo_del_bo.txt`
+- [ ] **Padua: event chain**
+  - `in_game/events/DHE/italy_balance_flavor_pad.txt`
+  - `main_menu/common/static_modifiers/italy_balance_country_modifiers.txt`
+- [ ] **Padua: Magistrato alla Sanità**
+  - `government_reforms/01_ven_magistrato_alla_sanita_ext.txt`
+- [ ] **Florence: The Question of Pistoia**
+  - `in_game/events/DHE/italy_balance_flavor_flo.txt`
+- [ ] **Tuscany: advances**
+  - `advances/01_country_TUS_ext.txt`
+- [ ] **Tuscany: Fortification Management**
+  - `estate_privileges/02_noble_fortification_management.txt`
+- [ ] **Sardinia-Piedmont: easier to form**
+  - `formable_countries/00_SAR_piedmont_f_ext.txt`
+- [ ] **Sardinia-Piedmont: advances**
+  - `advances/zz_country_SRP_ext.txt`
+- [ ] **Sardinia-Piedmont: Great Council of Justice**
+  - `government_reforms/02_great_council_of_justice_ext.txt`
+- [ ] **Italy: easier to form**
+  - `formable_countries/00_ITA_f_ext.txt`
+- [ ] **Italy: advances and bureaucracy slot**
+  - `advances/04_country_ITA_ext.txt`
+  - `auto_modifiers/rome_ext.txt`
+- [ ] **Emilian advances**
+  - `advances/00_culture_emilian_ext.txt`
+- [ ] **Italian Merchant Republic and Council Selective**
+  - `government_reforms/02_italian_merchant_republic_ext.txt`
+  - `heir_selections/republic_heir_council_selective.txt`
+  - `government_types/republic_gov_type_ext.txt`
+  - `scripted_triggers/country_is_merchant_republic_ext.txt`
+- [ ] **Dynastic Signoria easier to leave**
+  - `government_reforms/01_dynastic_signoria_reform.txt`
+- [ ] **Toll castles**
+  - `advances/zz_italian_toll_advances_ext.txt`
+  - `building_types/10_italian_toll_castle.txt`
+- [ ] **Mining City**
+  - `advances/zz_region_italy_ext.txt`
+  - `town_rights/10_italy_mining_city.txt`
+- [ ] **Studium Theologiae**
+  - `town_rights/10_italy_studium_theologiae.txt`
+  - `estate_privileges/02_clergy_humanist_learning.txt`
+  - `main_menu/common/modifier_icons/99_italy_balance_modifier_icons.txt`
+  - `main_menu/common/modifier_type_definitions/99_italy_balance_modifier_types.txt`
+- [ ] **Borgo Franco Rights**
+  - `town_rights/10_borgo_franco_town_rights_ext.txt`
+- [ ] **Guelphs and Ghibellines**
+  - `situations/guelphs_and_ghibellines.txt`
+- [ ] **Italian Wars**
+  - `situations/italian_wars.txt`
+  - `scripted_triggers/italian_wars_triggers_ext.txt`
+  - `in_game/events/0000_italy_balance_italian_wars.txt`
+  - `main_menu/localization/english/replace/italy_balance_italian_wars_l_english.yml`
+
+## Base-Italy-Balance-Compat
+
+- [ ] **Merchant Guild Chapel**
+  - Needs: Italian Merchant Republic and Council Selective (Base-Italy-Balance)
+  - `building_types/italy_balance_compat_merchant_guild_chapel.txt`
+- [ ] **Italian Merchants' Privileges** **[UPDATE]**
+  - Vanilla now requires the Fate of the Phoenix DLC here and your copy does not. No effect while that DLC is enabled, so low priority.
+  - Needs: Italian Merchant Republic and Council Selective (Base-Italy-Balance)
+  - `generic_actions/italy_balance_compat_latin_merchants.txt`
+- [ ] **Fondaco Rights**
+  - Needs: Italian Merchant Republic and Council Selective (Base-Italy-Balance)
+  - `scripted_relations/italy_balance_compat_fondaco_rights.txt`
+- [ ] **Genoa events**
+  - Needs: Italian Merchant Republic and Council Selective (Base-Italy-Balance)
+  - `in_game/events/0000_italy_balance_compat_flavor_gen.txt`
+- [ ] **Unpopularity amongst the Elite event**
+  - Needs: Italian Merchant Republic and Council Selective (Base-Italy-Balance)
+  - `in_game/events/0000_italy_balance_compat_republics.txt`
+
+## Early-Constitutional-Parliament
+
+- [ ] **Common Parliament**
+  - `parliament_types/00_common_parliament.txt`
+  - `advances/00_building_unlocks_ext.txt`
+  - `main_menu/common/modifier_icons/00_modifier_icons_common_parliament.txt`
+  - `main_menu/common/modifier_type_definitions/00_modifier_types_common_parliament.txt`
+  - `parliament_issues/00_clergy_estate_parliament_issues_ext.txt`
+  - `parliament_issues/00_crown_estate_parliament_issues_ext.txt`
+  - `parliament_issues/00_nobles_estate_parliament_issues_ext.txt`
+  - `estate_privileges/00_peasants_estate_ext.txt`
+- [ ] **Disenfranchised Commons penalty and event**
+  - Needs: Common Parliament
+  - `scripted_triggers/00_common_parliament_triggers.txt`
+  - `auto_modifiers/00_common_parliament_serfdom.txt`
+  - `on_action/zz_common_parliament_pulse.txt`
+  - `in_game/events/government/common_parliament_events.txt`
+- [ ] **National Assemblies accepts it**
+  - Needs: Common Parliament
+  - `government_reforms/00_common_ext.txt`
+- [ ] **Local names and titles**
+  - Needs: Common Parliament
+  - `customizable_localization/00_character_title_ext.txt`
+  - `customizable_localization/00_parliaments_ext.txt`
+
+## Bureaucracies-Extended
+
+- [ ] **Rural Councils**
+  - `bureaucracies/rural_councils_bureaucracy_ext.txt`
+  - `main_menu/common/modifier_icons/99_modifier_icons_ext.txt` *
+  - `main_menu/common/modifier_type_definitions/02_generic_bureaucracies_ext.txt` *
+- [ ] **State Ministry**
+  - `bureaucracies/state_ministry_bureaucracy_ext.txt`
+  - `main_menu/common/modifier_icons/99_modifier_icons_ext.txt` *
+  - `main_menu/common/modifier_type_definitions/02_generic_bureaucracies_ext.txt` *
+
+## Town-Rights-Extended
+
+- [ ] **Town rights in historical capitals**
+  - `on_action/town_rights_ext_historical_capital_pulse.txt`
+  - `scripted_effects/town_rights_ext_historical_capital_effects.txt`
+  - `scripted_triggers/town_rights_ext_historical_capital_triggers.txt`
+  - `main_menu/common/static_modifiers/town_rights_ext_historical_capital.txt`
+- [ ] **Granary Town**
+  - `town_rights/00_granary_town_ext.txt`
+
+## Lutheran-Balance
+
+- [ ] **Catholic advances for Protestants**
+  - `advances/religion_catholic_ext.txt` *
+- [ ] **Inquisition Law for Protestants**
+  - `laws/00_inquisition_law_ext.txt`
+  - `advances/religion_catholic_ext.txt` *
+- [ ] **Holy sites, aspect slots and discipline**
+  - `religions/christian_lutheran_ext.txt`
+  - `holy_site_types/00_lutheran_holy_site_type_ext.txt`
+  - `generic_actions/lutheran_balance_holy_site_actions.txt`
+  - `generic_actions/general_religion_ext.txt`
+  - `generic_action_ai_lists/lutheran_balance_religion_list.txt`
+  - `scripted_triggers/lutheran_balance_holy_site_triggers.txt`
+  - `script_values/lutheran_aspect_slots_ext.txt`
+  - `on_action/lutheran_aspect_slots_ext.txt`
+  - `auto_modifiers/protestant_capital_holy_site.txt`
+  - `main_menu/common/modifier_icons/lutheran_modifier_icons_ext.txt`
+  - `main_menu/common/modifier_type_definitions/lutheran_modifier_types_ext.txt`
+  - `main_menu/gui/messagetypes/lutheran_balance_messagetypes.txt` *
+- [ ] **Religious orders** **[CHECK]**
+  - 1.4.8 made an order's preferred societal values really affect zeal. Your Preachers and Scholars prefer Traditionalist, while `zeal_innovative_host` rewards Innovative, so they pull in opposite directions (up to +15 zeal for Innovative, up to 6 for a preferred value).
+  - `religious_order_types/00_protestant_mendicant_order.txt`
+  - `religious_order_types/00_protestant_monastic_order.txt`
+  - `religious_order_callings/00_protestant_mendicant_callings_ext.txt`
+  - `religious_order_callings/00_protestant_monastic_callings_ext.txt`
+  - `religious_order_zeal_modifiers/00_protestant_zeal_ext.txt`
+  - `decisions/lutheran_balance_religious_order_decisions.txt`
+  - `in_game/events/lutheran_balance_religious_orders.txt`
+  - `scripted_effects/lutheran_balance_religious_order_effects.txt`
+  - `scripted_triggers/lutheran_balance_religious_order_triggers.txt`
+  - `generic_actions/00_protestant_mendicant_actions.txt`
+  - `generic_actions/00_protestant_monastic_actions.txt`
+  - `generic_action_ai_lists/lutheran_balance_religious_orders_list.txt`
+  - `script_values/religious_order_values_ext.txt`
+  - `main_menu/gui/messagetypes/lutheran_balance_messagetypes.txt` *
+- [ ] **Order of the Luther Rose**
+  - `chivalric_orders/lutheran_ext.txt`
+  - `on_action/lutheran_balance_luther_rose_ext.txt`
+  - `script_values/lutheran_balance_luther_rose_values.txt`
+  - `scripted_triggers/lutheran_balance_luther_rose_triggers.txt`
+  - `in_game/events/lutheran_balance_luther_rose.txt`
+- [ ] **Godly Household**
+  - `religious_aspects/protestant_ext.txt`
+- [ ] **Cardinals lose office after conversion** **[CHECK]**
+  - 1.4.10 fixed cardinals who convert to a Protestant faith themselves. Yours also covers cardinals who stay Catholic when the country converts. Test without it first.
+  - `on_action/lutheran_religion_changed_ext.txt`
+
+## Netherland-Steroid
+
+- [ ] **Netherland Federation**
+  - `formable_countries/02_NEF_formable.txt`
+  - `advances/zz_country_nef_ext.txt` *
+  - `in_game/events/netherland_steroid_flavor_nef.txt`
+  - `main_menu/common/coat_of_arms/coat_of_arms/99_netherland_steroid_coa.txt`
+  - `main_menu/common/named_colors/99_netherland_steroid_colors.txt` *
+  - `on_action/netherland_federation_ext.txt`
+  - `script_values/netherland_federation_values.txt`
+  - `scripted_triggers/netherland_federation_triggers.txt`
+  - `biases/netherland_federation_opinions.txt`
+  - `main_menu/common/static_modifiers/netherland_federation_modifiers.txt`
+- [ ] **Language of Pleading for the Federation**
+  - Needs: Netherland Federation
+  - `laws/language_of_pleading_ext.txt`
+  - `advances/zz_country_nef_ext.txt` *
+- [ ] **Netherlands as the final step and its law**
+  - `formable_countries/03_NED_formable.txt`
+  - `laws/united_netherland_laws.txt`
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Unification casus belli and Frisian war**
+  - `casus_belli/cb_unite_netherland.txt` *
+  - `wargoals/wg_unite_netherland.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+  - `in_game/events/flavor_hol_override.txt`
+- [ ] **Glory to Holland event**
+  - `in_game/events/netherland_steroid_flavor_hol.txt`
+  - `main_menu/common/static_modifiers/netherland_country_modifiers.txt`
+  - `casus_belli/cb_unite_netherland.txt` *
+  - `wargoals/wg_unite_netherland.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Holland: advances and Theatrum Anatomicum**
+  - `advances/zz_country_hol_ext.txt` *
+  - `building_types/10_ned_medical_school.txt`
+  - `main_menu/common/modifier_icons/99_ned_balance_modifier_icons.txt` *
+  - `main_menu/common/modifier_type_definitions/99_netherland_modifier_types.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Netherlands: advances and Grand Council Hall**
+  - `advances/zz_country_ned_ext.txt`
+  - `building_types/10_ned_grand_council_hall.txt`
+- [ ] **Netherlandish culture: advances**
+  - `advances/zz_culture_netherlands_ext.txt` *
+  - `main_menu/common/modifier_icons/99_ned_balance_modifier_icons.txt` *
+  - `main_menu/common/modifier_type_definitions/99_netherland_modifier_types.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Frontier City, Granary Town, Fortress Town**
+  - Needs: Holland: advances and Theatrum Anatomicum
+  - `town_rights/10_ned_frontier_city.txt`
+  - `advances/zz_country_hol_ext.txt` *
+  - `main_menu/common/named_colors/99_netherland_steroid_colors.txt` *
+  - `main_menu/common/modifier_icons/99_ned_balance_modifier_icons.txt` *
+  - `main_menu/common/modifier_type_definitions/99_netherland_modifier_types.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Studium Theologiae**
+  - `town_rights/10_ned_studium_theologiae.txt`
+  - `advances/zz_culture_netherlands_ext.txt` *
+  - `main_menu/common/modifier_icons/99_ned_balance_modifier_icons.txt` *
+  - `main_menu/common/modifier_type_definitions/99_netherland_modifier_types.txt` *
+  - `scripted_triggers/is_in_low_countries_triggers.txt` *
+- [ ] **Dutch Republic and Council Selection**
+  - Needs: Netherland Federation (or remove the `NEF` line)
+  - `government_reforms/dutch_republic_reform_ext.txt`
+  - `heir_selections/republic_heir_council_selective.txt`
+  - `scripted_triggers/country_is_merchant_republic_ext.txt`
+- [ ] **Dutch Parliament**
+  - `parliament_types/dutch_parliament_ext.txt`
+- [ ] **Joyous Entry for the Netherlands**
+  - `government_reforms/joyous_entry_reform_ext.txt`
+- [ ] **Seven Provinces pushes to Centralization**
+  - `government_reforms/seven_province_ext.txt`
+- [ ] **Dutch Military Industry**
+  - `government_reforms/zz_ned_military_industry_ext.txt`
+  - `government_reforms/ned_shipbuilding_industry_ext.txt`
+- [ ] **Fortress Country**
+  - Needs: Netherland Federation (or remove the `NEF` line)
+  - `government_reforms/zz_common_defensive_ext.txt`
+- [ ] **Trading Law**
+  - `laws/zz_netherlandish_trading_law.txt`
+- [ ] **Promote Religious Scholars**
+  - `estate_privileges/promote_religious_scholars.txt`
+- [ ] **Fortification Management**
+  - Needs: Netherland Federation
+  - `estate_privileges/noble_fortification_management.txt`
+- [ ] **Glorious Revolution as a republic**
+  - `casus_belli/claim_throne_ext.txt`
+  - `on_action/glorious_revolution_republic_ext.txt`
+- [ ] **Polders building** **[DROP]**
+  - The whole file is commented out. The Polders advance change is in the culture advances.
+  - `building_types/zz_ned_polders.txt`
