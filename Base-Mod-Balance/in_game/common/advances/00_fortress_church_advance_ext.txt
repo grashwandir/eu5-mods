@@ -1,0 +1,22 @@
+﻿REPLACE:fortress_church_advance = {
+	age = age_1_traditions
+	potential = {
+		OR = {
+			AND = {
+				modifier:can_have_monasteries = yes
+				OR =  {
+					culture = { has_culture_group = culture_group:german_group }
+					culture = { has_culture_group = culture_group:french_group }
+					culture = { has_culture_group = culture_group:hungarian_group }
+					culture = { has_culture_group = culture_group:british_group }
+					culture = { has_culture_group = culture_group:iberian_group }
+					culture = { has_culture_group = culture_group:italian_group }
+				}
+			}
+			has_reform = government_reform:shield_of_the_faith_reform
+		}
+	}
+	requires = castle_advance
+	unlock_building = fortress_church
+	allow_children = no
+}
