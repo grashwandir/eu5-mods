@@ -4,7 +4,7 @@
 		value = percentage_pop_type_in_country:soldiers
 		
 		# multiply = 20
-		multiply = 2
+		multiply = 10
 		
 		max = 1
 	}
