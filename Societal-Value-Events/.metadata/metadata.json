@@ -1,0 +1,10 @@
+﻿{
+	"name":	"Societal Value Events",
+	"id":	"grashwandir.societal_value_events",
+	"version":	"0.1",
+	"supported_game_version":	"1.4.*",
+	"short_description":	"Human players get a yearly chance at a valid societal value event, instead of the vanilla 3-sample draw that makes them fire about once per 60+ years.",
+	"tags":	["Gameplay", "Fixes"],
+	"relationships":	[],
+	"game_custom_data":	{}
+}
