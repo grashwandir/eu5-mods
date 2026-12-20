@@ -6,7 +6,6 @@
 		capital ?= {
 			region ?= region:italy_region
 		}
-		modifier:allow_italy_studium_theologiae_town_rights = yes
 	}
 	
 	allow = {
@@ -20,6 +19,17 @@
 			}
 			NOT = { has_town_rights = town_rights_type:studium_privileges }
 		}
+		# max 3 per country, the target itself is not counted
+		custom_tooltip = {
+			text = italy_studium_theologiae_limit_tt
+			NOT = {
+				any_locations_with_town_rights_in_country = {
+					count >= 3
+					has_town_rights = town_rights_type:italy_studium_theologiae
+					NOT = { this = scope:target }
+				}
+			}
+		}
 	}
 
 	country_modifier = {
@@ -29,21 +39,19 @@
 	location_modifier = {
 		## BONUS
 
-		local_monthly_literacy = 0.01
+		local_monthly_literacy = 0.025
 		local_pop_promotion_speed_modifier = 0.1
-		local_institution_growth_modifier = 0.2
+		local_institution_growth_modifier = 0.1
 		
-#		local_pop_conversion_speed_modifier = 0.1
+		local_pop_conversion_speed_modifier = 0.1
 		
 		## MALUS
 
-		local_clergy_estate_power = 0.5
-		local_burghers_estate_power = -0.25
-		local_nobles_estate_power = -0.25
-#		local_crown_estate_power = -0.20
+		local_clergy_estate_power = 0.25
+		local_crown_estate_power = -0.25
 		
 #		local_clergy_desired_pop = 0.2
-		local_clergy_desired_pop_scaled = 0.025
+		local_clergy_desired_pop_scaled = 0.005
 	}
 
 	color = hsv { 0.60 0.31 0.87 }

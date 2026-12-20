@@ -20,12 +20,11 @@ A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont,
 
 - **The Question of Pistoia (new event):** gives Florence cores on Pistoia, plus gold, stability and political influence.
 - **Better Tuscan advances:** an earlier government reform slot, more republican tradition and a small boost to production.
-- **Fortification Management (new Noble privilege):** fewer forts, but stronger and cheaper ones.
 
 ### Sardinia-Piedmont and Italy
 
 - **Easier to form:** Sardinia-Piedmont needs 65% of its territory instead of 85%, and Liguria now counts towards it. Italy needs 60% instead of 75%.
-- **Sardinia-Piedmont:** six unique advances, one per age, and a new reform, the Great Council of Justice. If you formed it as Piedmont, you keep Piedmont's own version of the first advance.
+- **Sardinia-Piedmont:** six unique advances, one per age, adapted from those of the Two Sicilies, and a new reform, the Great Council of Justice.
 - **Italy:** two extra bureaucracy slots, better reach from the capital and more tolerance for its own faith.
 
 ### All of Italy
@@ -35,8 +34,8 @@ A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont,
 - **Dynastic Signoria** is easier to leave: the Crown needs more than 25% estate power instead of more than 50%.
 - **Toll castles:** Italian cultures can build River and Mountain Toll Castles from the Renaissance.
 - **New town rights**
-  - **Mining City:** +100% maximum size for a mine or quarry, but expanding it takes longer. For Italian cultures.
-  - **Studium Theologiae:** a clergy-run school of theology for cities. Unlocked by a new Clergy privilege, Christian Humanist Learning, for humanist countries.
+  - **Mining City:** +100% maximum size for a mine or quarry, but expanding mines takes longer and costs a little more. For Italian cultures, from the Age of Discovery.
+  - **Studium Theologiae:** a clergy-run school of theology, for up to three cities. A gentler alternative to Studium Privileges that does not hurt production. For countries with their capital in Italy.
 - **Borgo Franco Rights:** now improve production and market access instead of hurting production, at the cost of slower assimilation and slightly lower legislative efficiency.
 - **Emilian cultures:** share the Birthplace of the Renaissance advance, earn more from overland trade and inflict hostile attrition.
 

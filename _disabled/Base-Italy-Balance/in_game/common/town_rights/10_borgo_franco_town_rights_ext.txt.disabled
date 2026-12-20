@@ -3,14 +3,10 @@
 	kept_at_conquest = no
 	
 	location_modifier = {
-		local_trades_per_burgher = 0.25
-		local_peasant_enfranchisment = 0.05
-		local_market_access = 0.05
-#		local_merchant_capacity_modifier = 0.25
+		local_migration_attraction = 0.2
+		local_production_efficiency = small_production_efficiency_bonus
 
 		local_pop_assimilation_speed_modifier = -0.5
-#		local_production_efficiency = town_right_efficiency_penalty
-		local_production_efficiency = small_production_efficiency_bonus
 	}
 	
 	country_modifier = {

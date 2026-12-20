@@ -1,5 +1,5 @@
 ﻿italy_mining_city_advance = {
-	age = age_2_renaissance
+	age = age_3_discovery
 	icon = efficient_mining
 
 	potential = {
@@ -10,5 +10,5 @@
 	# global_copper_output_modifier = 0.05
 	unlock_town_rights = italy_mining_city
 
-	requires = rgo_size_advance_renaissance
+	requires = rgo_size_advance_discovery
 }

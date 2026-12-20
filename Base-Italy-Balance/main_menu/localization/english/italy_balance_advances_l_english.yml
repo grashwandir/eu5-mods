@@ -7,6 +7,8 @@
  italy_mining_city_advance_desc: "$italy_mining_city_desc$"
 
  # Sardinia-Piedmont (SRP), adapted from the vanilla PIE and TWS advances
+ srp_unified_legal_code: "$tws_unified_legal_code$"
+ srp_unified_legal_code_desc: "$tws_unified_legal_code_desc$"
  srp_ordinanza_piedmontese: "$pie_ordinanza_piedmontese$"
  srp_ordinanza_piedmontese_desc: "$pie_ordinanza_piedmontese_desc$"
  srp_ensure_loyal_families: "Loyalty of the Great Families"

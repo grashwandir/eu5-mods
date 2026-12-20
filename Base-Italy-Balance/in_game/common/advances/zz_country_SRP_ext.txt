@@ -1,34 +1,35 @@
-﻿#srp_unified_legal_code = {
-#	age = age_1_traditions
-#	icon = scholasticism
-#
-#	potential = {
-#		has_or_had_tag = SRP
-#	}
-#
-#	stability_cost_efficiency = 0.2
-#	
-#	# Added
-#	global_max_bureaucracy_slots = 1
-#
-#	requires = library_advance
-#}
-
-srp_ordinanza_piedmontese = {
+﻿srp_unified_legal_code = {
 	age = age_1_traditions
-	icon = pie_ordinanza_piedmontese
+	icon = scholasticism
 
 	potential = {
 		has_or_had_tag = SRP
-		# A former PIE keeps the identical vanilla pie_ordinanza_piedmontese
-		NOT = { has_or_had_tag = PIE }
 	}
 
-	discipline = 0.05
-	land_morale_modifier = 0.05
+	stability_cost_efficiency = 0.2
 
-	requires = feudalism_advance
+	# Added
+	global_max_bureaucracy_slots = 1
+
+	requires = library_advance
 }
+
+# Not a TWS advance, replaced by srp_unified_legal_code
+#srp_ordinanza_piedmontese = {
+#	age = age_1_traditions
+#	icon = pie_ordinanza_piedmontese
+#
+#	potential = {
+#		has_or_had_tag = SRP
+#		# A former PIE keeps the identical vanilla pie_ordinanza_piedmontese
+#		NOT = { has_or_had_tag = PIE }
+#	}
+#
+#	discipline = 0.05
+#	land_morale_modifier = 0.05
+#
+#	requires = feudalism_advance
+#}
 
 srp_ensure_loyal_families = {
 	age = age_2_renaissance

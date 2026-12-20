@@ -1,0 +1,84 @@
+﻿italy_mining_city = {
+	
+	kept_at_conquest = no
+	
+	potential = {
+		culture = {
+			has_culture_group = culture_group:italian_group
+		}
+	}
+
+	location_modifier = {
+		local_max_rgo_size_modifier = 1.0
+		local_migration_attraction = 0.1
+		local_peasant_enfranchisment = -0.2
+		
+		local_nobles_estate_power =  0.5
+		local_rgo_build_time = 0.5
+	}
+
+	country_modifier = {
+		expand_rgo_mining_cost_modifier = 1.0
+	}
+
+	allow = {
+		scope:target = {
+			NOT = { has_town_rights = town_rights_type:mining_charter }
+			OR = {
+				raw_material = goods:iron
+				raw_material = goods:copper
+				raw_material = goods:lead
+				raw_material = goods:tin
+				raw_material = goods:alum
+				raw_material = goods:marble
+				raw_material = goods:mercury
+				raw_material = goods:coal
+				raw_material = goods:stone
+				raw_material = goods:saltpeter
+
+				raw_material = goods:silver
+				raw_material = goods:goods_gold
+				raw_material = goods:gems
+			}
+			OR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+			}
+		}
+	}
+
+	color = rgb { 0.15 0.15 0.15 }	# goods_iron (0.2) darkened
+}
+
+REPLACE:mining_charter = {
+	location_modifier = {
+		local_max_rgo_size_modifier = 0.35
+		local_peasant_enfranchisment = -0.1
+		local_production_efficiency = town_right_efficiency_penalty
+		local_raw_material_output = 0.1
+	}
+
+	allow = {
+		scope:target = {
+			custom_tooltip = {
+				text = mining_charter_rgo_tt
+				OR = {
+					is_mining_rgo = yes
+					AND = {
+						is_port = no
+						raw_material = goods:salt
+					}
+				}
+			}
+			NOR = {
+				has_town_rights = town_rights_type:scandinavian_bergslag_privileges
+				has_town_rights = town_rights_type:upper_bergregal
+				has_town_rights = town_rights_type:lower_bergregal
+				has_town_rights = town_rights_type:novo_brdo_charter
+				has_town_rights = town_rights_type:italy_mining_city
+			}
+		}
+	}
+
+	color = hsv { 0.35 0.30 0.45 }
+}
