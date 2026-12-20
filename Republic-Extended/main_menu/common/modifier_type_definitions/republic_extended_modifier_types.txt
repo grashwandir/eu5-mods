@@ -1,0 +1,7 @@
+﻿# Granted by advance plutocracy, read by script value republican_assembly_max_level
+republican_assembly_cap_level = {
+	decimals = 0
+	game_data = {
+		category = country
+	}
+}

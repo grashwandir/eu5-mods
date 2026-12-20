@@ -1,0 +1,32 @@
+﻿great_merchant_republic = {
+	major = yes
+	unique = yes
+	government = republic
+	icon = merchant_republic
+	
+	allow = {
+		country_rank_level >= 3 # kingdom or higher
+	}
+	
+	on_activate = {
+		change_heir_selection = heir_selection:council_selective
+	}
+
+	country_modifier = {
+		global_merchant_capacity_modifier = 0.50
+		trade_income = 0.20
+		global_foreign_build_buildings_efficiency = 1.0
+
+		merchant_maintenance_efficiency = 0.50
+		global_integration_speed_modifier = -0.25
+		court_language_is_market_language_importance_modifier = 15
+		max_trade_subventions = 0.15
+		
+		#Added
+		annexation_speed_modifier = -0.20
+		government_reform_slots = 1
+		monthly_towards_plutocracy = societal_value_monthly_move
+	}
+
+	years = 2
+}

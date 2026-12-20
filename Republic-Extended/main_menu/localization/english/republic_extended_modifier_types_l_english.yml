@@ -1,0 +1,3 @@
+﻿l_english:
+ MODIFIER_TYPE_NAME_republican_assembly_cap_level: "Republican Assembly Max Level"
+ MODIFIER_TYPE_DESC_republican_assembly_cap_level: "This modifies how many levels the [ShowBuildingTypeName('republican_assembly')] can have."

@@ -1,0 +1,10 @@
+﻿{
+	"name":	"Republic Extended",
+	"id":	"grashwandir.republic_extended",
+	"version":	"0.1",
+	"supported_game_version":	"1.4.*",
+	"short_description":	"Extended content for republics.",
+	"tags":	["Gameplay", "Government and Estates"],
+	"relationships":	[],
+	"game_custom_data":	{}
+}

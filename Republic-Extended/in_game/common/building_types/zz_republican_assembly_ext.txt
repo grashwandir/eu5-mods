@@ -1,0 +1,56 @@
+﻿REPLACE:republican_assembly = {
+	audio_tier = 3
+	is_foreign = no
+	pop_type = nobles
+	max_levels = republican_assembly_max_level # changed from 1
+	
+	category = government_category
+	
+	employment_size = large_noble_employment
+	
+	town = yes
+	city = yes
+	megalopolis = yes
+	
+	expensive = yes
+	build_time = large_capital_build_time
+	
+	location_potential = {
+		counts_as_capital = yes
+	}
+
+	allow = {
+		is_capital = yes
+		country_has_no_other_copy_of_building = { type = republican_assembly }
+	}
+
+	country_potential = {
+		government_type ?= government_type:republic
+	}
+	
+	capital_modifier = {
+	}
+	
+	remove_if = {
+		OR = {
+			is_no_longer_capital = yes
+			location.owner ?= { government_type != government_type:republic }
+		}
+	}
+
+	
+	capital_country_modifier = {
+		monthly_republican_tradition = 0.1
+		country_cabinet_efficiency = 0.05
+	}
+	
+	
+	
+	
+	# Defined by vanilla in capital_buildings.txt; redefining it here logs a duplicate name error
+	possible_production_methods = { republican_assembly_maintenance }
+
+	graphical_tags = { palace }
+
+	construction_demand = early_capital_building_construction
+}

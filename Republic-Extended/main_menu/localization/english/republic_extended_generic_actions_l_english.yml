@@ -1,0 +1,2 @@
+﻿l_english:
+ republic_extended_latin_merchants_privileges_tooltip: "Any [country|e] in [ShowRegionName('italy_region')] with the [ShowGovernmentReformName('merchant_republic')] or the [ShowGovernmentReformName('great_merchant_republic')] is neither subject nor our rival"

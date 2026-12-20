@@ -1,0 +1,5 @@
+﻿INJECT:city_guard = {
+	capital_modifier = {
+		local_crown_estate_power = 0.15
+	}
+}

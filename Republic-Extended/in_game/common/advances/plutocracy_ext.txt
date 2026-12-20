@@ -1,0 +1,3 @@
+﻿INJECT:plutocracy = {
+	republican_assembly_cap_level = 1
+}
