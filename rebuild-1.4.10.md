@@ -17,9 +17,13 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `country_interactions/zz_hre_republic_privileges.txt`
   - `government_reforms/zz_hre_republic_reforms.txt`
   - `main_menu/gui/messagetypes/base_mod_balance_messagetypes.txt`
-- [ ] **Great Republican Assembly**
-  - `building_types/zz_great_republican_assembly.txt`
-  - `advances/01_plutocracy_ext.txt`
+- [ ] **Republican Assembly level 2** (replaces the Great Republican Assembly; moved to Republic-Extended, already enabled there, to test in-game)
+  - `building_types/zz_republican_assembly_ext.txt`
+  - `script_values/republican_assembly_values_ext.txt`
+  - `advances/plutocracy_ext.txt`
+  - `main_menu/common/modifier_type_definitions/republic_extended_modifier_types.txt`
+  - `main_menu/common/modifier_icons/republic_extended_modifier_icons.txt`
+  - `main_menu/localization/english/republic_extended_modifier_types_l_english.yml`
 - [ ] **Levy Law for republics**
   - `laws/01_medieval_levy_law.txt`
 - [ ] **Sergeantry for republics**
@@ -83,8 +87,9 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `building_types/01_trading_hub_ext.txt`
 - [ ] **Fortress Church for Italian cultures**
   - `advances/00_fortress_church_advance_ext.txt`
-- [ ] **Sponsor a Cathedral until the Reformation**
+- [ ] **Sponsor a Cathedral until the Reformation, 5-year cooldown** (already enabled, to test in-game)
   - `decisions/00_sponsor_cathedral_decision.txt`
+  - `main_menu/localization/english/base_mod_balance_decisions_l_english.yml`
 - [ ] **More population growth from stored food**
   - `loading_screen/common/defines/base_mod_balance_defines.txt`
 - [ ] **More disease resistance from Alchemy and Anatomy**
@@ -138,7 +143,7 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `estate_privileges/02_noble_fortification_management.txt`
 - [ ] **Sardinia-Piedmont: easier to form**
   - `formable_countries/00_SAR_piedmont_f_ext.txt`
-- [ ] **Sardinia-Piedmont: advances**
+- [ ] **Sardinia-Piedmont: advances** (already enabled, to test in-game)
   - `advances/zz_country_SRP_ext.txt`
 - [ ] **Sardinia-Piedmont: Great Council of Justice**
   - `government_reforms/02_great_council_of_justice_ext.txt`
