@@ -27,9 +27,9 @@
 	}
 
 	force_slave_conversion = {
-#		allow = {
-#			NOT = { has_policy = heir_any_religion }
-#		}
+		allow = {
+			NOT = { has_policy = heir_any_religion }
+		}
 		country_modifier = {
 			allow_slave_conversion = yes
 			unemployed_slave_promotion = 0.001

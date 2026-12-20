@@ -6,7 +6,6 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 
 ### Republics and the Holy Roman Empire
 
-- **Great Republican Assembly (new building):** an upgrade to the Republican Assembly for your capital, with more republican tradition and +10% cabinet efficiency. Unlocked by The Power of Coin.
 - **Republican Privileges (new diplomatic actions):** a republic can request privileges from the Emperor for gold, or the Emperor can grant them. They give one of two reforms:
   - **Bench of Cities:** a vote in imperial elections, better diplomatic reputation and an extra reform slot.
   - **Guardian of the Landfriede:** cheaper armies, strong protection against being made a subject and an extra reform slot. The Emperor must have the Landfriede available.
@@ -19,6 +18,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 - **New policies:** Regulate Trade Routes (Maritime Law) and No Colonial Policy (Colonial Policy).
 - **New privileges**
   - **Mandatory Training** (Nobles, republics only): an alternative to Primacy of Nobility that pushes towards Quality.
+  - **Fortification Management** (Nobles): an alternative to Fortification Licenses, with fewer but stronger and cheaper forts. For countries leaning towards Defensive, and only at peace.
   - **Natural Philosophy** (Clergy): favours stability and innovation.
   - **Trained Militias** (Peasants): an alternative to Common Militias with better levies rather than more of them.
 - **Changed reforms**
@@ -41,7 +41,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 - **Metalworking (new industry to promote):** covers tools, steel, weaponry, firearms and cannons.
 - **Port Authority** improves harbour suitability, and **Trading Hub** speeds up assimilation.
 - **Fortress Church** is also available to Italian cultures.
-- **Sponsor a Cathedral** can be used until the end of the Age of Reformation, instead of only during the Renaissance.
+- **Sponsor a Cathedral** can be used until the end of the Age of Reformation, instead of only during the Renaissance, and once every 5 years instead of once per ruler.
 - **Food reserves matter more:** stored food gives twice as much population growth.
 - **Disease:** Alchemy and Anatomy give more disease resistance (+5% each instead of +3%). Immunity to measles fades four times more slowly, and the disease needs a stronger foothold before it spreads.
 

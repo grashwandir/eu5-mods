@@ -1,0 +1,5 @@
+﻿INJECT:exchange_of_ideas = {
+	country_modifier = {
+		monthly_towards_humanist = societal_value_monthly_move
+	}
+}

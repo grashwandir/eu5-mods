@@ -21,7 +21,7 @@ REPLACE:sponsor_a_cathedral_decision = {
 		has_ruler = yes
 		has_advance = cathedral_advance
 		custom_tooltip = {
-			text = sponsor_a_cathedral_cooldown_tt
+			text = base_mod_balance_sponsor_a_cathedral_cooldown_tt
 			NOT = {
 				ruler = { has_variable = sponsor_a_cathedral_cooldown }
 			}
@@ -107,7 +107,12 @@ REPLACE:sponsor_a_cathedral_decision = {
 			}
 			hidden_effect = {
 				ruler = {
-					set_variable = sponsor_a_cathedral_cooldown
+					# changed from no expiry; stored on the ruler, so it also ends with their reign
+					set_variable = {
+						name = sponsor_a_cathedral_cooldown
+						value = yes
+						years = 5
+					}
 				}
 			}
 		}
