@@ -1,0 +1,10 @@
+﻿# Months free of the original outbreak before the Black Death situation removes the country's actions.
+# Only read by the on_monthly block of situations/black_death.txt, in country scope.
+# AI: 12, same as vanilla. Player: never reached, so actions stay until repealed or until the situation ends.
+REPLACE:BLACK_DEATH_ACTION_GRACE_MONTHS = {
+	value = 12
+	if = {
+		limit = { is_human = yes }
+		value = 100000
+	}
+}
