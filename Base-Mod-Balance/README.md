@@ -24,6 +24,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 - **Changed reforms**
   - Production Quota Bureaus arrives in the Age of Reformation, with a stronger push towards a Traditional Economy.
   - Exchange of Ideas, Statute of Monopolies and Fueling Economies now also push towards Humanist, Mercantilism and Capital Economy respectively.
+- **Language of Pleading:** the Formalized Relations advance (Age of Discovery) also unlocks this law, even when your court speaks your own language. Legalism is still required, and Multi-Lingual Court stays limited as in vanilla.
 - **Changed policies:** foreign culture and precious metal policies have a stronger effect on societal values, and Force Slave Conversion no longer conflicts with the Any Religion policy.
 - **Changed privileges:** Primacy of Nobility satisfies the Nobles more. No Labor on Sunday and Means of Production push harder towards a Traditional Economy.
 - **Clergy:** a satisfied or powerful Clergy generates more religious influence.
