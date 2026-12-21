@@ -1,6 +1,6 @@
 # Base Italy Balance
 
-A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont, the Emilian cultures and a united Italy, adds a new kind of merchant republic, and makes the peninsula's big situations move faster.
+A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont, the Emilian cultures and a united Italy, and makes the peninsula's big situations move faster.
 
 ## Features
 
@@ -29,8 +29,6 @@ A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont,
 
 ### All of Italy
 
-- **Italian Merchant Republic (new major reform):** a trade-focused republic for Italian-speaking courts in Italy, with big bonuses to merchants, trade income and foreign buildings, but slower integration and annexation.
-- **Council Selective succession:** comes with the Italian Merchant Republic. A council elects a young, capable ruler for life.
 - **Dynastic Signoria** is easier to leave: the Crown needs more than 25% estate power instead of more than 50%.
 - **Toll castles:** Italian cultures can build River and Mountain Toll Castles from the Renaissance.
 - **New town rights**
