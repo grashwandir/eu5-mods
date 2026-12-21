@@ -1,4 +1,7 @@
-﻿REPLACE:vassal = {
+﻿# Vassal: vanilla 1.4.10 copy with one change, in diplo_chance_accept_subject:
+# relative_tax_base = 15 -> up to +15 acceptance when our tax base is much larger than the
+# target's, down to -15 when the target's is much larger than ours.
+REPLACE:vassal = {
 	subject_pays = subject_pays_vassal
 	color = subject_vassal
 	level = 2
