@@ -3,8 +3,6 @@
  italian_orthodox_patriarchate_desc: "Though most of the peninsula looks to Rome, the old Greek-rite communities of southern Italy never forgot the liturgy of Constantinople. By founding a patriarchate of our own, we gather the $orthodox_ADJ$ faithful of Italy under one see, and keep its authority within our borders, free from the dictates of both Rome and Constantinople."
  reformation_of_the_italian_patriarchate: "Reformation of the Italian Patriarchate"
  reformation_of_the_italian_patriarchate_desc: "The learning of the $renaissance$ has reached our clergy. Scholars from the East bring Greek manuscripts and the writings of the Church Fathers, and our Patriarchate has used the moment to reform its seminaries, renew its liturgy and raise its voice among the $orthodox_ADJ$ churches. A reinvigorated Patriarchate gives us far greater weight in the affairs of our faith."
- italy_mining_city_advance: "$italy_mining_city$"
- italy_mining_city_advance_desc: "$italy_mining_city_desc$"
 
  # Sardinia-Piedmont (SRP), adapted from the vanilla PIE and TWS advances
  srp_unified_legal_code: "$tws_unified_legal_code$"

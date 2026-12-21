@@ -6,6 +6,12 @@
 		culture = {
 			has_culture_group = culture_group:italian_group
 		}
+		OR = {
+			current_age = age_3_discovery
+			current_age = age_4_reformation
+			current_age = age_5_absolutism
+			current_age = age_6_revolutions
+		}
 	}
 
 	location_modifier = {
