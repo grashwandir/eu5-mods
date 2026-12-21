@@ -1,0 +1,4 @@
+﻿l_english:
+ drilled_army_policy: "Drilled Army"
+ drilled_army_policy_desc: "Rather than filling our ranks with every able-bodied man, we keep fewer soldiers and drill them without rest: marching in step, firing by rank and holding the line under fire. Even the levies we raise are trained to stand their ground."
+ reformation_or_later_policy_why: "Only in [ShowAgeName('age_4_reformation')] or later"

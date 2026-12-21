@@ -39,6 +39,12 @@ A customisation mod for Italy. It strengthens Padua, Tuscany, Sardinia-Piedmont,
 - **Borgo Franco Rights:** now improve production and market access instead of hurting production, at the cost of slower assimilation and slightly lower legislative efficiency.
 - **Emilian cultures:** share the Birthplace of the Renaissance advance, earn more from overland trade and inflict hostile attrition.
 
+### All of Europe
+
+- **Recruitment Law:** from the Age of Reformation to the end of the game, any country with its capital in Europe can choose between two policies:
+  - **Early Standing Army:** +10% manpower and a small monthly push towards Quantity.
+  - **Drilled Army (new):** −10% manpower, +5% levy combat efficiency and a small monthly push towards Quality.
+
 ### Situations
 
 - **Guelphs and Ghibellines:** the Guelphs progress twice as fast.
