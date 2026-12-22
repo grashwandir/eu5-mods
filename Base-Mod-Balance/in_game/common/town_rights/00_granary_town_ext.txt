@@ -9,9 +9,12 @@
 	location_modifier = {
 		local_food_preservation_efficiency_modifier = 0.25
 		local_food_capacity_modifier = 0.5	#WAD, decision by johan
-		
+		# TODO: to be fixed
+		# local_pop_food_consumption = 0.05
+		local_monthly_food_modifier = -0.05
+
 		# local_migration_attraction = -0.25
-		local_migration_attraction = -0.15
+		local_migration_attraction = -0.1
 		local_migration_speed_modifier = -0.25
 	}
 
