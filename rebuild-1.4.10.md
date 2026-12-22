@@ -258,6 +258,7 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `religions/christian_lutheran_ext.txt`
   - `holy_site_types/00_lutheran_holy_site_type_ext.txt`
   - `generic_actions/lutheran_balance_holy_site_actions.txt`
+  - `on_action/lutheran_balance_holy_site_ext.txt`
   - `generic_actions/general_religion_ext.txt`
   - `generic_action_ai_lists/lutheran_balance_religion_list.txt`
   - `scripted_triggers/lutheran_balance_holy_site_triggers.txt`

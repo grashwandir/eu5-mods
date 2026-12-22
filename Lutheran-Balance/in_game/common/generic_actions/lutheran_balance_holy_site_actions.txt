@@ -125,7 +125,30 @@ proclaim_lutheran_holy_site = {
 		}
 	}
 
+	# Players first: no AI proclamation until 20 years after the first country turned Lutheran
+	# (on_action/lutheran_balance_holy_site_ext.txt), then only kingdoms and empires, preferring their capital
 	ai_will_do = {
-		value = 10
+		value = 0
+		if = {
+			limit = {
+				has_global_variable = lutheran_balance_lutheran_country_appeared
+				NOT = { has_global_variable = lutheran_balance_holy_site_ai_grace }
+				scope:actor = {
+					OR = {
+						country_rank_is_kingdom = yes
+						country_rank_is_empire = yes
+					}
+				}
+			}
+			add = 10
+			# A holy site in the capital also gives the bureaucracy slot (auto_modifiers/protestant_capital_holy_site.txt)
+			if = {
+				limit = {
+					exists = scope:target_location
+					scope:target_location = { is_capital = yes }
+				}
+				add = 5
+			}
+		}
 	}
 }

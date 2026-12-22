@@ -8,6 +8,7 @@ Makes Lutheranism a richer faith to play. Converting no longer costs you Catholi
 - **Stronger Lutheran faith:** +2.5% discipline.
 - **Lutheran holy sites**
   - Proclaim a city with a cathedral as a holy site for 250 religious influence. Each country can do so once, and the faith can have three in total.
+  - AI countries wait 20 years after the first country turns Lutheran, and then only kingdoms and empires proclaim one.
   - Owning a holy site gives religious influence and a fourth religious aspect slot.
   - If it is in your capital, you also get an extra bureaucracy slot.
 - **Lutheran religious orders**
