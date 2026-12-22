@@ -1,10 +1,12 @@
-﻿REPLACE:measles = { #https://en.wikipedia.org/wiki/Measles
+﻿# Vanilla measles (diseases/measles.txt, unchanged from 1.4.0 to 1.4.10) with two changes:
+# modified: monthly_resistance_reduction 0.002 -> 0.0005, so immunity lasts ~15 years as the vanilla comment intends
+# added: location_spread_threshold 0.15 (vanilla smallpox value), so thin outbreak edges stop creeping into neighbours
+REPLACE:measles = { #https://en.wikipedia.org/wiki/Measles
 
 	#script value for how likely the disease is to spawn per month (0..1)
 	monthly_spawn_chance = {
 		#Around 1 outbreaks around the world
 		value = 0.1
-#		value = 0.075
 	}
 
 	#effect to spawn the disease somewhere when we've decided it should spawn.
