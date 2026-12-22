@@ -181,6 +181,7 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `scripted_triggers/italian_wars_triggers_ext.txt`
   - `in_game/events/0000_italy_balance_italian_wars.txt`
   - `main_menu/localization/english/replace/italy_balance_italian_wars_l_english.yml`
+  - `main_menu/common/script_values/italy_balance_italian_wars_values.txt` (duration, `iw_duration_years`)
 
 ## Base-Italy-Balance-Compat
 

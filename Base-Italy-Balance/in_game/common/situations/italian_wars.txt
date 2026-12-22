@@ -1,6 +1,7 @@
 ﻿# Full copy of vanilla situations/italian_wars.txt (file unchanged from 1.4.0 to 1.4.10)
 # modified: can start after 1415 (vanilla 1450), and without an Italian war after 1420 (vanilla 1495)
 # modified: a league wins with 179 Italian locations (vanilla 200), see scripted_triggers/italian_wars_triggers_ext.txt
+# modified: ends after iw_duration_years years (vanilla 50), see main_menu/common/script_values/italy_balance_italian_wars_values.txt
 italian_wars = {
 	monthly_spawn_chance = monthly_spawn_chance_unique
 	hint_tag = hint_italian_wars
@@ -21,7 +22,7 @@ italian_wars = {
 		name = "italian_wars_italian_league_triumph"
 		desc = "italian_wars_italian_league_triumph_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 50 }
+			situation:italian_wars = { years_since_situation_start > iw_duration_years }
 			has_italian_league_won_the_italian_wars = yes
 		}
 		immediate = {
@@ -44,7 +45,7 @@ italian_wars = {
 		name = "italian_wars_foreign_league_triumph"
 		desc = "italian_wars_foreign_league_triumph_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 50 }
+			situation:italian_wars = { years_since_situation_start > iw_duration_years }
 			has_foreign_league_won_the_italian_wars = yes
 		}
 		immediate = {
@@ -71,7 +72,7 @@ italian_wars = {
 		name = "italian_wars_exhausted_peninsula"
 		desc = "italian_wars_exhausted_peninsula_desc"
 		trigger = {
-			situation:italian_wars = { years_since_situation_start > 50 }
+			situation:italian_wars = { years_since_situation_start > iw_duration_years }
 		}
 		immediate = {
 			#Stalemate

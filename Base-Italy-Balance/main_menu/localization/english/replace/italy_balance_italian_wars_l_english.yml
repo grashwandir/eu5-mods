@@ -1,4 +1,5 @@
 ﻿l_english:
+ iw_50_years_have_passed: "The [situation|e] has been active for at least #Y 30#! years."
  any_foreign_league_has_at_least_200_locations_in_italy: "Any #italic Foreign League#! [international_organization|e] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"
  any_italian_league_has_at_least_200_locations_in_italy: "Any #italic Italian League#! [international_organization|e] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"
  foreign_league_balkan_200_tt: "The [GetUniqueInternationalOrganization('foreign_league_balkan').GetName] owns at least #Y 179#! [locations|e] in [ShowRegionName('italy_region')]"

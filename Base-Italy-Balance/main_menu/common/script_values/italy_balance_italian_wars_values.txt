@@ -1,0 +1,4 @@
+﻿# Italian Wars duration in years (vanilla 50), used by the 3 outcome triggers in situations/italian_wars.txt
+# When changing it, also update iw_50_years_have_passed in
+# main_menu/localization/english/replace/italy_balance_italian_wars_l_english.yml and the README
+iw_duration_years = 30
