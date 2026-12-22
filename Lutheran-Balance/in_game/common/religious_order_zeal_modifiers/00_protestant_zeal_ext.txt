@@ -101,11 +101,12 @@
 #				Lutheran Changes
 ##############################################################################
 
+# Catholic orders only. The religion is checked on the host country, not with order_trigger: no vanilla zeal modifier
+# mixes order_trigger with country_trigger, and an order_trigger made the engine ignore country_scale (tested in-game).
+# Holdings are removed when the owner's religion differs from the order's, so a catholic host means a catholic order.
 REPLACE:zeal_worldly_host = {
-	order_trigger = {
-		religion = religion:catholic
-	}
 	country_trigger = {
+		religion = religion:catholic
 		societal_value:spiritualist_vs_humanist > 25
 	}
 	value = -6
