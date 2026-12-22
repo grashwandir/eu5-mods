@@ -2,11 +2,13 @@
 # the 4th only while the country holds a Lutheran holy site
 # (extra_religious_aspect_slot, from holy_site_types/00_lutheran_holy_site_type_ext.txt).
 # Read by REPLACE:add_religious_aspect / REPLACE:change_religious_aspect and on_action/lutheran_aspect_slots_ext.txt
+# The slot count is save state: a campaign started without this mod keeps 3, so nothing is subtracted there
 religious_aspect_slots = {
 	value = religion.max_religious_aspects
 	if = {
 		limit = {
 			religion = religion:lutheran
+			religion = { max_religious_aspects >= 4 }
 			NOT = { modifier:extra_religious_aspect_slot = yes }
 		}
 		subtract = 1
