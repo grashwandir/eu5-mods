@@ -1,4 +1,4 @@
-﻿#Order of the Luther Rose - founded by a lutheran ITA (lutheran_balance.1), offered to every known lutheran country (lutheran_balance.2)
+﻿#Order of the Luther Rose - founded by a lutheran kingdom or empire (lutheran_balance.1, rolled yearly), offered to every known lutheran country (lutheran_balance.2)
 order_of_the_luther_rose = {
 	potential = {
 		always = no

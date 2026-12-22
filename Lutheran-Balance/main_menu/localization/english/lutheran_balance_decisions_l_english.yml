@@ -9,4 +9,4 @@
  found_protestant_monastic_order_decision.desc: "Gather our [ShowReligionAdjective('lutheran')] brethren into a monastic order of our own, given over to prayer, learning and the working of the land. A [country|e] can only ever found one [religious_order|e]."
  found_protestant_monastic_order_decision.a: "Open the cloister to the brethren."
  found_protestant_monastic_order_decision_cap_tt: "Fewer than #Y 3#! [ShowReligionAdjective('lutheran')] $protestant_monastic_order_type$s exist"
- found_protestant_monastic_order_decision_location_tt: "Owns a [location|e] that is not the [capital|e], has a #Y [ShowReligionAdjective('lutheran')]#! majority and a #Y $monastery$#!, and is not already a [holding|e] of a [religious_order|e]"
+ found_protestant_monastic_order_decision_location_tt: "Owns a [location|e] that is not the [capital|e], has a #Y [ShowReligionAdjective('lutheran')]#! majority and a #Y $monastery$#! (or a #Y [ShowBuildingTypeName('cathedral')]#! for $protestant_cultivators_calling$), and is not already a [holding|e] of a [religious_order|e]"

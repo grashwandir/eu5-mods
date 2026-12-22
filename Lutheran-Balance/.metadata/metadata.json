@@ -3,7 +3,7 @@
 	"id":	"grashwandir.lutheran_balance",
 	"version":	"0.1",
 	"supported_game_version":	"1.4.*",
-	"short_description":	"Keep some of the christian advances from age of Traditions to Discovery, add religious order",
+	"short_description":	"Lutherans keep Catholic advances and get holy sites, religious orders, a chivalric order and a new aspect",
 	"tags":	["Advancements", "Balance", "Religion"],
 	"relationships":	[],
 	"game_custom_data":	{}
