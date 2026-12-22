@@ -8,7 +8,7 @@
 	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
-		dominant_religion = religion:lutheran
+		dominant_religion ?= religion:lutheran
 		has_building_with_at_least_one_level = monastery
 	}
 	location_modifier = {
@@ -55,7 +55,7 @@ protestant_scholars_calling = {
 	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
-		dominant_religion = religion:lutheran
+		dominant_religion ?= religion:lutheran
 		has_building_with_at_least_one_level = monastery
 		OR = {
 			has_building_with_at_least_one_level = library
@@ -132,7 +132,7 @@ protestant_cultivators_calling = {
 	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {
-		dominant_religion = religion:lutheran
+		dominant_religion ?= religion:lutheran
 		
 		OR = {
 			has_building_with_at_least_one_level = monastery

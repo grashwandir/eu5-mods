@@ -147,7 +147,7 @@ protestant_preach_a_mission = {
 	allow = {
 		scope:actor = {
 			any_owned_location = {
-				NOT = { dominant_religion = scope:actor.religion }
+				dominant_religion ?= { NOT = { this = scope:actor.religion } }
 			}
 		}
 	}
@@ -208,7 +208,7 @@ protestant_preach_a_mission = {
 		}
 		visible = {
 			owner ?= scope:actor
-			NOT = { dominant_religion = scope:actor.religion }
+			dominant_religion ?= { NOT = { this = scope:actor.religion } }
 		}
 	}
 
