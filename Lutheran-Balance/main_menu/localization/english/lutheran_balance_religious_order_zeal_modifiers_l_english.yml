@@ -1,7 +1,5 @@
 ﻿l_english:
  zeal_church_power_alignment: "Church Power"
- zeal_humanist_host: "$zeal_worldly_host$"
  zeal_tolerant_host: "Host Country's [heretic_tolerance|E]"
  zeal_tolerant_heathen_host: "Host Country's [heathenry_tolerance|E]"
  zeal_innovative_host: "Innovative Host Country"
- zeal_holding_prosperity_lutheran: "$zeal_holding_prosperity$"

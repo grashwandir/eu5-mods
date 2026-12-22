@@ -1,6 +1,4 @@
 ﻿l_english:
- the_lutheran_vatican: "$the_vatican$"
- the_lutheran_vatican_desc: "The basilica over the tomb of Saint Peter in [ShowLocationName('rome')] is the ancient heart of Western [ShowReligionGroupName('christian')]. Its rebuilding was paid for with the very indulgences that Martin Luther denounced in his Ninety-Five Theses, and a [ShowReligionAdjective('lutheran')] ruler who holds it claims the apostolic inheritance, freed from papal corruption."
  lutheran_see_1: "First Lutheran See"
  lutheran_see_1_desc: "Proclaimed by a [ShowReligionAdjective('lutheran')] ruler as the first see of the Reformation, this city keeps the pulpit where the Gospel is preached in the common tongue, free of the indulgence trade."
  lutheran_see_2: "Second Lutheran See"
