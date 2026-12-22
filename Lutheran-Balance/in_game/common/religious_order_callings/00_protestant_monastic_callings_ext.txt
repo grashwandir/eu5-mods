@@ -49,9 +49,9 @@ protestant_scholars_calling = {
 	valid_for_types = { protestant_monastic_order_type }
 	holding_goods_demand = scholars_holding_demand
 	#### CHANGES ####
-	# Lutheran orders favour humanism instead of spiritualism
+	# Lutheran orders favour humanism instead of spiritualism, and this one innovation instead of tradition (as zeal_innovative_host)
 	#preferred_societal_values = { spiritualist_focus traditionalist_focus }
-	preferred_societal_values = { humanist_focus traditionalist_focus }
+	preferred_societal_values = { humanist_focus innovative_focus }
 	#################
 	location_revenue_modifier = 1.0
 	location_trigger = {

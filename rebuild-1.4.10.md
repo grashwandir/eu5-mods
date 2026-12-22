@@ -267,8 +267,8 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `main_menu/common/modifier_icons/lutheran_modifier_icons_ext.txt`
   - `main_menu/common/modifier_type_definitions/lutheran_modifier_types_ext.txt`
   - `main_menu/gui/messagetypes/lutheran_balance_messagetypes.txt` *
-- [ ] **Religious orders** **[CHECK]**
-  - 1.4.8 made an order's preferred societal values really affect zeal. Your Preachers and Scholars prefer Traditionalist, while `zeal_innovative_host` rewards Innovative, so they pull in opposite directions (up to +15 zeal for Innovative, up to 6 for a preferred value).
+- [ ] **Religious orders**
+  - Preachers and Scholars now prefer Innovative instead of Traditionalist, so the 1.4.8 preferred-value zeal and `zeal_innovative_host` pull the same way.
   - `religious_order_types/00_protestant_mendicant_order.txt`
   - `religious_order_types/00_protestant_monastic_order.txt`
   - `religious_order_callings/00_protestant_mendicant_callings_ext.txt`

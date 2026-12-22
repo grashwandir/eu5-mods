@@ -2,9 +2,9 @@
 	valid_for_types = { protestant_mendicant_order_type }
 	holding_goods_demand = preachers_holding_demand
 	#### CHANGES ####
-	# Lutheran orders favour humanism instead of spiritualism
+	# Lutheran orders favour humanism instead of spiritualism, and this one innovation instead of tradition (as zeal_innovative_host)
 	#preferred_societal_values = { spiritualist_focus traditionalist_focus }
-	preferred_societal_values = { humanist_focus traditionalist_focus }
+	preferred_societal_values = { humanist_focus innovative_focus }
 	#################
 	location_revenue_modifier = 0.5
 	location_trigger = {
