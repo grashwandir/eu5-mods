@@ -218,9 +218,10 @@ zeal_church_power_alignment = {
 		religion = religion:lutheran
 		religious_influence_percentage > 0
 	}
+	# religious_influence_percentage is 0-1 (tested in-game): 0 to +25 zeal
 	country_scale = {
 		value = religious_influence_percentage
-		multiply = 50
+		multiply = 25
 	}
 	value = 1
 }
