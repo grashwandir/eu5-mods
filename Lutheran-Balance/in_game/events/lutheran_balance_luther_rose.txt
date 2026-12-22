@@ -17,10 +17,10 @@ lutheran_balance.1 = {
 	}
 	immediate = {
 		event_illustration_estate_effect = { foreground = estate_type:nobles_estate background = estate_type:nobles_estate }
-		# Pending offer: no other country is offered the order until this one answers
+		# Pending offer: no other country is offered the order until this one answers or stops existing
 		set_global_variable = {
 			name = lutheran_balance_luther_rose_offered
-			value = yes
+			value = root
 		}
 		save_scope_as = founder_of_order_of_the_luther_rose
 		ruler = { save_scope_as = ruler_scope }
@@ -44,6 +44,8 @@ lutheran_balance.1 = {
 		add_prestige = prestige_mild_bonus
 		custom_tooltip = lutheran_balance.1.a.tt
 		hidden_effect = {
+			remove_global_variable = lutheran_balance_luther_rose_offered
+			set_global_variable = lutheran_balance_luther_rose_founded
 			every_known_country = {
 				limit = {
 					this != root
