@@ -1,0 +1,23 @@
+﻿INJECT:rural_oligarchy_reform = {
+	country_modifier = {
+		monthly_towards_traditional_economy = societal_value_monthly_move
+		global_monthly_food_modifier = monthly_food_productivity_weak_bonus
+	}
+}
+
+#rural_oligarchy_reform = {
+#	age = age_1_traditions
+#
+#	societal_values = {
+#		plutocracy_focus
+#		traditional_economy_focus
+#	}
+#
+#	country_modifier = {
+#		global_burghers_rural_desired_pop = 0.004
+#		global_raw_material_output = 0.1
+#		global_rgo_build_time = -0.2
+#	}
+#
+#	years = 2
+#}
