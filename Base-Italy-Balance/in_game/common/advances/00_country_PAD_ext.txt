@@ -25,7 +25,6 @@ REPLACE:pad_the_bo = {
 	research_speed_modifier = 0.05
 
 	# added
-#	unlock_building = italy_loggia_del_consiglio
 	unlock_policy = multi_lingual_court
 
 	requires = renaissance_thought
@@ -44,6 +43,7 @@ REPLACE:pad_the_bo = {
 #
 #	requires = printing_press_advance
 #}
+
 INJECT:pad_medical_school = {
 	unlock_building = italy_palazzo_del_bo
 }
