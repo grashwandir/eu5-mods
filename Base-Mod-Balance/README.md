@@ -43,7 +43,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 - **Port Authority** improves harbour suitability, and **Trading Hub** speeds up assimilation.
 - **Fortress Church** is also available to Italian cultures.
 - **Sponsor a Cathedral** can be used until the end of the Age of Reformation, instead of only during the Renaissance, and once every 5 years instead of once per ruler.
-- **Food reserves matter more:** stored food gives twice as much population growth.
+- **Food matters more for growth:** stored food gives +0.075% population growth a year for each year of consumption in store, up to +0.3% at 4 years (vanilla: +0.05%, up to +0.1% at 2 years). A food surplus gives up to +0.2% instead of +0.15%.
 - **Disease:** Alchemy and Anatomy give more disease resistance (+5% each instead of +3%). Immunity to measles fades four times more slowly, and the disease needs a stronger foothold before it spreads.
 
 ### Diplomacy and AI

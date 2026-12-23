@@ -90,7 +90,7 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
 - [ ] **Sponsor a Cathedral until the Reformation, 5-year cooldown** (already enabled, to test in-game)
   - `decisions/00_sponsor_cathedral_decision.txt`
   - `main_menu/localization/english/base_mod_balance_decisions_l_english.yml`
-- [ ] **More population growth from stored food**
+- [ ] **More population growth from food surplus and stored food** (already enabled, to test in-game)
   - `loading_screen/common/defines/base_mod_balance_defines.txt`
 - [ ] **More disease resistance from Alchemy and Anatomy**
   - `advances/00_disease_resistance.txt`

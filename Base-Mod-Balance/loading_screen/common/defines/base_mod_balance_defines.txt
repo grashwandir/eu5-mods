@@ -1,0 +1,8 @@
+﻿NPop = {
+	FOOD_SURPLUS_POP_GROWTH = 0.002			# vanilla 0.0015 - pop growth per point of province food surplus
+	FOOD_STORAGE_POP_GROWTH = 0.003			# vanilla 0.001 - pop growth per point of province stored food
+}
+
+NEconomy = {
+	GROWTH_FROM_FOOD_MULTIPLIER_MAX = 4		# vanilla 2 (10 before 1.4) - stored food counts up to this many years of consumption
+}
