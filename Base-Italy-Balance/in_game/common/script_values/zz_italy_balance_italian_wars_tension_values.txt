@@ -1,0 +1,69 @@
+﻿# Italian Wars tension: next month's change, for the Tension tooltip (iw_tension_explain_tt)
+# Scope: situation:italian_wars (loc: GetSituationByKey('italian_wars').MakeScope.ScriptValue)
+# Mirrors the on_monthly block of situations/italian_wars.txt; battles, actions and peace deals are not included
+
+iw_tension_monthly_passive = {
+	value = iw_tension_gain_low
+}
+
+iw_tension_monthly_foreign_war = {
+	value = 0
+	if = {
+		limit = {
+			any_in_global_list = {
+				variable = iw_foreign_leagues_list
+				leader_country ?= { at_war = yes }
+			}
+		}
+		add = iw_tension_gain_low
+	}
+}
+
+iw_tension_monthly_italian_war = {
+	value = 0
+	if = {
+		limit = {
+			any_in_global_list = {
+				variable = iw_italian_leagues_list
+				leader_country ?= { at_war = yes }
+			}
+		}
+		add = iw_tension_gain_low
+	}
+}
+
+# Decay after tension reached 100: until 1 January of (that year + 10), or until tension is 0
+iw_tension_monthly_decay = {
+	value = 0
+	if = {
+		limit = {
+			has_variable = allow_call_members_offensive_wars_variable
+			current_year < {
+				value = var:allow_call_members_offensive_wars_variable
+				add = 10
+			}
+		}
+		add = iw_tension_loss_decay
+	}
+}
+
+# Calendar years until the decay window closes (0 when no decay is running)
+iw_tension_decay_years_left = {
+	value = 0
+	if = {
+		limit = {
+			has_variable = allow_call_members_offensive_wars_variable
+		}
+		add = var:allow_call_members_offensive_wars_variable
+		add = 10
+		subtract = current_year
+		min = 0
+	}
+}
+
+iw_tension_monthly_total = {
+	value = iw_tension_monthly_passive
+	add = iw_tension_monthly_foreign_war
+	add = iw_tension_monthly_italian_war
+	add = iw_tension_monthly_decay
+}
