@@ -25,6 +25,9 @@ mandatory_training = {
 	}
 }
 
+# Primacy of Nobility: vanilla 1.4.10 copy (block unchanged since 1.4.0) with two changes:
+# nobles target satisfaction small -> medium (0.025 -> 0.05),
+# and allow: cannot be held together with Mandatory Training.
 REPLACE:primacy_of_nobility = {
 	estate = nobles_estate
 	
