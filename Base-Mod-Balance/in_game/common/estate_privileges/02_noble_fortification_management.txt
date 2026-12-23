@@ -12,7 +12,15 @@ noble_fortification_management = {
 	allow = {
 		has_advance = castle_advance
 		societal_value:offensive_vs_defensive > 0
-		at_war = no
+		# peace is only needed to grant it: the engine re-checks allow monthly
+		# and removes the privilege when it fails, so a plain at_war = no
+		# revoked it at the start of every war
+		trigger_if = {
+			limit = {
+				NOT = { has_estate_privilege = estate_privilege:noble_fortification_management }
+			}
+			at_war = no
+		}
 		NOT = {	has_estate_privilege = estate_privilege:noble_fortification_licenses }
 	}
 
