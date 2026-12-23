@@ -1,0 +1,5 @@
+﻿INJECT:national_assemblies = {
+	country_modifier = {
+		global_estate_satisfaction_recovery = 0.001
+	}
+}
