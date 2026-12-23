@@ -42,4 +42,4 @@ A customisation mod for Italy. It strengthens Padua, Tuscany and Sardinia-Piedmo
 ### Situations
 
 - **Guelphs and Ghibellines:** the Guelphs progress twice as fast.
-- **Italian Wars:** can start from 1416 if a great power is at war with an Italian country (instead of 1451), and from 1421 in any case (instead of 1496). They still wait for the Guelphs and Ghibellines to end, which happens by 1437 at the latest. A league needs 179 Italian locations to win instead of 200. They end after 30 years instead of 50.
+- **Italian Wars:** can start from 1416 if a great power is at war with an Italian country (instead of 1451), and from 1421 in any case (instead of 1496). They still wait for the Guelphs and Ghibellines to end, which happens by 1437 at the latest. A league needs 179 Italian locations to win instead of 200. They end after 35 years instead of 50.
