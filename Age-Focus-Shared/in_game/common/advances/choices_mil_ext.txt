@@ -133,12 +133,12 @@ REPLACE:naval_glory = {
 #	combat_speed_modifier = 0.10
 #}
 
-#REPLACE:quality_education = {
-#	age = age_3_discovery
-#	icon = diplomatic_influence
-#
-#	monthly_army_tradition = 0.1
-#}
+REPLACE:quality_education = {
+	age = age_3_discovery
+	icon = diplomatic_influence
+
+	monthly_army_tradition = 0.1
+}
 
 #naval_drill = {
 #	age = age_3_discovery

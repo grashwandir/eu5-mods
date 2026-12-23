@@ -195,12 +195,12 @@ REPLACE:marcher_lords = {
 #	spy_network_construction = 0.5
 #}	
 
-#REPLACE:vetting = {
-#	age = age_3_discovery
-#	icon = debt_and_loans
-#
-#	counter_espionage = 0.33
-#}
+REPLACE:vetting = {
+	age = age_3_discovery
+	icon = debt_and_loans
+
+	counter_espionage = 0.33
+}
 
 #merchant_adventures = {
 #	age = age_3_discovery

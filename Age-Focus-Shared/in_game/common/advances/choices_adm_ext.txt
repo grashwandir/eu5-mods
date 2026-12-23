@@ -145,12 +145,12 @@ REPLACE:debt_and_loans = {
 #	hire_mercenary_premium_cost_modifier = -0.2
 #}
 
-#REPLACE:expansionism = {
-#	age = age_3_discovery
-#	icon = expansionism
-#
-#	global_integration_speed_modifier = 0.1
-#}
+REPLACE:expansionism = {
+	age = age_3_discovery
+	icon = expansionism
+
+	global_integration_speed_modifier = 0.1
+}
 
 #faster_colonists = {
 #	age = age_3_discovery
