@@ -25,23 +25,23 @@ REPLACE:tus_il_catasto = {
 #	allow_italy_mercanzia_rights_town_rights = yes
 #}
 
-REPLACE:tuscan_uffizi = {
-	age = age_4_reformation
-	icon = crown_power_advance_renaissance
-
-	potential = {
-		has_or_had_tag = TUS
-	}
-
-#	global_porcelain_output_modifier = 0.05
-	# before : global_production_efficiency = small_production_efficiency_bonus
-	global_production_efficiency =  0.01
-	
-	monthly_prestige = 0.1
-	unlock_building = uffizi
-
-	requires = artists_advance_reformations
-}
+#REPLACE:tuscan_uffizi = {
+#	age = age_4_reformation
+#	icon = crown_power_advance_renaissance
+#
+#	potential = {
+#		has_or_had_tag = TUS
+#	}
+#
+##	global_porcelain_output_modifier = 0.05
+#	# before : global_production_efficiency = small_production_efficiency_bonus
+#	global_production_efficiency =  0.01
+#	
+#	monthly_prestige = 0.1
+#	unlock_building = uffizi
+#
+#	requires = artists_advance_reformations
+#}
 
 REPLACE:accademia_cimento = {
 	age = age_5_absolutism
