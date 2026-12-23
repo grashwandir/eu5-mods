@@ -20,10 +20,24 @@ REPLACE:sponsor_a_cathedral_decision = {
 		
 		has_ruler = yes
 		has_advance = cathedral_advance
-		custom_tooltip = {
-			text = base_mod_balance_sponsor_a_cathedral_cooldown_tt
-			NOT = {
-				ruler = { has_variable = sponsor_a_cathedral_cooldown }
+		# while on cooldown, the tooltip also shows the days left
+		trigger_if = {
+			limit = {
+				ruler ?= { has_variable = sponsor_a_cathedral_cooldown }
+			}
+			custom_tooltip = {
+				text = base_mod_balance_sponsor_a_cathedral_cooldown_left_tt
+				NOT = {
+					ruler = { has_variable = sponsor_a_cathedral_cooldown }
+				}
+			}
+		}
+		trigger_else = {
+			custom_tooltip = {
+				text = base_mod_balance_sponsor_a_cathedral_cooldown_tt
+				NOT = {
+					ruler = { has_variable = sponsor_a_cathedral_cooldown }
+				}
 			}
 		}
 		any_owned_location = {
