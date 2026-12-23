@@ -1,0 +1,43 @@
+﻿REPLACE:borgo_franco_town_rights = {
+
+	kept_at_conquest = no
+	
+	location_modifier = {
+		local_migration_attraction = 0.2
+#		local_production_efficiency = small_production_efficiency_bonus
+		local_merchant_capacity_modifier = 0.25
+
+		local_pop_assimilation_speed_modifier = -0.5
+	}
+	
+	country_modifier = {
+		legislative_efficiency = -0.05
+	}
+
+	potential = {
+		culture = {
+			has_culture_group = culture_group:italian_group
+		}
+	}
+
+	color = map_ITA
+
+}
+
+#borgo_franco_town_rights = {
+#	kept_at_conquest = no
+#	location_modifier = {
+#		local_trades_per_burgher = 0.25
+#		local_peasant_enfranchisment = 0.1
+#
+#		local_production_efficiency = town_right_efficiency_penalty
+#	}
+#
+#	potential = {
+#		culture = {
+#			has_culture_group = culture_group:italian_group
+#		}
+#	}
+#
+#	color = map_ITA
+#}
