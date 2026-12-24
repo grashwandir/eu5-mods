@@ -1,0 +1,5 @@
+﻿l_english:
+ rural_councils_bureaucracy: "Rural Councils"
+ rural_councils_bureaucracy_desc: "A network of village councils through which the crown reaches directly into the countryside. In Piedmont the rural #italic comunità#! shared out their own common lands, pastures, and harvests, until the intendants installed by Victor Amadeus II from 1696 and his great land survey, the #italic Perequazione#!, brought them under the scrutiny of the state. Well-supported, the councils keep the fields productive and the old rural order intact; neglected, they become one more burden the peasantry must carry."
+ MODIFIER_TYPE_NAME_rural_councils_bureaucracy_impact_modifier: "$rural_councils_bureaucracy$ Impact"
+ MODIFIER_TYPE_DESC_rural_councils_bureaucracy_impact_modifier: "How much [ShowBureaucracyTypeName('rural_councils_bureaucracy')] [bureaucracy|e] affects the [country|e]."

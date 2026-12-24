@@ -16,6 +16,7 @@
 	estates_that_like = {
 		crown_estate
 		peasants_estate
+		nobles_estate
 	}
 	
 	estates_that_dislike = {
@@ -24,7 +25,7 @@
 
 	#neutral
 	neutral_modifier = {
-		monthly_towards_traditional_economy = 0.2
+		monthly_towards_traditional_economy = 0.1
 	}
 
 	#positive
@@ -35,8 +36,7 @@
 				desc = "[bureaucracy_maintenance|e]"
 			}
 		}
-		global_monthly_food_modifier = monthly_food_productivity_mild_bonus # 0.05
-#		global_pop_food_consumption = -0.025
+		global_monthly_prosperity = 0.001
 	}
 
 	#negative
@@ -44,14 +44,14 @@
 		scale = {
 			value = {
 				add = 1
-				desc = BASE_VALUE
+				desc = script_value_base
 			}
 			subtract = {
 				value = scope:maintenance
 				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
 			}
 		}
-#		peasants_estate_target_satisfaction = medium_permanent_target_satisfaction_penalty
-		global_monthly_prosperity = -0.001
+		global_monthly_development = -0.0025
 	}
 }

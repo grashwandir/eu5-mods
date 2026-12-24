@@ -1,0 +1,3 @@
+﻿rural_councils_bureaucracy_impact_modifier = {
+	positive = "gfx/interface/icons/modifier_types/global_max_bureaucracy_slots.dds"
+}

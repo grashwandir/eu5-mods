@@ -15,6 +15,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 
 - **Government power matters more:** high legitimacy, republican tradition or devotion gives political influence every month, and low values cost some. The effect is strongest for republics.
 - **New reform, Civil Service** (Age of Traditions): larger raw material operations, more population capacity, a push towards Free Subjects and access to the Grain House.
+- **New bureaucracy, Rural Councils** (Christian countries): a steady push towards a Traditional Economy. Well maintained, it raises prosperity; neglected, it lowers development. Liked by the Crown, the Nobles and the Peasants, disliked by the Burghers.
 - **New policies:** Regulate Trade Routes (Maritime Law) and No Colonial Policy (Colonial Policy).
 - **New privileges**
   - **Mandatory Training** (Nobles, republics only): an alternative to Primacy of Nobility that pushes towards Quality.

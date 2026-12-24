@@ -24,6 +24,11 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `main_menu/common/modifier_type_definitions/republic_extended_modifier_types.txt`
   - `main_menu/common/modifier_icons/republic_extended_modifier_icons.txt`
   - `main_menu/localization/english/republic_extended_modifier_types_l_english.yml`
+- [ ] **Rural Councils** (moved from Bureaucracies-Extended, enabled, to test in-game)
+  - `bureaucracies/rural_councils_bureaucracy_ext.txt`
+  - `main_menu/common/modifier_type_definitions/base_mod_balance_modifier_types.txt`
+  - `main_menu/common/modifier_icons/base_mod_balance_modifier_icons.txt`
+  - `main_menu/localization/english/base_mod_balance_bureaucracies_l_english.yml`
 - [ ] **Levy Law for republics**
   - `laws/01_medieval_levy_law.txt`
 - [ ] **Sergeantry for republics**
@@ -230,10 +235,6 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
 
 ## Bureaucracies-Extended
 
-- [ ] **Rural Councils**
-  - `bureaucracies/rural_councils_bureaucracy_ext.txt`
-  - `main_menu/common/modifier_icons/99_modifier_icons_ext.txt` *
-  - `main_menu/common/modifier_type_definitions/02_generic_bureaucracies_ext.txt` *
 - [ ] **State Ministry**
   - `bureaucracies/state_ministry_bureaucracy_ext.txt`
   - `main_menu/common/modifier_icons/99_modifier_icons_ext.txt` *
