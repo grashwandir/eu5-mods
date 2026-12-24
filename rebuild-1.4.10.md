@@ -53,7 +53,7 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `estate_privileges/00_peasants_estate_allowed_weapons.txt`
 - [ ] **Peasant privileges push to Traditional Economy**
   - `estate_privileges/00_peasants_estate_changes.txt`
-- [ ] **Clergy gives religious influence**
+- [ ] **Clergy gives religious influence** (enabled, to test in-game)
   - `estates/00_clergy_satisfaction_ext.txt`
 - [ ] **Production Quota Bureaus earlier**
   - `government_reforms/01_production_quota_bureaus.txt`
