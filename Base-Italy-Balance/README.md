@@ -25,6 +25,10 @@ A customisation mod for Italy. It strengthens Padua, Tuscany and Sardinia-Piedmo
 - **Easier to form:** Sardinia-Piedmont needs 65% of its territory instead of 85%, and Liguria now counts towards it.
 - **Unique advances:** six, one per age, adapted from those of the Two Sicilies.
 
+### Italy
+
+- **Roma Caput Mundi:** Italy gets the extra bureaucracy slot that Rome has, wherever its capital is.
+
 ### All of Italy
 
 - **Toll castles:** Italian cultures can build River and Mountain Toll Castles from the Renaissance.

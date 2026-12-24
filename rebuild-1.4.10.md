@@ -149,8 +149,9 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `government_reforms/02_great_council_of_justice_ext.txt`
 - [ ] **Italy: easier to form**
   - `formable_countries/00_ITA_f_ext.txt`
-- [ ] **Italy: advances and bureaucracy slot**
+- [ ] **Italy: advances**
   - `advances/04_country_ITA_ext.txt`
+- [ ] **Italy: bureaucracy slot** (enabled, to test in-game)
   - `auto_modifiers/rome_ext.txt`
 - [ ] **Emilian advances**
   - `advances/00_culture_emilian_ext.txt`
