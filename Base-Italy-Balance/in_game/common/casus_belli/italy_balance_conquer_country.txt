@@ -1,0 +1,15 @@
+﻿# Claims on a whole country: cb_conquer_province without a target province.
+# Only given by script, without "province = ...":
+#	add_casus_belli = { type = casus_belli:cb_conquer_country target = c:TAG }
+cb_conquer_country = {
+	years = 15
+	create_visible = {
+		always = no
+	}
+	create_enabled = {
+		always = no
+	}
+
+	# Vanilla war goal: conquer and subjugate cost x0.5
+	war_goal_type = take_country
+}
