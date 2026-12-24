@@ -14,7 +14,7 @@ A customisation mod for Italy. It strengthens Padua, Tuscany and Sardinia-Piedmo
   - **A New Seat on the Arno:** once Florence is integrated, move your capital there and adopt Tuscan culture.
 - **New capital building:** the Palazzo del Bo (research, literacy and disease resistance).
 - **Better advances:** the University of Padua, the Accademia Patavina and the Paduan Commune.
-- **Magistrato alla Sanità:** this Venetian reform is also available to Padua.
+- **Magistrato alla Sanità:** this Venetian reform is also available to Padua, and gives one extra government reform slot.
 
 ### Tuscany
 
