@@ -1,0 +1,5 @@
+﻿INJECT:dutch_republic_reform = {
+	country_modifier = {
+		government_reform_slots = 1
+	}
+}
