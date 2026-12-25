@@ -1,3 +1,3 @@
 ﻿l_english:
  base_mod_balance_sponsor_a_cathedral_cooldown_tt: "Has not used this [decision|e] in the last 5 years during the current ruler's reign"
- base_mod_balance_sponsor_a_cathedral_cooldown_left_tt: "$base_mod_balance_sponsor_a_cathedral_cooldown_tt$ (#Y [ROOT.GetCountry.GetGovernment.GetRuler.MakeScope.VarRemaining('sponsor_a_cathedral_cooldown')]#! days left)"
+ base_mod_balance_sponsor_a_cathedral_cooldown_left_tt: "$base_mod_balance_sponsor_a_cathedral_cooldown_tt$ (#Y [ROOT.GetCountry.MakeScope.VarRemaining('bmb_sponsor_a_cathedral_cooldown')]#! days left)"

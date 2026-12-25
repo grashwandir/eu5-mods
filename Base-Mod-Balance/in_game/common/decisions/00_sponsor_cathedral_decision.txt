@@ -20,24 +20,24 @@ REPLACE:sponsor_a_cathedral_decision = {
 		
 		has_ruler = yes
 		has_advance = cathedral_advance
-		# while on cooldown, the tooltip also shows the days left
+		# cooldown = country variable holding the ruler who used it; it only
+		# blocks that same ruler, and the tooltip shows the days left
 		trigger_if = {
 			limit = {
-				ruler ?= { has_variable = sponsor_a_cathedral_cooldown }
+				has_variable = bmb_sponsor_a_cathedral_cooldown
+				ruler ?= { this = root.var:bmb_sponsor_a_cathedral_cooldown }
 			}
 			custom_tooltip = {
 				text = base_mod_balance_sponsor_a_cathedral_cooldown_left_tt
 				NOT = {
-					ruler = { has_variable = sponsor_a_cathedral_cooldown }
+					ruler ?= { this = root.var:bmb_sponsor_a_cathedral_cooldown }
 				}
 			}
 		}
 		trigger_else = {
 			custom_tooltip = {
 				text = base_mod_balance_sponsor_a_cathedral_cooldown_tt
-				NOT = {
-					ruler = { has_variable = sponsor_a_cathedral_cooldown }
-				}
+				always = yes
 			}
 		}
 		any_owned_location = {
@@ -120,13 +120,15 @@ REPLACE:sponsor_a_cathedral_decision = {
 				custom_tooltip = sponsor_a_cathedral_cost_estimate_tt
 			}
 			hidden_effect = {
-				ruler = {
-					# changed from no expiry; stored on the ruler, so it also ends with their reign
-					set_variable = {
-						name = sponsor_a_cathedral_cooldown
-						value = yes
-						years = 5
-					}
+				# changed from a permanent ruler variable to a 5-year cooldown.
+				# Stored on the country: timed variables on characters count down
+				# about once a month (5 years lasted ~150), country ones daily.
+				# The value is the ruler, so a new ruler is not blocked.
+				ruler = { save_scope_as = bmb_cathedral_sponsor }
+				set_variable = {
+					name = bmb_sponsor_a_cathedral_cooldown
+					value = scope:bmb_cathedral_sponsor
+					years = 5
 				}
 			}
 		}
