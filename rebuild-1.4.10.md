@@ -110,13 +110,17 @@ On the `rebuild` branch, every listed file starts with an extra `.disabled` exte
   - `auto_modifiers/state_bank_connectivity_ext.txt`
 - [ ] **Hegemons less disliked**
   - `biases/00_opinion_hegemon_ext.txt`
-- [ ] **Hard and Very Hard AI values**
-  - `main_menu/common/static_modifiers/difficulty_ai_hard_ext.txt`
-  - `main_menu/common/static_modifiers/difficulty_ai_very_hard_ext.txt`
 - [ ] **AI difficulty game rule** **[CHECK]**
   - Its only change points Hard at the Very Hard modifier. The game seems to pick the modifier from the level name, so this probably does nothing. If it does work, Hard equals Very Hard.
   - `main_menu/common/game_rules/game_rules_ext_hard.txt` (was `game_rules_ext.txt`; that name is taken by your older parked draft)
-- [ ] **Normal AI aggression**
+
+## Game-Config
+
+- [ ] **Hard AI with Very Hard bonuses, except discipline** (moved from Base-Mod-Balance, enabled, to test in-game)
+  - `main_menu/common/static_modifiers/difficulty_ai_hard_ext.txt`
+- [ ] **Very Hard AI values** (moved from Base-Mod-Balance, disabled)
+  - `main_menu/common/static_modifiers/difficulty_ai_very_hard_ext.txt`
+- [ ] **Normal AI aggression** (moved from Base-Mod-Balance, disabled)
   - `main_menu/common/static_modifiers/normal_aggression_ext.txt`
 
 ## Age-Focus-Shared

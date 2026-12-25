@@ -53,5 +53,3 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
 
 - **Subjects:** weaker countries are more willing to become your vassal or march if you are much richer. Marches and state banks are more loyal (+20).
 - **Hegemons** are less disliked just for being hegemons (-5 opinion instead of -20).
-- **AI difficulty:** Hard and Very Hard AI countries get half the discipline bonus. Very Hard gives them +5% land morale instead.
-- **AI aggression:** at the normal setting, AI countries are more aggressive and less cautious.
