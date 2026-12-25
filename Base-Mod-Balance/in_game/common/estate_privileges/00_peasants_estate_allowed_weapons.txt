@@ -1,4 +1,8 @@
-﻿REPLACE:peasants_allowed_weapons_privilege = {
+﻿# Custom privileges for peasants
+
+# Common Militias: vanilla 1.4.10 copy with one change,
+# allow: cannot be held together with Trained Militias.
+REPLACE:peasants_allowed_weapons_privilege = {
 	estate = peasants_estate
 
 	potential = {
@@ -22,6 +26,9 @@
 	}
 }
 
+# Trained Militias: fewer extra levies than Common Militias, but better ones, and a push towards Quality.
+# The AI scores levy efficiency like extra levies: with levy size 0.1, efficiency above ~0.18
+# makes it prefer this one over Common Militias. It ignores levy_recovery_modifier.
 peasants_allowed_weapons_trained_privilege = {
 	estate = peasants_estate
 	icon = peasants_allowed_weapons_privilege
@@ -41,9 +48,9 @@ peasants_allowed_weapons_trained_privilege = {
 		global_peasant_enfranchisment = 0.05
 		allow_peasants_training_grounds = yes
 		
-		# peasants_estate_levy_size = 0.2
-		levy_combat_efficiency_modifier = 0.2
-		levy_recovery_modifier = 0.05
+		peasants_estate_levy_size = 0.1
+		levy_combat_efficiency_modifier = 0.15
+		levy_recovery_modifier = 0.2
 		
 		monthly_towards_quality = societal_value_minor_monthly_move
 	}

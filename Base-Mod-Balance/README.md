@@ -22,7 +22,7 @@ A broad balance mod for the whole game. It gives republics more tools, adds new 
   - **Fortification Management** (Nobles): an alternative to Fortification Licenses, with fewer but stronger and cheaper forts. For countries leaning towards Defensive, and only at peace.
   - **Natural Philosophy** (Clergy): favours stability and innovation.
   - **Study Licences** (Clergy, Christian countries): pushes towards Humanist, but gives the Clergy a lot more power and slows conversion. Needs the Renaissance, and cannot be held together with Religious Literacy Rights or Maintain Clerical Proceedings.
-  - **Trained Militias** (Peasants): an alternative to Common Militias with better levies rather than more of them.
+  - **Trained Militias** (Peasants): an alternative to Common Militias with fewer extra levies, but better ones that recover faster, and a push towards Quality.
 - **Changed reforms**
   - Production Quota Bureaus arrives in the Age of Reformation, with a stronger push towards a Traditional Economy.
   - Exchange of Ideas, Statute of Monopolies and Fueling Economies now also push towards Humanist, Mercantilism and Capital Economy respectively.
