@@ -1,0 +1,50 @@
+﻿# modified: once the Italian Wars are over, the leader of the winning league keeps this casus belli
+# won_italian_wars_as_leader is set by vanilla (iw_italian/foreign_league_triumph_events), it never expires and is not set in a stalemate
+REPLACE:cb_secure_italy = {
+	create_visible = {
+		OR = {
+			AND = {
+				is_situation_active = situation:italian_wars
+				is_member_of_any_italian_wars_league = yes
+				NOT = {
+					any_international_organizations_member_of = {
+						country_has_special_status = {
+							type = special_status:italian_league_sponsor
+							country = root
+						}
+					}
+				}
+			}
+			has_variable = won_italian_wars_as_leader
+		}
+		scope:target = {
+			any_owned_location = { region = region:italy_region }
+		}
+	}
+	# modified: no is_situation_active here, create_visible already checks it
+	create_enabled = {
+		NOT = { has_truce_with = scope:target }
+	}
+
+	province = {
+		region = region:italy_region
+	}
+
+	war_goal_type = secure_italy_wargoal
+
+	ai_will_do = {
+		add = {
+			desc = "CB_REASON_ITALIAN_WARS_CONQUEST"
+			value = 10
+		}
+		# modified: the tension keeps its last value after the situation, so only count it while active
+		if = {
+			limit = { is_situation_active = situation:italian_wars }
+			add = {
+				desc = "CB_REASON_IW_TENSION"
+				value = situation:italian_wars.var:iw_tension
+				multiply = 0.25
+			}
+		}
+	}
+}
